@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { MessageCircle, X, ExternalLink, ShieldCheck, PhoneCall, Send, ArrowLeft, Maximize2, Minimize2 } from 'lucide-react';
-import { CHAT_CONFIG, getAnonymousStudentId } from '../lib/chatConfig';
+import { MessageCircle, X, ExternalLink, ShieldCheck, PhoneCall, Send, ArrowLeft, Maximize2, Minimize2, RefreshCw } from 'lucide-react';
+import { CHAT_CONFIG, getAnonymousStudentId, getCrispSessionToken, resetAnonymousChatSession } from '../lib/chatConfig';
 import { soundFx } from '../lib/sound';
 import StudyZenMascot from './StudyZenMascot';
 
@@ -8,6 +8,8 @@ export default function LiveChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeMode, setActiveMode] = useState('menu'); // 'menu' | 'crisp'
   const [isExpanded, setIsExpanded] = useState(false);
+  const [anonId, setAnonId] = useState(() => getAnonymousStudentId());
+  const [sessionToken, setSessionToken] = useState(() => getCrispSessionToken());
 
   useEffect(() => {
     const handleOpenChatEvent = () => {
@@ -18,12 +20,19 @@ export default function LiveChatWidget() {
     window.addEventListener('studyzen:open-chat', handleOpenChatEvent);
     return () => window.removeEventListener('studyzen:open-chat', handleOpenChatEvent);
   }, []);
-  const anonId = getAnonymousStudentId();
+
   const isCrispConfigured = Boolean(CHAT_CONFIG.crispWebsiteId && CHAT_CONFIG.crispWebsiteId.trim() !== '');
 
   const crispEmbedUrl = isCrispConfigured
-    ? `https://go.crisp.chat/chat/embed/?website_id=${encodeURIComponent(CHAT_CONFIG.crispWebsiteId)}&user_nickname=${encodeURIComponent(`Học sinh (${anonId})`)}`
+    ? `https://go.crisp.chat/chat/embed/?website_id=${encodeURIComponent(CHAT_CONFIG.crispWebsiteId)}&user_nickname=${encodeURIComponent(`Học sinh (${anonId})`)}&token_id=${encodeURIComponent(sessionToken)}&session_merge=false`
     : '';
+
+  const handleNewSession = () => {
+    soundFx.playPop();
+    const next = resetAnonymousChatSession();
+    setAnonId(next.anonId);
+    setSessionToken(next.tokenId);
+  };
 
   const handleOpenWebChat = () => {
     soundFx.playChime();
@@ -82,6 +91,16 @@ export default function LiveChatWidget() {
               </div>
             </div>
             <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={handleNewSession}
+                className="inline-flex items-center gap-1 px-2 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-[11px] font-bold transition-colors cursor-pointer"
+                title="Tạo mã ẩn danh mới (nếu dùng chung máy)"
+                aria-label="Tạo phiên chat mới"
+              >
+                <RefreshCw className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">Phiên mới</span>
+              </button>
               {activeMode === 'crisp' && (
                 <button
                   onClick={() => {
@@ -164,6 +183,7 @@ export default function LiveChatWidget() {
             <div className="flex-1 w-full h-full bg-slate-50 dark:bg-[#131f24] relative">
               {isCrispConfigured ? (
                 <iframe
+                  key={sessionToken}
                   title="Khung chat trực tiếp StudyZen"
                   src={crispEmbedUrl}
                   className="w-full h-full border-0"
