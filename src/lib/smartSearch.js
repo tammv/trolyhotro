@@ -85,6 +85,14 @@ export const SCENARIO_SYNONYMS = {
   '1.38': 'hoc them lich hoc day dac sap xep thoi gian giua hoc o truong va hoc them ve muon thieu gio ngu bai don',
   '1.39': 'van dung kien thuc da hoc vao bai tap moi hieu de nho cach cu nhung khong biet dung o buoc nao',
   '1.40': 'bai nhom sap den han ban khong rep tin nhan khong chia viec om het bai ghep bai tre han nop bai nhom',
+  '1.41': 'choi game luot mang xa hoi tiktok facebook khong dung duoc mat tap trung anh huong viec hoc',
+  '1.42': 'giam choi game ngu dung gio thuc khuya choi game met moi muon tap trung hoc lai',
+  '1.1a': 'nhieu bai tap sap den han nop uu tien bai nao lam truoc qua tai deadline',
+  '1.1b': 'nhieu bai tap kho sap xep thoi gian hoc va nghi ngoi met moi van co lam',
+  '1.1c': 'lo khong hoan thanh bai dung han tre deadline so nop muon',
+  '1.2a': 'chua hieu yeu cau de bai khong xac dinh duoc viec de giao can lam gi',
+  '1.2b': 'chua ro can nop san pham gi trinh bay ra sao lam bang hay slide hay bai viet',
+  '1.2c': 'chua ro phan viec trong bai tap nhom ngai hoi ban hoi ai the nao',
 };
 
 /**
@@ -102,9 +110,17 @@ export function buildSearchMeta(prob) {
   const optionsText = (prob.Options || [])
     .map(o => `${o.Text || o || ''}`)
     .join(' ');
+  const screensText = (prob.Screens || [])
+    .map(s => {
+      const bTxt = (s.blocks || [])
+        .map(b => (b.type === 'text' ? b.content : ''))
+        .join(' ');
+      return `${s.title || ''} ${bTxt}`;
+    })
+    .join(' ');
 
   const bodyNorm = normalizeVi(
-    `${prob.Intro || ''} ${prob.RootQuestion || ''} ${optionsText} ${branchText}`
+    `${prob.Intro || ''} ${prob.RootQuestion || ''} ${optionsText} ${branchText} ${screensText}`
   );
 
   const combinedWords = new Set(

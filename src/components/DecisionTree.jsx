@@ -21,12 +21,17 @@ import { getRandomQuote } from '../lib/motivationalQuotes';
 import { saveStudentSession, saveStudentFeedback } from '../lib/supabase';
 import StudyZenMascot from './StudyZenMascot';
 import MascotCheerModal from './MascotCheerModal';
+import Guided10Flow from './Guided10Flow';
 import { convertEmToBan, mascotVoice, formatSentenceCase } from '../lib/ttsVoice';
 
 export default function DecisionTree({ 
   problem, 
   onBackToTopics 
 }) {
+  if (problem?.Mode === 'guided10') {
+    return <Guided10Flow problem={problem} onBackToTopics={onBackToTopics} />;
+  }
+
   const [currentStep, setCurrentStep] = useState(1);
   const [selectedBranchIndex, setSelectedBranchIndex] = useState(null);
   const [selectedSubIndex, setSelectedSubIndex] = useState(null);

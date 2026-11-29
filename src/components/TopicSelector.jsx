@@ -84,6 +84,14 @@ const PROBLEM_ICONS = {
   '1.38': { icon: CalendarRange, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Cân bằng học trường & thêm' },
   '1.39': { icon: Puzzle, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Vận dụng vào bài mới' },
   '1.40': { icon: Clock, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Bài nhóm sát hạn nộp' },
+  '1.41': { icon: Laptop, color: 'text-rose-600 bg-rose-100 border-rose-300 shadow-[0_3px_0_#fda4af]', tag: 'Game & Mạng xã hội' },
+  '1.42': { icon: HeartPulse, color: 'text-teal-600 bg-teal-100 border-teal-300 shadow-[0_3px_0_#5eead4]', tag: 'Giảm game & Ngủ đúng giờ' },
+  '1.1a': { icon: Layers, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Ưu tiên bài sắp hạn' },
+  '1.1b': { icon: Clock, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Học & Nghỉ ngơi' },
+  '1.1c': { icon: AlertTriangle, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Lo trễ hạn nộp' },
+  '1.2a': { icon: HelpCircle, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Tìm việc đề yêu cầu' },
+  '1.2b': { icon: FileQuestion, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Sản phẩm & Trình bày' },
+  '1.2c': { icon: Compass, color: 'text-sky-600 bg-sky-100 border-sky-300 shadow-[0_3px_0_#7dd3fc]', tag: 'Phân việc bài nhóm' },
 };
 
 const ITEMS_PER_PAGE = 6;
@@ -151,15 +159,17 @@ export default function TopicSelector({
         tag: 'Khó khăn học tập' 
       };
 
-      let category = 'other';
-      if (['1.1', '1.2', '1.5', '1.6', '1.7', '1.8', '1.23', '1.37', '1.39'].includes(code)) {
-        category = 'homework';
-      } else if (['1.3', '1.4', '1.9', '1.18', '1.40'].includes(code)) {
-        category = 'submission';
-      } else if (['1.10', '1.11', '1.12', '1.13', '1.14', '1.15', '1.21', '1.32', '1.34'].includes(code)) {
-        category = 'exam';
-      } else if (['1.16', '1.17', '1.19', '1.20', '1.22', '1.24', '1.25', '1.26', '1.27', '1.28', '1.29', '1.30', '1.31', '1.33', '1.35', '1.36', '1.38'].includes(code)) {
-        category = 'mindset';
+      let category = prob.Category || 'other';
+      if (category === 'other') {
+        if (['1.1', '1.1a', '1.1b', '1.1c', '1.2', '1.2a', '1.2b', '1.2c', '1.5', '1.6', '1.7', '1.8', '1.23', '1.37', '1.39'].includes(code)) {
+          category = 'homework';
+        } else if (['1.3', '1.4', '1.9', '1.18', '1.40'].includes(code)) {
+          category = 'submission';
+        } else if (['1.10', '1.11', '1.12', '1.13', '1.14', '1.15', '1.21', '1.32', '1.34'].includes(code)) {
+          category = 'exam';
+        } else if (['1.16', '1.17', '1.19', '1.20', '1.22', '1.24', '1.25', '1.26', '1.27', '1.28', '1.29', '1.30', '1.31', '1.33', '1.35', '1.36', '1.38', '1.41', '1.42'].includes(code)) {
+          category = 'mindset';
+        }
       }
 
       const enriched = {
@@ -483,7 +493,9 @@ export default function TopicSelector({
                       </div>
 
                       <span className="text-[11px] font-bold text-slate-400 dark:text-[#6a808c]">
-                        {prob.Branches?.length || 0} hướng gỡ
+                        {prob.Mode === 'guided10'
+                          ? `${prob.Screens?.length || 10} màn hình`
+                          : `${prob.Branches?.length || 0} hướng gỡ`}
                       </span>
                     </div>
 

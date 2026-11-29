@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { MessageCircle, X, ExternalLink, ShieldCheck, PhoneCall, Send, ArrowLeft, Maximize2, Minimize2 } from 'lucide-react';
 import { CHAT_CONFIG, getAnonymousStudentId } from '../lib/chatConfig';
 import { soundFx } from '../lib/sound';
@@ -8,6 +8,16 @@ export default function LiveChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeMode, setActiveMode] = useState('menu'); // 'menu' | 'crisp'
   const [isExpanded, setIsExpanded] = useState(false);
+
+  useEffect(() => {
+    const handleOpenChatEvent = () => {
+      soundFx.playChime();
+      setIsOpen(true);
+      setActiveMode('menu');
+    };
+    window.addEventListener('studyzen:open-chat', handleOpenChatEvent);
+    return () => window.removeEventListener('studyzen:open-chat', handleOpenChatEvent);
+  }, []);
   const anonId = getAnonymousStudentId();
   const isCrispConfigured = Boolean(CHAT_CONFIG.crispWebsiteId && CHAT_CONFIG.crispWebsiteId.trim() !== '');
 
