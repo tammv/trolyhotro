@@ -92,6 +92,15 @@ const PROBLEM_ICONS = {
   '1.2a': { icon: HelpCircle, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Tìm việc đề yêu cầu' },
   '1.2b': { icon: FileQuestion, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Sản phẩm & Trình bày' },
   '1.2c': { icon: Compass, color: 'text-sky-600 bg-sky-100 border-sky-300 shadow-[0_3px_0_#7dd3fc]', tag: 'Phân việc bài nhóm' },
+  '1.43': { icon: Compass, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Môn học & Mục tiêu' },
+  '1.44': { icon: Flame, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Môn ít hứng thú' },
+  '1.45': { icon: HelpCircle, color: 'text-teal-600 bg-teal-100 border-teal-300 shadow-[0_3px_0_#5eead4]', tag: 'Chưa thấy liên hệ' },
+  '1.46': { icon: Puzzle, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Hiểu mẫu & Tự làm' },
+  '1.47': { icon: FileSearch, color: 'text-sky-600 bg-sky-100 border-sky-300 shadow-[0_3px_0_#7dd3fc]', tag: 'Đọc trước bài mới' },
+  '1.48': { icon: CheckCircle2, color: 'text-emerald-600 bg-emerald-100 border-emerald-300 shadow-[0_3px_0_#86efac]', tag: 'Nêu căn cứ đáp án' },
+  '1.49': { icon: Layers, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Bài tập nhiều bước' },
+  '1.50': { icon: Edit3, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Viết bài so sánh' },
+  '1.51': { icon: BrainCircuit, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Hai nguồn khác nhau' },
 };
 
 const ITEMS_PER_PAGE = 6;

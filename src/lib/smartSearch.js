@@ -93,6 +93,15 @@ export const SCENARIO_SYNONYMS = {
   '1.2a': 'chua hieu yeu cau de bai khong xac dinh duoc viec de giao can lam gi',
   '1.2b': 'chua ro can nop san pham gi trinh bay ra sao lam bang hay slide hay bai viet',
   '1.2c': 'chua ro phan viec trong bai tap nhom ngai hoi ban hoi ai the nao',
+  '1.43': 'mon hoc khong lien quan muc tieu nghe nghiep kho bat dau hoc de lam gi',
+  '1.44': 'de do bai mon it hung thu khong thich mon nay bo ngang chuyen sang mon khac',
+  '1.45': 'hieu bai nhung khong thay lien quan doi song chan chu khong muon tim hieu',
+  '1.46': 'hieu bai mau thay co giai nhung gap bai tuong tu khong biet bat dau tu dau',
+  '1.47': 'doc truoc bai moi bo qua khong thay giup ich gi nhieu tu la len lop nghe giang',
+  '1.48': 'vi sao chon dap an khong biet giai thich neu can cu chung minh',
+  '1.49': 'bai tap nhieu buoc khong biet lam buoc nao truoc nhieu du kien bi roi',
+  '1.50': 'viet bai so sanh hai cach giong va khac nhau chua biet noi hai phan',
+  '1.51': 'hai nguon giai thich khac nhau sach va video khong khop khong biet tin nguon nao',
 };
 
 /**
