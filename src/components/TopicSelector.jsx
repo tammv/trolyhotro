@@ -34,7 +34,8 @@ import {
   CheckCircle2,
   Wind,
   Volume2,
-  X
+  X,
+  Eye
 } from 'lucide-react';
 import { soundFx } from '../lib/sound';
 import QuickSupport from './QuickSupport';
@@ -113,7 +114,7 @@ export default function TopicSelector({
   const [isStarted, setIsStarted] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
-  const [expandedId, setExpandedId] = useState(null);
+  const [previewProblem, setPreviewProblem] = useState(null);
   const [currentPage, setCurrentPage] = useState(1);
   const [isMascotSpeaking, setIsMascotSpeaking] = useState(false);
 
@@ -214,7 +215,7 @@ export default function TopicSelector({
   // Reset về trang 1 khi tìm kiếm hoặc đổi danh mục
   useEffect(() => {
     setCurrentPage(1);
-    setExpandedId(null);
+    setPreviewProblem(null);
   }, [searchQuery, activeCategory]);
 
   const totalPages = Math.ceil(filteredProblems.length / ITEMS_PER_PAGE) || 1;
@@ -228,10 +229,10 @@ export default function TopicSelector({
     setIsStarted(true);
   };
 
-  const toggleExpand = (e, id) => {
+  const handleOpenPreview = (e, prob) => {
     e.stopPropagation();
     soundFx.playChime();
-    setExpandedId(prev => prev === id ? null : id);
+    setPreviewProblem(prob);
   };
 
   return (
@@ -480,14 +481,11 @@ export default function TopicSelector({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 px-3 sm:px-4">
             {paginatedProblems.map((prob) => {
               const Icon = prob.IconComponent;
-              const isExpanded = expandedId === prob.Id;
 
               return (
                 <div
                   key={prob.Id}
-                  className={`card-3d p-4 sm:p-6 flex flex-col justify-between ${
-                    isExpanded ? 'border-blue-400 dark:border-[#1cb0f6] shadow-[0_5px_0_#93c5fd] dark:shadow-none' : ''
-                  }`}
+                  className="card-3d p-4 sm:p-6 flex flex-col justify-between"
                 >
                   <div>
                     {/* Header Card: Icon tròn 3D + Tag danh mục */}
@@ -513,29 +511,16 @@ export default function TopicSelector({
                       {prob.Title}
                     </h3>
 
-                    {/* Bấm vào để xem chi tiết mô tả */}
+                    {/* Bấm vào để mở Popup xem nhanh chi tiết hoàn cảnh (không làm giãn thẻ) */}
                     <div className="mt-3">
                       <button
-                        onClick={(e) => toggleExpand(e, prob.Id)}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 dark:text-[#1cb0f6] hover:text-blue-800 dark:hover:text-[#38bdf8] transition-colors py-1 cursor-pointer"
+                        type="button"
+                        onClick={(e) => handleOpenPreview(e, prob)}
+                        className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-blue-600 dark:text-[#1cb0f6] hover:text-blue-800 dark:hover:text-[#38bdf8] transition-colors py-1 cursor-pointer"
                       >
-                        {isExpanded ? (
-                          <>
-                            <ChevronUp className="w-4 h-4" /> Thu gọn mô tả
-                          </>
-                        ) : (
-                          <>
-                            <ChevronDown className="w-4 h-4" /> Bấm để xem chi tiết hoàn cảnh
-                          </>
-                        )}
+                        <Eye className="w-4 h-4" />
+                        <span>Bấm để xem chi tiết hoàn cảnh</span>
                       </button>
-
-                      {/* Chi tiết mô tả xổ xuống */}
-                      {isExpanded && (
-                        <div className="mt-2.5 p-3.5 sm:p-4 rounded-2xl bg-blue-50/70 dark:bg-[#12384a]/60 border-2 border-blue-200 dark:border-[#1c7aa6]/50 text-slate-700 dark:text-[#d1e1ea] text-sm sm:text-base leading-relaxed whitespace-pre-line animate-in fade-in duration-200 font-medium">
-                          {prob.Intro || "Hướng dẫn phân nhánh giúp bạn giải quyết từng bước cụ thể."}
-                        </div>
-                      )}
                     </div>
                   </div>
 
@@ -651,6 +636,99 @@ export default function TopicSelector({
       {/* 3. KHU VỰC HỖ TRỢ NHANH (3 TAB FAQ, MẸO HỌC, CHẠM CẢM XÚC)      */}
       {/* ============================================================== */}
       <QuickSupport onOpenBreathModal={onOpenBreathingModal} />
+
+      {/* POPUP XEM NHANH CHI TIẾT HOÀN CẢNH (TIỆN CHO CẢ ĐIỆN THOẠI & MÁY TÍNH) */}
+      {previewProblem && (
+        <div
+          onClick={() => setPreviewProblem(null)}
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-xs animate-in fade-in duration-200"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full sm:max-w-xl bg-white dark:bg-[#1c2b33] rounded-t-3xl sm:rounded-3xl border-2 border-slate-200 dark:border-[#37464f] shadow-2xl overflow-hidden flex flex-col max-h-[85vh] animate-in slide-in-from-bottom-4 duration-200"
+          >
+            {/* Header Modal */}
+            <div className="px-5 py-4 border-b-2 border-slate-100 dark:border-[#2b3c46] flex items-center justify-between gap-3 shrink-0">
+              <div className="flex items-center gap-2.5 min-w-0">
+                {(() => {
+                  const PreviewIcon = previewProblem.IconComponent;
+                  return (
+                    <div className={`w-10 h-10 rounded-2xl flex items-center justify-center border-2 shrink-0 ${previewProblem.colorClass}`}>
+                      <PreviewIcon className="w-5 h-5" />
+                    </div>
+                  );
+                })()}
+                <div className="min-w-0">
+                  <span className="text-[11px] font-black uppercase tracking-wide text-blue-600 dark:text-[#1cb0f6]">
+                    {previewProblem.tag} · {previewProblem.Mode === 'guided10' ? `${previewProblem.Screens?.length || 10} màn hình` : `${previewProblem.Branches?.length || 0} hướng gỡ`}
+                  </span>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  soundFx.playBack();
+                  setPreviewProblem(null);
+                }}
+                aria-label="Đóng xem chi tiết"
+                className="p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-[#243640] transition-colors cursor-pointer shrink-0"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Nội dung cuộn mượt */}
+            <div className="p-5 sm:p-6 overflow-y-auto space-y-4">
+              <h3 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-[#e6eef2] leading-snug">
+                {previewProblem.Title}
+              </h3>
+
+              <div className="flex flex-col sm:flex-row gap-4 items-start">
+                <div className="flex-1 p-4 rounded-2xl bg-blue-50/70 dark:bg-[#12384a]/60 border-2 border-blue-200 dark:border-[#1c7aa6]/50 text-slate-700 dark:text-[#d1e1ea] text-sm sm:text-base leading-relaxed whitespace-pre-line font-medium">
+                  {previewProblem.Intro || 'Hướng dẫn từng bước giúp bạn tháo gỡ nhẹ nhàng.'}
+                </div>
+
+                {(previewProblem.ImageCode || previewProblem.Code) && (
+                  <img
+                    src={`/scenarios/${previewProblem.ImageCode || previewProblem.Code}_before.jpg`}
+                    alt={previewProblem.Title}
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none';
+                    }}
+                    className="w-36 sm:w-40 aspect-square object-cover rounded-2xl border-2 border-blue-100 dark:border-[#37464f] shadow-md shrink-0 mx-auto sm:mx-0"
+                  />
+                )}
+              </div>
+            </div>
+
+            {/* Footer nút hành động ngay tầm ngón cái */}
+            <div className="px-5 py-4 border-t-2 border-slate-100 dark:border-[#2b3c46] bg-slate-50/70 dark:bg-[#162229] flex items-center justify-between gap-3 shrink-0">
+              <button
+                type="button"
+                onClick={() => {
+                  soundFx.playBack();
+                  setPreviewProblem(null);
+                }}
+                className="px-4 py-3 rounded-2xl border-2 border-slate-200 dark:border-[#37464f] bg-white dark:bg-[#243640] text-slate-700 dark:text-[#e6eef2] text-xs sm:text-sm font-bold cursor-pointer btn-3d"
+              >
+                Đóng
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  const chosen = previewProblem;
+                  setPreviewProblem(null);
+                  onSelectProblem(chosen);
+                }}
+                className="flex-1 sm:flex-initial px-6 py-3 rounded-2xl bg-blue-600 hover:brightness-105 text-white font-black text-sm sm:text-base shadow-[0_4px_0_#1d4ed8] border-2 border-blue-600 transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d"
+              >
+                <span>Bắt đầu gỡ rối này</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
     </div>
   );
