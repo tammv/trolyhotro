@@ -613,13 +613,12 @@ export default function TopicSelector({
           )}
 
           {filteredProblems.length === 0 && (
-            <div className="text-center py-12 text-slate-500 dark:text-[#8fa5b1]">
-              <p className="text-base font-bold">Không tìm thấy tình huống nào với từ khóa này.</p>
+            <div className="text-center py-6 text-slate-500 dark:text-[#8fa5b1]">
               <button 
                 onClick={() => { setSearchQuery(''); setActiveCategory('all'); }}
-                className="mt-3 px-4 py-2 rounded-xl bg-blue-50 dark:bg-[#12384a] text-sm text-blue-600 dark:text-[#1cb0f6] border border-blue-200 dark:border-[#1c7aa6] font-bold cursor-pointer"
+                className="px-4 py-2 rounded-xl bg-blue-50 dark:bg-[#12384a] text-sm text-blue-600 dark:text-[#1cb0f6] border border-blue-200 dark:border-[#1c7aa6] font-bold cursor-pointer"
               >
-                Xem lại toàn bộ 21 tình huống
+                Xem lại toàn bộ tình huống ({categorizedProblems.length})
               </button>
             </div>
           )}
