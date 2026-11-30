@@ -195,9 +195,8 @@ class StudyZenVoice {
         return;
       }
 
-      const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=vi&client=tw-ob&q=${encodeURIComponent(chunks[index])}`;
+      const url = `/api/tts?q=${encodeURIComponent(chunks[index])}`;
       const audio = new Audio();
-      audio.referrerPolicy = 'no-referrer';
       audio.src = url;
       this.currentAudio = audio;
 
@@ -260,21 +259,33 @@ class StudyZenVoice {
       }
 
       if (this.synth && viVoice) {
-        const utterance = new SpeechSynthesisUtterance(cleanText);
-        utterance.lang = viVoice.lang || 'vi-VN';
-        utterance.voice = viVoice;
-        utterance.pitch = 1.1;
-        utterance.rate = 1.02;
-        utterance.volume = 1.0;
-
-        if (onEnd) {
-          utterance.onend = onEnd;
-          utterance.onerror = onEnd;
-        }
-
-        this.synth.speak(utterance);
+        // Chia nhỏ từng đoạn để tránh lỗi Chrome tự ngắt speechSynthesis sau ~15 giây
+        const chunks = this.splitTextChunks(cleanText, 180);
+        const speakChunk = (idx) => {
+          if (this.isMuted || currentPlaybackId !== this.playbackId) {
+            if (onEnd) onEnd();
+            return;
+          }
+          if (idx >= chunks.length) {
+            if (onEnd) onEnd();
+            return;
+          }
+          const utterance = new SpeechSynthesisUtterance(chunks[idx]);
+          utterance.lang = viVoice.lang || 'vi-VN';
+          utterance.voice = viVoice;
+          utterance.pitch = 1.05;
+          utterance.rate = 1.0;
+          utterance.volume = 1.0;
+          utterance.onend = () => speakChunk(idx + 1);
+          utterance.onerror = () => {
+            // Nếu giọng hệ thống lỗi giữa chừng, chuyển sang /api/tts cho phần còn lại
+            this.playVietnameseAudioFallback(chunks.slice(idx).join(' '), currentPlaybackId, onEnd);
+          };
+          this.synth.speak(utterance);
+        };
+        speakChunk(0);
       } else {
-        // Thiết bị không có giọng tiếng Việt cục bộ -> dùng Audio tiếng Việt
+        // Thiết bị không có giọng tiếng Việt cục bộ -> dùng Audio tiếng Việt qua /api/tts
         this.playVietnameseAudioFallback(cleanText, currentPlaybackId, onEnd);
       }
     } catch (err) {
