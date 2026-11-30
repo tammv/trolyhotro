@@ -194,6 +194,15 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
     }
   };
 
+  const extractReadableText = (blocks = []) =>
+    blocks.flatMap((b) => {
+      if (b.type === 'text') return [b.content];
+      if (b.type === 'table') {
+        return (b.rows || []).map((row) => row.filter(Boolean).join(': '));
+      }
+      return [];
+    });
+
   const handleSpeakScreen = () => {
     if (isSpeaking) {
       mascotVoice.stop();
@@ -203,16 +212,10 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
     soundFx.playChime();
     const parts = [
       currentScreen.title,
-      ...(currentScreen.blocks || [])
-        .filter((b) => b.type === 'text')
-        .map((b) => b.content),
+      ...extractReadableText(currentScreen.blocks || []),
     ];
     if (isRevealed && currentScreen.revealBlocks?.length) {
-      parts.push(
-        ...currentScreen.revealBlocks
-          .filter((b) => b.type === 'text')
-          .map((b) => b.content)
-      );
+      parts.push(...extractReadableText(currentScreen.revealBlocks));
     }
     setIsSpeaking(true);
     mascotVoice.speak(parts.join('. '), () => setIsSpeaking(false));

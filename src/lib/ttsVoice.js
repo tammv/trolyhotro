@@ -65,6 +65,7 @@ class StudyZenVoice {
     this.synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
     this.cachedVoice = null;
     this.currentAudio = null;
+    this.currentUtterance = null;
     this.playbackId = 0;
     this.initVoice();
   }
@@ -117,6 +118,7 @@ class StudyZenVoice {
 
   stop() {
     this.playbackId += 1;
+    this.currentUtterance = null;
     if (this.synth && (this.synth.speaking || this.synth.pending)) {
       this.synth.cancel();
     }
@@ -134,10 +136,10 @@ class StudyZenVoice {
   }
 
   /**
-   * Chia văn bản tiếng Việt thành các đoạn ngắn <= 180 ký tự theo dấu câu
+   * Chia văn bản tiếng Việt thành các đoạn ngắn <= 130 ký tự theo dấu câu
    */
-  splitTextChunks(text, maxLen = 180) {
-    const sentences = text.split(/(?<=[.!?…,:;])\s+/);
+  splitTextChunks(text, maxLen = 130) {
+    const sentences = text.split(/(?<=[.!?…,:;\n])\s+/);
     const chunks = [];
     let current = '';
 
@@ -178,7 +180,7 @@ class StudyZenVoice {
       return;
     }
 
-    const chunks = this.splitTextChunks(cleanText, 180);
+    const chunks = this.splitTextChunks(cleanText, 130);
     if (chunks.length === 0) {
       if (onEnd) onEnd();
       return;
@@ -205,8 +207,9 @@ class StudyZenVoice {
       };
 
       audio.onerror = () => {
+        // Nếu 1 đoạn ngắn bị lỗi mạng tạm thời, tự động đọc tiếp đoạn sau thay vì dừng hẳn
         this.currentAudio = null;
-        if (onEnd) onEnd();
+        playNext(index + 1);
       };
 
       const playPromise = audio.play();
@@ -259,14 +262,16 @@ class StudyZenVoice {
       }
 
       if (this.synth && viVoice) {
-        // Chia nhỏ từng đoạn để tránh lỗi Chrome tự ngắt speechSynthesis sau ~15 giây
-        const chunks = this.splitTextChunks(cleanText, 180);
+        // Chia nhỏ từng đoạn <= 130 ký tự & giữ tham chiếu currentUtterance để Chrome không GC làm mất onend
+        const chunks = this.splitTextChunks(cleanText, 130);
         const speakChunk = (idx) => {
           if (this.isMuted || currentPlaybackId !== this.playbackId) {
+            this.currentUtterance = null;
             if (onEnd) onEnd();
             return;
           }
           if (idx >= chunks.length) {
+            this.currentUtterance = null;
             if (onEnd) onEnd();
             return;
           }
@@ -276,11 +281,15 @@ class StudyZenVoice {
           utterance.pitch = 1.05;
           utterance.rate = 1.0;
           utterance.volume = 1.0;
-          utterance.onend = () => speakChunk(idx + 1);
+          utterance.onend = () => {
+            setTimeout(() => speakChunk(idx + 1), 30);
+          };
           utterance.onerror = () => {
+            this.currentUtterance = null;
             // Nếu giọng hệ thống lỗi giữa chừng, chuyển sang /api/tts cho phần còn lại
             this.playVietnameseAudioFallback(chunks.slice(idx).join(' '), currentPlaybackId, onEnd);
           };
+          this.currentUtterance = utterance;
           this.synth.speak(utterance);
         };
         speakChunk(0);
