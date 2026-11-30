@@ -8,7 +8,7 @@ import MobileBottomNav from './components/MobileBottomNav';
 import BreathingModal from './components/BreathingModal';
 import LiveChatWidget from './components/LiveChatWidget';
 import { soundFx } from './lib/sound';
-import { recordVisit, getVisitCount } from './lib/supabase';
+import { recordVisit, getVisitCount, syncPendingLocalFeedbacks } from './lib/supabase';
 import questionsData from './data/questions_data.json';
 
 const THEME_STORAGE_KEY = 'studyzen_dark_mode';
@@ -45,9 +45,10 @@ export default function App() {
     setIsDarkMode(prev => !prev);
   };
 
-  // Khởi tạo lượt truy cập
+  // Khởi tạo lượt truy cập & đồng bộ bù đánh giá cục bộ (nếu có)
   useEffect(() => {
     recordVisit().then((count) => setVisitCount(count));
+    syncPendingLocalFeedbacks();
   }, []);
 
   // Đồng bộ trạng thái âm thanh

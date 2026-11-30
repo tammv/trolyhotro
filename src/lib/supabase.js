@@ -231,3 +231,56 @@ export async function getAllFeedbacks() {
   const { data } = await getAllFeedbacksWithStatus();
   return data;
 }
+
+/**
+ * Tự động đồng bộ bù các đánh giá từng lưu cục bộ ở studyzen_feedbacks (Guided10Flow cũ)
+ * lên bảng student_feedbacks trên Supabase khi học sinh mở lại trang web.
+ */
+export async function syncPendingLocalFeedbacks() {
+  if (!isSupabaseConfigured || !supabase) return 0;
+
+  const LEGACY_KEY = 'studyzen_feedbacks';
+  let syncedCount = 0;
+
+  try {
+    const raw = localStorage.getItem(LEGACY_KEY);
+    if (!raw) return 0;
+    const list = JSON.parse(raw);
+    if (!Array.isArray(list) || list.length === 0) return 0;
+
+    let changed = false;
+    for (const item of list) {
+      if (item && !item.synced) {
+        const payload = {
+          student_name: 'Học sinh',
+          grade_class: 'Chung',
+          school_name: 'Trường học',
+          problem_id: item.problemCode || 'unknown',
+          problem_title: item.problemTitle || 'Tình huống gỡ rối',
+          rating: Number(item.rating) || 5,
+          comment: (item.comment || '').trim(),
+        };
+        if (item.createdAt) {
+          payload.created_at = item.createdAt;
+        }
+
+        const { error } = await supabase.from('student_feedbacks').insert([payload]);
+        if (!error) {
+          item.synced = true;
+          changed = true;
+          syncedCount++;
+        } else {
+          console.warn('Lỗi đồng bộ bù feedback Supabase:', error.message || error);
+        }
+      }
+    }
+
+    if (changed) {
+      localStorage.setItem(LEGACY_KEY, JSON.stringify(list));
+    }
+  } catch (err) {
+    console.warn('Lỗi đọc/đồng bộ localStorage feedbacks:', err);
+  }
+
+  return syncedCount;
+}
