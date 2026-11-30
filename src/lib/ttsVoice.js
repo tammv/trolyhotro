@@ -64,6 +64,7 @@ class StudyZenVoice {
     this.isMuted = false;
     this.synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
     this.cachedVoice = null;
+    this.sharedAudio = typeof Audio !== 'undefined' ? new Audio() : null;
     this.currentAudio = null;
     this.currentUtterance = null;
     this.playbackId = 0;
@@ -172,11 +173,13 @@ class StudyZenVoice {
   }
 
   /**
-   * Phát giọng tiếng Việt dự phòng qua Audio khi trình duyệt không có voice vi-VN
+   * Phát giọng tiếng Việt qua /api/tts dùng chung 1 Audio instance (giữ user gesture trên Mobile/Safari)
+   * Nếu /api/tts lỗi (vd: mất mạng), tự động fallback sang giọng vi-VN cục bộ (nếu có).
    */
-  playVietnameseAudioFallback(cleanText, playbackId, onEnd) {
-    if (typeof Audio === 'undefined') {
-      if (onEnd) onEnd();
+  playVietnameseAudio(cleanText, playbackId, onEnd) {
+    const audio = this.sharedAudio;
+    if (!audio) {
+      this.playLocalSpeechFallback(cleanText, playbackId, onEnd);
       return;
     }
 
@@ -198,30 +201,71 @@ class StudyZenVoice {
       }
 
       const url = `/api/tts?q=${encodeURIComponent(chunks[index])}`;
-      const audio = new Audio();
-      audio.src = url;
-      this.currentAudio = audio;
-
       audio.onended = () => {
         playNext(index + 1);
       };
-
       audio.onerror = () => {
-        // Nếu 1 đoạn ngắn bị lỗi mạng tạm thời, tự động đọc tiếp đoạn sau thay vì dừng hẳn
-        this.currentAudio = null;
-        playNext(index + 1);
+        // Nếu chunk lỗi (vd offline), fallback sang giọng hệ thống cho phần còn lại nếu có
+        this.playLocalSpeechFallback(chunks.slice(index).join(' '), playbackId, onEnd, () => {
+          playNext(index + 1);
+        });
       };
+
+      audio.src = url;
+      this.currentAudio = audio;
 
       const playPromise = audio.play();
       if (playPromise && typeof playPromise.catch === 'function') {
         playPromise.catch(() => {
-          this.currentAudio = null;
-          if (onEnd) onEnd();
+          this.playLocalSpeechFallback(chunks.slice(index).join(' '), playbackId, onEnd);
         });
       }
     };
 
     playNext(0);
+  }
+
+  playLocalSpeechFallback(cleanText, playbackId, onEnd, onFail) {
+    let viVoice = this.cachedVoice;
+    if (!viVoice && this.synth) {
+      viVoice = this.findVietnameseVoice(this.synth.getVoices());
+      if (viVoice) this.cachedVoice = viVoice;
+    }
+    if (!this.synth || !viVoice) {
+      if (onFail) onFail();
+      else if (onEnd) onEnd();
+      return;
+    }
+
+    const chunks = this.splitTextChunks(cleanText, 130);
+    const speakChunk = (idx) => {
+      if (this.isMuted || playbackId !== this.playbackId) {
+        this.currentUtterance = null;
+        if (onEnd) onEnd();
+        return;
+      }
+      if (idx >= chunks.length) {
+        this.currentUtterance = null;
+        if (onEnd) onEnd();
+        return;
+      }
+      const utterance = new SpeechSynthesisUtterance(chunks[idx]);
+      utterance.lang = viVoice.lang || 'vi-VN';
+      utterance.voice = viVoice;
+      utterance.pitch = 1.05;
+      utterance.rate = 1.0;
+      utterance.volume = 1.0;
+      utterance.onend = () => {
+        setTimeout(() => speakChunk(idx + 1), 30);
+      };
+      utterance.onerror = () => {
+        this.currentUtterance = null;
+        if (onEnd) onEnd();
+      };
+      this.currentUtterance = utterance;
+      this.synth.speak(utterance);
+    };
+    speakChunk(0);
   }
 
   speak(text, onEnd) {
@@ -237,9 +281,9 @@ class StudyZenVoice {
       // Đảm bảo không xưng "Em" mà xưng "Bạn" khi đọc
       let cleanText = convertEmToBan(text);
 
-      // Làm sạch text (bỏ markdown/dấu ngoặc kép thừa để đọc trôi chảy bằng tiếng Việt)
+      // Làm sạch text (bỏ markdown, dấu ngoặc, ký tự đặc biệt để đọc trôi chảy)
       cleanText = cleanText
-        .replace(/[*_#`~[\]]/g, '')
+        .replace(/[*_#`~[\]|·•→]/g, ' ')
         .replace(/["'“”‘’]/g, '')
         .replace(/\bStudyZen\b/gi, 'Sờ tơ đi Zen')
         .replace(/\b1\b/g, 'một')
@@ -253,50 +297,8 @@ class StudyZenVoice {
         return;
       }
 
-      // Chỉ dùng Web Speech API nếu thiết bị THỰC SỰ có giọng tiếng Việt (vi-VN)
-      // Tuyệt đối không để trình duyệt tự rơi về giọng tiếng Anh mặc định.
-      let viVoice = this.cachedVoice;
-      if (!viVoice && this.synth) {
-        viVoice = this.findVietnameseVoice(this.synth.getVoices());
-        if (viVoice) this.cachedVoice = viVoice;
-      }
-
-      if (this.synth && viVoice) {
-        // Chia nhỏ từng đoạn <= 130 ký tự & giữ tham chiếu currentUtterance để Chrome không GC làm mất onend
-        const chunks = this.splitTextChunks(cleanText, 130);
-        const speakChunk = (idx) => {
-          if (this.isMuted || currentPlaybackId !== this.playbackId) {
-            this.currentUtterance = null;
-            if (onEnd) onEnd();
-            return;
-          }
-          if (idx >= chunks.length) {
-            this.currentUtterance = null;
-            if (onEnd) onEnd();
-            return;
-          }
-          const utterance = new SpeechSynthesisUtterance(chunks[idx]);
-          utterance.lang = viVoice.lang || 'vi-VN';
-          utterance.voice = viVoice;
-          utterance.pitch = 1.05;
-          utterance.rate = 1.0;
-          utterance.volume = 1.0;
-          utterance.onend = () => {
-            setTimeout(() => speakChunk(idx + 1), 30);
-          };
-          utterance.onerror = () => {
-            this.currentUtterance = null;
-            // Nếu giọng hệ thống lỗi giữa chừng, chuyển sang /api/tts cho phần còn lại
-            this.playVietnameseAudioFallback(chunks.slice(idx).join(' '), currentPlaybackId, onEnd);
-          };
-          this.currentUtterance = utterance;
-          this.synth.speak(utterance);
-        };
-        speakChunk(0);
-      } else {
-        // Thiết bị không có giọng tiếng Việt cục bộ -> dùng Audio tiếng Việt qua /api/tts
-        this.playVietnameseAudioFallback(cleanText, currentPlaybackId, onEnd);
-      }
+      // Ưu tiên phát qua /api/tts (ổn định 100%, không bị lỗi treo speechSynthesis trên Chrome/Edge Windows)
+      this.playVietnameseAudio(cleanText, currentPlaybackId, onEnd);
     } catch (err) {
       console.warn('Lỗi phát giọng nói StudyZen:', err);
       if (onEnd) onEnd();
