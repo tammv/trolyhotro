@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { soundFx } from '../lib/sound';
 import { mascotVoice, formatSentenceCase } from '../lib/ttsVoice';
+import { saveStudentSession, saveStudentFeedback } from '../lib/supabase';
 import StudyZenMascot from './StudyZenMascot';
 import confetti from 'canvas-confetti';
 
@@ -114,6 +115,7 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
   const [rating, setRating] = useState(5);
   const [comment, setComment] = useState('');
   const [isFeedbackSubmitted, setIsFeedbackSubmitted] = useState(false);
+  const [isSubmittingFeedback, setIsSubmittingFeedback] = useState(false);
 
   useEffect(() => {
     setScreenIndex(0);
@@ -145,6 +147,24 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
 
   const imgCode = problem.ImageCode || problem.Code;
 
+  const completeGuidedFlow = () => {
+    setIsCompleted(true);
+    soundFx.playSuccess();
+    confetti({ particleCount: 55, spread: 65, origin: { y: 0.7 } });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    saveStudentSession({
+      student_name: 'Học sinh',
+      grade_class: 'Chung',
+      school_name: 'Trường học',
+      problem_id: problem.Code,
+      problem_title: problem.Title,
+      selected_branches: {
+        mode: 'guided10',
+        completed_screens: totalScreens,
+      },
+    });
+  };
+
   const handleGoNext = () => {
     mascotVoice.stop();
     setIsSpeaking(false);
@@ -154,10 +174,7 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
       setIsRevealed(false);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
-      setIsCompleted(true);
-      soundFx.playSuccess();
-      confetti({ particleCount: 55, spread: 65, origin: { y: 0.7 } });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      completeGuidedFlow();
     }
   };
 
@@ -220,32 +237,37 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
     if (lower.includes('kết thúc')) {
       mascotVoice.stop();
       setIsSpeaking(false);
-      setIsCompleted(true);
-      soundFx.playSuccess();
-      confetti({ particleCount: 55, spread: 65, origin: { y: 0.7 } });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      completeGuidedFlow();
       return;
     }
     handleGoNext();
   };
 
-  const handleSubmitFeedback = (e) => {
+  const handleSubmitFeedback = async (e) => {
     e.preventDefault();
+    setIsSubmittingFeedback(true);
     soundFx.playSuccess();
     try {
-      const existing = JSON.parse(localStorage.getItem('studyzen_feedbacks') || '[]');
-      existing.push({
-        problemCode: problem.Code,
-        problemTitle: problem.Title,
+      await saveStudentFeedback({
+        student_name: 'Học sinh',
+        grade_class: 'Chung',
+        school_name: 'Trường học',
+        problem_id: problem.Code,
+        problem_title: problem.Title,
         rating,
         comment: comment.trim(),
-        createdAt: new Date().toISOString(),
       });
-      localStorage.setItem('studyzen_feedbacks', JSON.stringify(existing));
-    } catch {
-      // ignore storage errors
+      setIsFeedbackSubmitted(true);
+      confetti({
+        particleCount: 50,
+        spread: 60,
+        origin: { y: 0.8 },
+      });
+    } catch (err) {
+      console.error('Lỗi gửi đánh giá:', err);
+    } finally {
+      setIsSubmittingFeedback(false);
     }
-    setIsFeedbackSubmitted(true);
   };
 
   const encouragement = ENCOURAGEMENTS[screenIndex % ENCOURAGEMENTS.length];
@@ -521,10 +543,11 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
                 <div className="flex justify-end">
                   <button
                     type="submit"
-                    className="px-6 py-3 rounded-2xl bg-emerald-600 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#059669] flex items-center gap-2 cursor-pointer btn-3d"
+                    disabled={isSubmittingFeedback}
+                    className="px-6 py-3 rounded-2xl bg-emerald-600 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#059669] flex items-center gap-2 cursor-pointer btn-3d disabled:opacity-50"
                   >
                     <Send className="w-4 h-4" />
-                    <span>Gửi đánh giá & Góp ý</span>
+                    <span>{isSubmittingFeedback ? 'Đang gửi...' : 'Gửi đánh giá & Góp ý'}</span>
                   </button>
                 </div>
               </form>
