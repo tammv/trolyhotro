@@ -16,22 +16,22 @@ export default function Header({
 }) {
   return (
     <header className="sticky top-0 z-30 bg-white/90 dark:bg-[#131f24]/90 backdrop-blur-md border-b-2 border-slate-200/80 dark:border-[#37464f] shadow-2xs transition-colors">
-      <div className="max-w-6xl mx-auto px-3.5 sm:px-6 h-16 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-3.5 sm:px-6 h-16 flex items-center justify-between gap-2">
         
         {/* Brand / Logo kiểu Duolingo 3D với Linh vật StudyZen */}
         <div 
           onClick={onGoHome}
-          className="flex items-center gap-2.5 cursor-pointer group select-none"
+          className="flex items-center gap-2 sm:gap-2.5 cursor-pointer group select-none min-w-0"
         >
-          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-500 to-purple-500 flex items-center justify-center p-0.5 shadow-[0_3px_0_#1e40af] group-hover:scale-105 group-active:translate-y-0.5 group-active:shadow-none transition-all overflow-hidden shrink-0">
-            <StudyZenMascot className="w-9 h-9 sm:w-10 sm:h-10 scale-110" animated={false} />
+          <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-blue-50 dark:bg-[#12384a] border-2 border-blue-200 dark:border-[#1c7aa6] flex items-center justify-center shadow-[0_3px_0_#bfdbfe] dark:shadow-none group-hover:scale-105 group-active:translate-y-0.5 group-active:shadow-none transition-all overflow-hidden shrink-0">
+            <img src="/assets/mascot-logo.jpg" alt="StudyZen" className="w-full h-full object-cover" />
           </div>
-          <div>
+          <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <h1 className="font-black text-slate-900 dark:text-[#e6eef2] text-base sm:text-xl tracking-tight group-hover:text-blue-500 transition-colors">
+              <h1 className="font-black text-slate-900 dark:text-[#e6eef2] text-sm sm:text-xl tracking-tight group-hover:text-blue-500 transition-colors whitespace-nowrap">
                 Trợ Lý Gỡ Rối
               </h1>
-              <span className="px-2 py-0.5 text-[11px] font-extrabold bg-blue-100 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] rounded-lg border border-blue-200/80 dark:border-[#1c7aa6]">
+              <span className="px-1.5 sm:px-2 py-0.5 text-[10px] sm:text-[11px] font-extrabold bg-blue-100 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] rounded-lg border border-blue-200/80 dark:border-[#1c7aa6] shrink-0">
                 StudyZen
               </span>
             </div>
