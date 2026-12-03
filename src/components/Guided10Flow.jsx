@@ -51,7 +51,9 @@ function ContentBlocks({ blocks }) {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200 dark:divide-[#2b3c46]">
-                  {(block.rows || []).map((row, rIdx) => (
+                  {(block.rows || []).map((rawRow, rIdx) => {
+                    const row = Array.isArray(rawRow) ? rawRow : [rawRow];
+                    return (
                     <tr
                       key={rIdx}
                       className={
@@ -73,7 +75,8 @@ function ContentBlocks({ blocks }) {
                         </td>
                       ))}
                     </tr>
-                  ))}
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
@@ -198,7 +201,10 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
     blocks.flatMap((b) => {
       if (b.type === 'text') return [b.content];
       if (b.type === 'table') {
-        return (b.rows || []).map((row) => row.filter(Boolean).join(': '));
+        return (b.rows || []).map((rawRow) => {
+          const row = Array.isArray(rawRow) ? rawRow : [rawRow];
+          return row.filter(Boolean).join(': ');
+        });
       }
       return [];
     });
