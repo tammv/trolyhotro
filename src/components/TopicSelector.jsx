@@ -510,7 +510,7 @@ export default function TopicSelector({
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-[#e6eef2] tracking-tight">
                 Chọn vấn đề bạn đang cần{' '}
                 <span className="relative inline-block text-pink-600 dark:text-[#1cb0f6]">
-                  tháo gỡ
+                  gỡ rối
                   <svg
                     className="absolute -bottom-1 left-0 w-full h-2 text-amber-400"
                     viewBox="0 0 120 12"
