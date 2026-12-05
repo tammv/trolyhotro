@@ -10,7 +10,12 @@
 
   body {
     font-family: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background: linear-gradient(180deg, #eff6ff 0%, #f8fbff 55%, #eef6ff 100%);
+    background-color: #eef6ff;
+    background-image: url('/assets/bg-studyzen.jpg');
+    background-size: cover;
+    background-position: center bottom;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: #1e293b;
     margin: 0;
     padding: 0;
@@ -24,6 +29,7 @@
   html.dark body,
   .dark body {
     background: #131f24 !important;
+    background-image: none !important;
     background-color: #131f24 !important;
     color: #e6eef2;
   }
@@ -103,11 +109,13 @@
   border-color: #4b5e6b;
 }
 
-/* Card 3D tactile */
+/* Card 3D / Glassmorphic tactile */
 .card-3d {
-  background: #ffffff;
-  border: 2px solid #dbeafe;
-  box-shadow: 0 4px 0 #dbeafe, 0 8px 20px -6px rgba(37, 99, 235, 0.08);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid #dbeafe;
+  box-shadow: 0 10px 28px -8px rgba(37, 99, 235, 0.12), 0 2px 6px -1px rgba(37, 99, 235, 0.05);
   border-radius: 24px;
   transition: transform 0.25s var(--spring), box-shadow 0.25s var(--spring), border-color 0.2s, background-color 0.2s;
 }
@@ -120,7 +128,7 @@
 @media (hover: hover) {
   .card-3d:hover {
     transform: translateY(-3px);
-    box-shadow: 0 7px 0 #cbd5e1;
+    box-shadow: 0 14px 32px -8px rgba(37, 99, 235, 0.18);
     border-color: #93c5fd;
   }
   .dark .card-3d:hover {

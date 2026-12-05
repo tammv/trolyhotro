@@ -16,6 +16,7 @@ const THEME_STORAGE_KEY = 'studyzen_dark_mode';
 export default function App() {
   const [problems] = useState(questionsData);
   const [selectedProblem, setSelectedProblem] = useState(null);
+  const [isStarted, setIsStarted] = useState(false);
   const [isAdminDashboardOpen, setIsAdminDashboardOpen] = useState(false);
   const [isBreathingModalOpen, setIsBreathingModalOpen] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
@@ -59,6 +60,9 @@ export default function App() {
   // Chọn vấn đề để gỡ rối
   const handleSelectProblem = (prob) => {
     soundFx.playChime();
+    if (prob?.Id) {
+      localStorage.setItem('studyzen_last_problem_id', prob.Id);
+    }
     setSelectedProblem(prob);
   };
 
@@ -66,10 +70,25 @@ export default function App() {
   const handleBackToTopics = () => {
     soundFx.playBack();
     setSelectedProblem(null);
+    setIsStarted(true);
+  };
+
+  // Về trang chủ giới thiệu
+  const handleGoHome = () => {
+    soundFx.playBack();
+    setSelectedProblem(null);
+    setIsStarted(false);
+  };
+
+  // Mở danh sách tình huống (Khám phá)
+  const handleExploreTopics = () => {
+    soundFx.playChime();
+    setSelectedProblem(null);
+    setIsStarted(true);
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-[#131f24] text-slate-800 dark:text-[#e6eef2] flex flex-col font-sans transition-colors duration-250">
+    <div className="min-h-screen bg-transparent dark:bg-[#131f24] text-slate-800 dark:text-[#e6eef2] flex flex-col font-sans transition-colors duration-250">
       
       {/* Background Ambient Chill Music */}
       <BackgroundMusic isPlaying={isMusicPlaying} />
@@ -85,7 +104,9 @@ export default function App() {
         toggleDarkMode={toggleDarkMode}
         onOpenDashboard={() => setIsAdminDashboardOpen(true)}
         onOpenBreathingModal={() => setIsBreathingModalOpen(true)}
-        onGoHome={handleBackToTopics}
+        onGoHome={handleGoHome}
+        onExplore={handleExploreTopics}
+        activeTab={selectedProblem || isStarted ? 'explore' : 'home'}
       />
 
       {/* Main Content Area */}
@@ -93,6 +114,8 @@ export default function App() {
         {!selectedProblem ? (
           <TopicSelector
             problems={problems}
+            isStarted={isStarted}
+            setIsStarted={setIsStarted}
             onSelectProblem={handleSelectProblem}
             onOpenBreathingModal={() => setIsBreathingModalOpen(true)}
           />
@@ -105,7 +128,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="mt-12 sm:mt-16 border-t-2 border-slate-200 dark:border-[#37464f] bg-white dark:bg-[#1c2b33] py-8 text-center text-xs text-slate-500 dark:text-[#8fa5b1] pb-24 sm:pb-8 transition-colors">
+      <footer className="mt-12 sm:mt-16 border-t border-blue-100/80 dark:border-[#37464f] bg-white/75 dark:bg-[#1c2b33] backdrop-blur-md py-8 text-center text-xs text-slate-500 dark:text-[#8fa5b1] pb-24 sm:pb-8 transition-colors">
         <div className="max-w-6xl mx-auto px-4 space-y-2">
           <p className="font-bold text-slate-700 dark:text-[#e6eef2]">
             Trợ Lý Gỡ Rối Học Tập - Công cụ hỗ trợ học sinh THPT nhận diện, ứng phó với khó khăn học tập và quản lý căng thẳng nhằm nâng cao năng lực tự giải quyết vấn đề.

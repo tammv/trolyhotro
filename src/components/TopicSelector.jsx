@@ -128,10 +128,11 @@ const ITEMS_PER_PAGE = 6;
 
 export default function TopicSelector({ 
   problems, 
+  isStarted,
+  setIsStarted,
   onSelectProblem,
   onOpenBreathingModal
 }) {
-  const [isStarted, setIsStarted] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
   const [previewProblem, setPreviewProblem] = useState(null);
@@ -255,171 +256,232 @@ export default function TopicSelector({
     setPreviewProblem(prob);
   };
 
+  const handleResumeRecent = () => {
+    const lastId = localStorage.getItem('studyzen_last_problem_id');
+    const found = lastId ? categorizedProblems.find((p) => p.Id === lastId) : null;
+    if (found) {
+      onSelectProblem(found);
+    } else {
+      handleStart();
+    }
+  };
+
   return (
-    <div className="py-4 sm:py-10">
+    <div className="py-4 sm:py-8">
       
       {/* ============================================================== */}
-      {/* 1. MÀN HÌNH CHÀO ĐÓN (HERO 3D DUOLINGO KẾ THỪA TỪ FILE HTML)    */}
+      {/* 1. MÀN HÌNH CHÀO ĐÓN (HERO THOÁNG TRÊN NỀN STUDY-ZEN)          */}
       {/* ============================================================== */}
       {!isStarted ? (
-        <div className="max-w-5xl mx-auto px-3 sm:px-4 py-4 sm:py-8 animate-fade-in-up">
+        <div className="max-w-5xl mx-auto px-2 sm:px-4 py-2 sm:py-6 animate-fade-in-up">
 
-          {/* Hero Card 2 cột kiểu StudyZen pastel mềm mại */}
-          <div className="bg-white/95 dark:bg-[#1c2b33] rounded-3xl border-2 border-blue-100 dark:border-[#37464f] shadow-[0_8px_30px_rgba(37,99,235,0.08)] dark:shadow-none p-5 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-7 sm:gap-8 items-center transition-colors">
+          {/* Hero 2 cột thoáng trực tiếp trên nền minh họa */}
+          <div className="py-4 sm:py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Cột trái: Thông điệp đồng cảm */}
             <div className="lg:col-span-7 space-y-4 sm:space-y-5 text-left">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] text-xs font-black border border-blue-200 dark:border-[#1c7aa6]">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 dark:bg-[#12384a] backdrop-blur-sm text-blue-700 dark:text-[#1cb0f6] text-xs font-extrabold border border-blue-200/80 dark:border-[#1c7aa6] shadow-2xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
                 <span>Góc nhỏ bình tâm · Không chấm điểm · Không phán xét</span>
               </div>
 
-              <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-[#e6eef2] tracking-tight leading-tight">
-                Chào bạn, hôm nay <span className="text-blue-600 dark:text-[#1cb0f6]">việc học</span> của bạn thế nào?
+              <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-slate-900 dark:text-[#e6eef2] tracking-tight leading-[1.18]">
+                Chào bạn, hôm nay{' '}
+                <span className="relative inline-block text-blue-600 dark:text-[#1cb0f6]">
+                  việc học
+                  <svg
+                    className="absolute -bottom-1.5 left-0 w-full h-2.5 text-amber-400"
+                    viewBox="0 0 120 12"
+                    preserveAspectRatio="none"
+                  >
+                    <path d="M2 8 Q 60 1, 118 7" stroke="currentColor" strokeWidth="4" fill="none" strokeLinecap="round" />
+                  </svg>
+                </span>{' '}
+                của bạn thế nào?
               </h1>
 
-              <div className="rounded-2xl bg-blue-50/60 dark:bg-[#243640] border-2 border-blue-100 dark:border-[#37464f] p-4 sm:p-5">
-                <p className="text-sm sm:text-base md:text-lg font-bold text-slate-700 dark:text-[#d1e1ea] leading-relaxed italic">
+              <div className="rounded-2xl bg-white/75 dark:bg-[#1c2b33]/90 backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] p-4 sm:p-5 shadow-[0_6px_20px_-6px_rgba(37,99,235,0.1)]">
+                <p className="text-sm sm:text-base font-bold text-slate-700 dark:text-[#d1e1ea] leading-relaxed italic">
                   “Bạn không cần phải giỏi ngay từ đầu. Bạn chỉ cần có một nơi giúp mình hiểu rõ hơn và tiến bộ từng ngày.”
                 </p>
               </div>
 
               <p className="text-sm sm:text-base text-slate-600 dark:text-[#b2c4ce] leading-relaxed font-medium">
-                Mắc kẹt trước một bài tập khó hay lo lắng khi nhận lại bài kiểm tra là điều rất tự nhiên. Hãy chọn nút thắt bạn đang gặp, chúng mình sẽ cùng tháo gỡ từng chút một nhé.
+                StudyZen luôn ở đây để lắng nghe, giải đáp và đồng hành cùng bạn tháo gỡ từng nút thắt trong học tập.
               </p>
 
               {/* 2 Nút hành động chính */}
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
                 <button
                   onClick={handleStart}
-                  className="px-6 py-4 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:brightness-105 active:translate-y-0.5 text-white text-sm sm:text-base font-black shadow-[0_5px_0_#1e3a8a] active:shadow-[0_1px_0_#1e3a8a] transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d whitespace-nowrap"
+                  className="px-6 py-3.5 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 hover:brightness-105 active:translate-y-0.5 text-white text-sm sm:text-base font-black shadow-[0_8px_20px_-4px_rgba(37,99,235,0.45)] transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
                 >
-                  <Sparkles className="w-4 h-4 text-yellow-300 shrink-0" />
-                  <span>Bắt đầu gỡ rối nhẹ nhàng</span>
+                  <Sparkles className="w-4 h-4 text-yellow-200 shrink-0" />
+                  <span>Bắt đầu gỡ rối nhé!</span>
                   <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
 
                 <button
-                  onClick={onOpenBreathingModal}
-                  className="px-5 py-4 rounded-full bg-white dark:bg-[#243640] hover:bg-teal-50/70 dark:hover:bg-[#2e424e] text-teal-700 dark:text-[#2dd4bf] border-2 border-teal-200 dark:border-[#0d9488] shadow-[0_4px_0_#99f6e4] dark:shadow-none font-black text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d whitespace-nowrap"
+                  onClick={handleResumeRecent}
+                  className="px-5 py-3.5 rounded-full bg-white/90 dark:bg-[#243640] hover:bg-white dark:hover:bg-[#2e424e] text-slate-700 dark:text-[#e6eef2] border border-blue-200/80 dark:border-[#37464f] shadow-sm font-extrabold text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
                 >
-                  <Wind className="w-4 h-4 text-teal-600 dark:text-[#2dd4bf] shrink-0" />
-                  <span>Hạ nhiệt 60 giây</span>
+                  <Clock className="w-4 h-4 text-blue-600 dark:text-[#1cb0f6] shrink-0" />
+                  <span>Học lại gần đây</span>
                 </button>
               </div>
             </div>
 
-            {/* Cột phải: Mascot giọt nước đọc sách 3D & Lời chào */}
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="w-full max-w-sm rounded-3xl bg-gradient-to-br from-[#eff6ff] via-[#e0f2fe] to-[#eef2ff] dark:from-[#1b2b34] dark:via-[#1e303b] dark:to-[#172630] p-5 sm:p-6 border-2 border-blue-200/80 dark:border-[#37464f] shadow-[0_6px_0_#dbeafe] dark:shadow-none flex flex-col items-center text-center relative overflow-hidden group">
-                
-                {/* Bong bóng hội thoại tương tác */}
-                <div className="relative mb-3 bg-white dark:bg-[#243640] px-4 py-2.5 rounded-2xl border-2 border-blue-200 dark:border-[#37464f] shadow-sm max-w-[280px]">
-                  <p className="text-xs sm:text-sm font-black text-slate-800 dark:text-[#e6eef2] leading-snug">
-                    “Cùng StudyZen vượt qua mọi khó khăn nhé! ✨”
-                  </p>
-                  <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-white dark:bg-[#243640] border-r-2 border-b-2 border-blue-200 dark:border-[#37464f] rotate-45"></div>
-                </div>
+            {/* Cột phải: Mascot giọt nước đội mũ cử nhân & Lời chào */}
+            <div className="lg:col-span-5 flex flex-col items-center text-center relative">
+              {/* Bong bóng hội thoại */}
+              <div className="relative mb-2 bg-white/95 dark:bg-[#243640] px-4 py-2.5 rounded-2xl border border-blue-100 dark:border-[#37464f] shadow-md max-w-[260px]">
+                <p className="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-[#e6eef2] leading-snug">
+                  “Cùng StudyZen vượt qua mọi khó khăn nhé!” ✨
+                </p>
+                <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-white dark:bg-[#243640] border-r border-b border-blue-100 dark:border-[#37464f] rotate-45"></div>
+              </div>
 
-                {/* Hình Mascot StudyZen đọc sách */}
-                <div 
-                  className="cursor-pointer transition-transform hover:scale-105 active:scale-95 rounded-2xl overflow-hidden shadow-md border-2 border-white/80 dark:border-[#37464f] bg-white"
-                  onClick={() => {
-                    soundFx.playPop();
+              {/* Hình Mascot đội mũ cử nhân */}
+              <div
+                className="cursor-pointer transition-transform hover:scale-105 active:scale-95"
+                onClick={() => {
+                  soundFx.playPop();
+                  setIsMascotSpeaking(true);
+                  mascotVoice.speak(
+                    "Chào bạn! Mình là StudyZen. Hôm nay chúng mình cùng tháo gỡ khó khăn trong học tập nhé!",
+                    () => setIsMascotSpeaking(false)
+                  );
+                }}
+                title="Bấm vào StudyZen để nghe lời chào!"
+              >
+                <img
+                  src="/assets/mascot-grad.jpg"
+                  alt="Mascot StudyZen đội mũ cử nhân"
+                  className="w-56 h-56 sm:w-64 sm:h-64 object-contain mix-blend-multiply dark:mix-blend-normal dark:bg-white/95 dark:p-2 dark:rounded-3xl [mask-image:radial-gradient(circle,black_64%,transparent_78%)] dark:[mask-image:none]"
+                />
+              </div>
+
+              {/* Nút nghe lời chào */}
+              <button
+                type="button"
+                onClick={() => {
+                  if (isMascotSpeaking) {
+                    mascotVoice.stop();
+                    setIsMascotSpeaking(false);
+                  } else {
+                    soundFx.playChime();
                     setIsMascotSpeaking(true);
                     mascotVoice.speak(
-                      "Chào bạn! Mình là StudyZen. Hôm nay chúng mình cùng tháo gỡ khó khăn trong học tập nhé!",
+                      "Chào bạn, hôm nay chúng ta cùng học gì nhé!",
                       () => setIsMascotSpeaking(false)
                     );
-                  }}
-                  title="Bấm vào StudyZen để nghe lời chào!"
-                >
-                  <img
-                    src="/assets/mascot-home.jpg"
-                    alt="Mascot StudyZen đang đọc sách"
-                    className="w-44 h-44 sm:w-52 sm:h-52 object-cover"
-                  />
-                </div>
-
-                {/* Nút nghe lời chào từ linh vật */}
-                <button
-                  type="button"
-                  onClick={() => {
-                    if (isMascotSpeaking) {
-                      mascotVoice.stop();
-                      setIsMascotSpeaking(false);
-                    } else {
-                      soundFx.playChime();
-                      setIsMascotSpeaking(true);
-                      mascotVoice.speak(
-                        "Chào bạn, hôm nay chúng ta cùng học gì nhé!",
-                        () => setIsMascotSpeaking(false)
-                      );
-                    }
-                  }}
-                  className={`mt-3.5 inline-flex items-center gap-1.5 px-4 py-2 rounded-full transition-all border shadow-xs cursor-pointer text-xs font-bold ${
-                    isMascotSpeaking 
-                      ? 'bg-blue-600 text-white border-blue-600 shadow-[0_2px_0_#1d4ed8]' 
-                      : 'bg-white hover:bg-blue-50 dark:bg-[#12384a] dark:hover:bg-[#18485e] text-blue-700 dark:text-[#1cb0f6] border-blue-200 dark:border-[#1c7aa6]'
-                  }`}
-                >
-                  <Volume2 className={`w-3.5 h-3.5 ${isMascotSpeaking ? 'animate-bounce text-white' : 'animate-pulse'}`} />
-                  <span>{isMascotSpeaking ? 'StudyZen đang nói...' : 'Nghe StudyZen chào bạn ✨'}</span>
-                </button>
-              </div>
+                  }
+                }}
+                className={`mt-2 inline-flex items-center gap-1.5 px-4 py-2 rounded-full transition-all border shadow-xs cursor-pointer text-xs font-bold ${
+                  isMascotSpeaking
+                    ? 'bg-blue-600 text-white border-blue-600'
+                    : 'bg-white/90 hover:bg-white dark:bg-[#12384a] dark:hover:bg-[#18485e] text-blue-700 dark:text-[#1cb0f6] border-blue-200 dark:border-[#1c7aa6]'
+                }`}
+              >
+                <Volume2 className={`w-3.5 h-3.5 ${isMascotSpeaking ? 'animate-bounce text-white' : 'animate-pulse'}`} />
+                <span>{isMascotSpeaking ? 'StudyZen đang nói...' : 'Nghe StudyZen chào bạn ✨'}</span>
+              </button>
             </div>
 
           </div>
 
-          {/* 4 Thẻ tiện ích nổi bật (Responsive 1-2-4 cột) */}
-          <div className="mt-6 sm:mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left px-1">
-            <div className="p-4 rounded-2xl bg-white dark:bg-[#1c2b33] border-2 border-blue-100 dark:border-[#37464f] shadow-[0_3px_0_#dbeafe] dark:shadow-none flex items-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-[#12384a] text-blue-600 dark:text-[#1cb0f6] flex items-center justify-center shrink-0">
-                <CheckCircle2 className="w-5 h-5" />
+          {/* 4 Thẻ tiện ích bấm được trực tiếp (theo mẫu Hình 2) */}
+          <div className="mt-4 sm:mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left">
+            <button
+              type="button"
+              onClick={handleStart}
+              className="p-3.5 sm:p-4 rounded-2xl bg-white/88 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_22px_-8px_rgba(37,99,235,0.12)] hover:-translate-y-0.5 hover:border-blue-300 transition-all flex items-center justify-between gap-3 cursor-pointer text-left"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-10 h-10 rounded-full bg-blue-100/80 dark:bg-[#12384a] text-blue-600 dark:text-[#1cb0f6] flex items-center justify-center shrink-0">
+                  <CheckCircle2 className="w-5 h-5" />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm whitespace-nowrap">{problems.length} tình huống</div>
+                  <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium whitespace-nowrap">
+                    Gỡ rối từng bước
+                  </p>
+                </div>
               </div>
-              <div>
-                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">{problems.length} tình huống</div>
-                <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium mt-0.5 leading-relaxed">
-                  Gỡ từng bước từ bài tập, thi cử đến tâm lý.
-                </p>
-              </div>
-            </div>
+              <span className="w-7 h-7 rounded-full bg-blue-50 dark:bg-[#243640] text-blue-600 dark:text-[#1cb0f6] flex items-center justify-center shrink-0">
+                <ArrowRight className="w-3.5 h-3.5" />
+              </span>
+            </button>
 
-            <div className="p-4 rounded-2xl bg-white dark:bg-[#1c2b33] border-2 border-teal-100 dark:border-[#37464f] shadow-[0_3px_0_#ccfbf1] dark:shadow-none flex items-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-teal-50 dark:bg-[#12384a] text-teal-600 dark:text-[#2dd4bf] flex items-center justify-center shrink-0">
-                <Wind className="w-5 h-5" />
+            <button
+              type="button"
+              onClick={onOpenBreathingModal}
+              className="p-3.5 sm:p-4 rounded-2xl bg-white/88 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_22px_-8px_rgba(37,99,235,0.12)] hover:-translate-y-0.5 hover:border-teal-300 transition-all flex items-center justify-between gap-3 cursor-pointer text-left"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-10 h-10 rounded-full bg-teal-100/80 dark:bg-[#12384a] text-teal-600 dark:text-[#2dd4bf] flex items-center justify-center shrink-0">
+                  <Wind className="w-5 h-5" />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm whitespace-nowrap">Hạ nhiệt 60 giây</div>
+                  <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium whitespace-nowrap">
+                    Thư giãn & thở đều
+                  </p>
+                </div>
               </div>
-              <div>
-                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">Hạ nhiệt 60 giây</div>
-                <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium mt-0.5 leading-relaxed">
-                  Ngắm thiên nhiên, nghe nhạc nhẹ và thở đều.
-                </p>
-              </div>
-            </div>
+              <span className="w-7 h-7 rounded-full bg-teal-50 dark:bg-[#243640] text-teal-600 dark:text-[#2dd4bf] flex items-center justify-center shrink-0">
+                <ArrowRight className="w-3.5 h-3.5" />
+              </span>
+            </button>
 
-            <div className="p-4 rounded-2xl bg-white dark:bg-[#1c2b33] border-2 border-indigo-100 dark:border-[#37464f] shadow-[0_3px_0_#e0e7ff] dark:shadow-none flex items-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-[#12384a] text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-                <Volume2 className="w-5 h-5" />
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playChime();
+                setIsMascotSpeaking(true);
+                mascotVoice.speak(
+                  "Mỗi bước hướng dẫn đều có nút Nghe đọc dịu êm bằng tiếng Việt để đồng hành cùng bạn.",
+                  () => setIsMascotSpeaking(false)
+                );
+              }}
+              className="p-3.5 sm:p-4 rounded-2xl bg-white/88 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_22px_-8px_rgba(37,99,235,0.12)] hover:-translate-y-0.5 hover:border-indigo-300 transition-all flex items-center justify-between gap-3 cursor-pointer text-left"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-10 h-10 rounded-full bg-indigo-100/80 dark:bg-[#12384a] text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+                  <Volume2 className="w-5 h-5" />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm whitespace-nowrap">Nghe đọc dịu êm</div>
+                  <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium whitespace-nowrap">
+                    Đọc từng bước
+                  </p>
+                </div>
               </div>
-              <div>
-                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">Nghe đọc dịu êm</div>
-                <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium mt-0.5 leading-relaxed">
-                  Hỗ trợ đọc thành tiếng từng bước hướng dẫn.
-                </p>
-              </div>
-            </div>
+              <span className="w-7 h-7 rounded-full bg-indigo-50 dark:bg-[#243640] text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+                <ArrowRight className="w-3.5 h-3.5" />
+              </span>
+            </button>
 
-            <div className="p-4 rounded-2xl bg-white dark:bg-[#1c2b33] border-2 border-purple-100 dark:border-[#37464f] shadow-[0_3px_0_#f3e8ff] dark:shadow-none flex items-start gap-3">
-              <div className="w-10 h-10 rounded-xl bg-purple-50 dark:bg-[#12384a] text-purple-600 dark:text-purple-400 flex items-center justify-center shrink-0">
-                <ShieldCheck className="w-5 h-5" />
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new CustomEvent('studyzen:open-chat'))}
+              className="p-3.5 sm:p-4 rounded-2xl bg-white/88 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_22px_-8px_rgba(37,99,235,0.12)] hover:-translate-y-0.5 hover:border-pink-300 transition-all flex items-center justify-between gap-3 cursor-pointer text-left"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-10 h-10 rounded-full bg-pink-100/80 dark:bg-[#12384a] text-pink-600 dark:text-pink-400 flex items-center justify-center shrink-0">
+                  <Heart className="w-5 h-5" />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm whitespace-nowrap">Luôn đồng hành</div>
+                  <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium whitespace-nowrap">
+                    Chat ẩn danh 0đ
+                  </p>
+                </div>
               </div>
-              <div>
-                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">Ẩn danh & 0đ</div>
-                <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium mt-0.5 leading-relaxed">
-                  Không cần đăng nhập, có kênh chat riêng với cô.
-                </p>
-              </div>
-            </div>
+              <span className="w-7 h-7 rounded-full bg-pink-50 dark:bg-[#243640] text-pink-600 dark:text-pink-400 flex items-center justify-center shrink-0">
+                <ArrowRight className="w-3.5 h-3.5" />
+              </span>
+            </button>
           </div>
 
         </div>
@@ -429,66 +491,86 @@ export default function TopicSelector({
         /* ============================================================== */
         <div className="animate-fade-in-up pb-16 sm:pb-8">
           
-          {/* Header danh sách + NÚT QUAY LẠI TRANG GIỚI THIỆU THIẾT KẾ ĐẸP 3D */}
-          <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8 px-3">
-            
-            <div className="flex items-center justify-center mb-4">
+          {/* Header danh sách kiểu Hình 3: nút quay lại bên trái, tiêu đề giữa, mascot kính lúp bên phải */}
+          <div className="relative max-w-5xl mx-auto mb-6 sm:mb-8 px-2 sm:px-4">
+            <div className="flex items-center justify-center sm:justify-start mb-4">
               <button
                 onClick={() => {
                   soundFx.playBack();
                   setIsStarted(false);
                 }}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white dark:bg-[#1c2b33] text-slate-700 dark:text-[#e6eef2] hover:text-blue-600 dark:hover:text-[#1cb0f6] border-2 border-slate-200 dark:border-[#37464f] hover:border-blue-300 dark:hover:border-[#1cb0f6] shadow-[0_3px_0_#e2e8f0] dark:shadow-[0_3px_0_#243640] text-xs sm:text-sm font-bold transition-all cursor-pointer btn-3d"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 dark:bg-[#1c2b33] backdrop-blur-md text-slate-700 dark:text-[#e6eef2] hover:text-blue-600 dark:hover:text-[#1cb0f6] border border-blue-100 dark:border-[#37464f] shadow-sm text-xs sm:text-sm font-bold transition-all cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4 text-slate-400" />
                 <span>Quay lại trang giới thiệu</span>
               </button>
             </div>
 
-            <h2 className="text-xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-[#e6eef2] tracking-tight">
-              Chọn vấn đề bạn đang cần <span className="text-blue-600 dark:text-[#1cb0f6]">tháo gỡ</span>
-            </h2>
-            <p className="mt-1.5 text-xs sm:text-sm text-slate-600 dark:text-[#8fa5b1] font-medium">
-              Chọn tình huống gần nhất với hoàn cảnh hiện tại của bạn:
-            </p>
+            <div className="text-center max-w-2xl mx-auto relative">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-[#e6eef2] tracking-tight">
+                Chọn vấn đề bạn đang cần{' '}
+                <span className="relative inline-block text-blue-600 dark:text-[#1cb0f6]">
+                  tháo gỡ
+                  <svg
+                    className="absolute -bottom-1 left-0 w-full h-2 text-amber-400"
+                    viewBox="0 0 120 12"
+                    preserveAspectRatio="none"
+                  >
+                    <path d="M2 8 Q 60 1, 118 7" stroke="currentColor" strokeWidth="4" fill="none" strokeLinecap="round" />
+                  </svg>
+                </span>
+              </h2>
+              <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-[#8fa5b1] font-medium">
+                Hãy chọn tình huống gần nhất với hoàn cảnh hiện tại của bạn. StudyZen luôn sẵn sàng đồng hành.
+              </p>
 
-            {/* Mascot mini banner */}
-            <div className="mt-3 inline-flex items-center gap-2.5 px-4 py-2 rounded-2xl bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-[#1b2a34] dark:to-[#172630] border border-blue-200 dark:border-[#1c7aa6] text-blue-900 dark:text-[#bae6fd] text-xs font-bold shadow-xs">
-              <StudyZenMascot className="w-7 h-7 shrink-0" variant="talking" animated={false} />
-              <span>StudyZen ở đây để đồng hành cùng bạn · Cứ thong thả chọn nhé! ✨</span>
-            </div>
-
-            {/* Ô tìm kiếm thông minh dạng pill mềm mại */}
-            <div className="mt-5 relative max-w-xl mx-auto">
-              <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-blue-500">
-                <Search className="w-5 h-5" />
+              {/* Ô tìm kiếm thông minh dạng pill với nút tròn xanh bên phải */}
+              <div className="mt-5 relative max-w-xl mx-auto">
+                <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-blue-500">
+                  <Search className="w-5 h-5" />
+                </div>
+                <input
+                  type="text"
+                  placeholder="Bạn đang gặp khó khăn gì? Hãy chia sẻ với StudyZen..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className="w-full pl-11 pr-20 py-3.5 rounded-full bg-white/95 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_24px_-6px_rgba(37,99,235,0.12)] dark:shadow-none text-slate-900 dark:text-[#e6eef2] focus:outline-hidden focus:border-blue-400 text-sm font-semibold transition-all"
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery('')}
+                    aria-label="Xóa tìm kiếm"
+                    className="absolute inset-y-0 right-12 pr-2 flex items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                )}
+                <span className="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-blue-100/90 dark:bg-[#12384a] text-blue-600 dark:text-[#1cb0f6] flex items-center justify-center pointer-events-none">
+                  <ArrowRight className="w-4 h-4" />
+                </span>
               </div>
-              <input
-                type="text"
-                placeholder="Nhập tự nhiên (vd: sợ điểm thấp, ngại hỏi cô, hay trì hoãn, mất ngủ...)"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-11 pr-11 py-3.5 rounded-full bg-white dark:bg-[#1c2b33] border-2 border-blue-200 dark:border-[#37464f] shadow-[0_4px_0_#dbeafe] dark:shadow-none text-slate-900 dark:text-[#e6eef2] focus:outline-hidden focus:border-blue-500 text-sm font-semibold transition-all"
-              />
-              {searchQuery && (
-                <button
-                  type="button"
-                  onClick={() => setSearchQuery('')}
-                  aria-label="Xóa tìm kiếm"
-                  className="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
-                >
-                  <X className="w-4 h-4" />
-                </button>
+              {searchQuery.trim() && (
+                <p className="mt-2 text-xs font-bold text-slate-500 dark:text-[#8fa5b1]">
+                  Tìm thấy <span className="text-blue-600 dark:text-[#1cb0f6]">{filteredProblems.length}</span> tình huống phù hợp
+                </p>
               )}
             </div>
-            {searchQuery.trim() && (
-              <p className="mt-2 text-xs font-bold text-slate-500 dark:text-[#8fa5b1]">
-                Tìm thấy <span className="text-blue-600 dark:text-[#1cb0f6]">{filteredProblems.length}</span> tình huống phù hợp
-              </p>
-            )}
+
+            {/* Mascot cầm kính lúp góc phải trên Desktop */}
+            <div className="hidden lg:flex flex-col items-center absolute right-2 top-6 pointer-events-none select-none">
+              <div className="bg-white/95 dark:bg-[#243640] px-3 py-1.5 rounded-2xl border border-blue-100 dark:border-[#37464f] shadow-sm text-[11px] font-extrabold text-slate-700 dark:text-[#e6eef2] mb-1">
+                Mình luôn ở đây để giúp bạn nhé! 💙
+              </div>
+              <img
+                src="/assets/mascot-search.jpg"
+                alt="StudyZen cầm kính lúp"
+                className="w-28 h-28 object-contain mix-blend-multiply dark:mix-blend-normal dark:bg-white/95 dark:p-1.5 dark:rounded-2xl [mask-image:radial-gradient(circle,black_64%,transparent_78%)] dark:[mask-image:none]"
+              />
+            </div>
 
             {/* Phân loại Pills mềm mại */}
-            <div className="flex flex-wrap items-center justify-center gap-2 mt-4 sm:mt-5">
+            <div className="flex flex-wrap items-center justify-center gap-2 mt-5">
               {[
                 { id: 'all', label: `Tất cả (${categoryCounts.all})` },
                 { id: 'homework', label: `Bài tập (${categoryCounts.homework})` },
@@ -502,10 +584,10 @@ export default function TopicSelector({
                     soundFx.playChime();
                     setActiveCategory(cat.id);
                   }}
-                  className={`px-3.5 py-2 sm:px-4 rounded-full text-xs font-black transition-all cursor-pointer btn-3d ${
+                  className={`px-3.5 py-2 sm:px-4 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
                     activeCategory === cat.id
-                      ? 'bg-blue-600 text-white border-2 border-blue-600 shadow-[0_3px_0_#1d4ed8]'
-                      : 'bg-white dark:bg-[#1c2b33] text-slate-600 dark:text-[#8fa5b1] border-2 border-blue-100 dark:border-[#37464f] shadow-[0_3px_0_#dbeafe] dark:shadow-none hover:bg-blue-50/70 dark:hover:bg-[#243640]'
+                      ? 'bg-blue-600 text-white shadow-[0_4px_12px_rgba(37,99,235,0.35)] border border-blue-600'
+                      : 'bg-white/90 dark:bg-[#1c2b33] backdrop-blur-sm text-slate-600 dark:text-[#8fa5b1] border border-blue-100/90 dark:border-[#37464f] hover:bg-white dark:hover:bg-[#243640]'
                   }`}
                 >
                   {cat.label}
