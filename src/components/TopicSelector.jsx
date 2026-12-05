@@ -307,7 +307,7 @@ export default function TopicSelector({
               </div>
 
               <p className="text-sm sm:text-base text-slate-600 dark:text-[#b2c4ce] leading-relaxed font-medium">
-                StudyZen luôn ở đây để lắng nghe, giải đáp và đồng hành cùng bạn tháo gỡ từng nút thắt trong học tập.
+                Trợ lý gỡ rối học tập luôn ở đây để lắng nghe, giải đáp và đồng hành cùng bạn tháo gỡ từng nút thắt trong học tập.
               </p>
 
               {/* 2 Nút hành động chính */}
@@ -336,7 +336,7 @@ export default function TopicSelector({
               {/* Bong bóng hội thoại */}
               <div className="relative mb-2 bg-white/95 dark:bg-[#243640] px-4 py-2.5 rounded-2xl border border-blue-100 dark:border-[#37464f] shadow-md max-w-[260px]">
                 <p className="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-[#e6eef2] leading-snug">
-                  “Cùng StudyZen vượt qua mọi khó khăn nhé!” ✨
+                  “Cùng Trợ lý gỡ rối học tập vượt qua mọi khó khăn nhé!” ✨
                 </p>
                 <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-white dark:bg-[#243640] border-r border-b border-blue-100 dark:border-[#37464f] rotate-45"></div>
               </div>
@@ -348,15 +348,15 @@ export default function TopicSelector({
                   soundFx.playPop();
                   setIsMascotSpeaking(true);
                   mascotVoice.speak(
-                    "Chào bạn! Mình là StudyZen. Hôm nay chúng mình cùng tháo gỡ khó khăn trong học tập nhé!",
+                    "Chào bạn! Mình là Trợ lý gỡ rối học tập. Hôm nay chúng mình cùng tháo gỡ khó khăn trong học tập nhé!",
                     () => setIsMascotSpeaking(false)
                   );
                 }}
-                title="Bấm vào StudyZen để nghe lời chào!"
+                title="Bấm vào Trợ lý gỡ rối học tập để nghe lời chào!"
               >
                 <img
                   src="/assets/mascot-grad.jpg"
-                  alt="Mascot StudyZen đội mũ cử nhân"
+                  alt="Trợ lý gỡ rối học tập đội mũ cử nhân"
                   className="w-56 h-56 sm:w-64 sm:h-64 object-contain mix-blend-multiply dark:mix-blend-normal dark:bg-white/95 dark:p-2 dark:rounded-3xl [mask-image:radial-gradient(circle,black_64%,transparent_78%)] dark:[mask-image:none]"
                 />
               </div>
@@ -384,7 +384,7 @@ export default function TopicSelector({
                 }`}
               >
                 <Volume2 className={`w-3.5 h-3.5 ${isMascotSpeaking ? 'animate-bounce text-white' : 'animate-pulse'}`} />
-                <span>{isMascotSpeaking ? 'StudyZen đang nói...' : 'Nghe StudyZen chào bạn ✨'}</span>
+                <span>{isMascotSpeaking ? 'Trợ lý đang nói...' : 'Nghe lời chào từ Trợ lý ✨'}</span>
               </button>
             </div>
 
@@ -521,7 +521,7 @@ export default function TopicSelector({
                 </span>
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-slate-600 dark:text-[#8fa5b1] font-medium">
-                Hãy chọn tình huống gần nhất với hoàn cảnh hiện tại của bạn. StudyZen luôn sẵn sàng đồng hành.
+                Hãy chọn tình huống gần nhất với hoàn cảnh hiện tại của bạn. Trợ lý gỡ rối học tập luôn sẵn sàng đồng hành.
               </p>
 
               {/* Ô tìm kiếm thông minh dạng pill với nút tròn xanh bên phải */}
@@ -531,7 +531,7 @@ export default function TopicSelector({
                 </div>
                 <input
                   type="text"
-                  placeholder="Bạn đang gặp khó khăn gì? Hãy chia sẻ với StudyZen..."
+                  placeholder="Bạn đang gặp khó khăn gì? Hãy chia sẻ với Trợ lý gỡ rối học tập..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-11 pr-20 py-3.5 rounded-full bg-white/95 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_24px_-6px_rgba(37,99,235,0.12)] dark:shadow-none text-slate-900 dark:text-[#e6eef2] focus:outline-hidden focus:border-blue-400 text-sm font-semibold transition-all"
@@ -564,7 +564,7 @@ export default function TopicSelector({
               </div>
               <img
                 src="/assets/mascot-search.jpg"
-                alt="StudyZen cầm kính lúp"
+                alt="Trợ lý gỡ rối học tập cầm kính lúp"
                 className="w-28 h-28 object-contain mix-blend-multiply dark:mix-blend-normal dark:bg-white/95 dark:p-1.5 dark:rounded-2xl [mask-image:radial-gradient(circle,black_64%,transparent_78%)] dark:[mask-image:none]"
               />
             </div>

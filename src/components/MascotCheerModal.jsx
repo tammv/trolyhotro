@@ -72,7 +72,7 @@ export default function MascotCheerModal({
         {/* Tag trạng thái */}
         <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-blue-100 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] text-xs font-black border border-blue-200 dark:border-[#1c7aa6] shadow-xs">
           <Sparkles className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400" />
-          <span>{isLastStep ? 'Đã tìm thấy chìa khóa!' : 'Đồng hành cùng StudyZen'}</span>
+          <span>{isLastStep ? 'Đã tìm thấy chìa khóa!' : 'Đồng hành cùng Trợ lý gỡ rối học tập'}</span>
         </div>
 
         {/* LINH VẬT STUDY ZEN NHẢY MÚA HÀO HỨNG */}
@@ -87,7 +87,7 @@ export default function MascotCheerModal({
           {isSpeaking && (
             <div className="absolute -bottom-2 flex items-center gap-1 px-3 py-1 rounded-full bg-blue-600 text-white text-[11px] font-black shadow-md animate-pulse">
               <Volume2 className="w-3.5 h-3.5" />
-              <span>StudyZen đang cổ vũ bạn...</span>
+              <span>Trợ lý gỡ rối học tập đang cổ vũ bạn...</span>
             </div>
           )}
         </div>

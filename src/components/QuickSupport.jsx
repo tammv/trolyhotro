@@ -245,7 +245,7 @@ export default function QuickSupport({ onOpenBreathModal }) {
               <div className="flex items-center gap-2">
                 <Smile className="w-5 h-5 text-purple-500 shrink-0" />
                 <span>
-                  <strong>StudyZen nhắn bạn:</strong> Dù hôm nay tâm trạng của bạn đang ở mức nào, việc bạn ghé vào đây để tìm cách hiểu bài hơn đã là một nỗ lực rất đáng tự hào rồi.
+                  <strong>Trợ lý gỡ rối học tập nhắn bạn:</strong> Dù hôm nay tâm trạng của bạn đang ở mức nào, việc bạn ghé vào đây để tìm cách hiểu bài hơn đã là một nỗ lực rất đáng tự hào rồi.
                 </span>
               </div>
             )}

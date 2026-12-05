@@ -447,7 +447,7 @@ export default function DecisionTree({
                 <div className="text-xs font-black text-blue-700 dark:text-[#1cb0f6] flex items-center justify-between gap-1.5">
                   <span className="flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400" />
-                    <span>StudyZen luôn đồng hành cùng bạn:</span>
+                    <span>Trợ lý gỡ rối học tập luôn đồng hành cùng bạn:</span>
                   </span>
                   <button
                     type="button"
@@ -464,7 +464,7 @@ export default function DecisionTree({
                         );
                       }
                     }}
-                    title={isCompanionSpeaking ? "Dừng giọng đọc" : "Nghe lại lời nhắn từ StudyZen"}
+                    title={isCompanionSpeaking ? "Dừng giọng đọc" : "Nghe lại lời nhắn từ Trợ lý gỡ rối học tập"}
                     className="px-2 py-1 rounded-xl bg-blue-100 hover:bg-blue-200 dark:bg-[#1c3a4a] text-blue-600 dark:text-[#1cb0f6] transition-all cursor-pointer flex items-center gap-1.5 text-[11px] font-bold"
                   >
                     <Volume2 className={`w-3.5 h-3.5 ${isCompanionSpeaking ? 'animate-bounce text-blue-600 dark:text-[#1cb0f6]' : ''}`} />
