@@ -18,25 +18,25 @@ export default function StudyZenMascot({
         xmlns="http://www.w3.org/2000/svg"
       >
         <defs>
-          {/* Gradient thân chính: Tím oải hương đỉnh đầu -> Xanh hoàng gia */}
+          {/* Gradient thân chính: Hồng phấn dịu -> Hồng sakura rực rỡ */}
           <linearGradient id="mascotBodyGrad" x1="100" y1="20" x2="100" y2="190" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#C4B5FD" />
-            <stop offset="35%" stopColor="#818CF8" />
-            <stop offset="70%" stopColor="#2563EB" />
-            <stop offset="100%" stopColor="#1D4ED8" />
+            <stop offset="0%" stopColor="#FBCFE8" />
+            <stop offset="35%" stopColor="#F472B6" />
+            <stop offset="70%" stopColor="#EC4899" />
+            <stop offset="100%" stopColor="#DB2777" />
           </linearGradient>
 
           {/* Gradient vùng bụng & mặt sáng dịu */}
           <radialGradient id="mascotFaceGlow" cx="100" cy="115" r="55" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.45" />
-            <stop offset="60%" stopColor="#E0E7FF" stopOpacity="0.2" />
-            <stop offset="100%" stopColor="#C4B5FD" stopOpacity="0" />
+            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.5" />
+            <stop offset="60%" stopColor="#FCE7F3" stopOpacity="0.25" />
+            <stop offset="100%" stopColor="#FBCFE8" stopOpacity="0" />
           </radialGradient>
 
           {/* Gradient cánh tay */}
           <linearGradient id="mascotArmGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#3B82F6" />
-            <stop offset="100%" stopColor="#1D4ED8" />
+            <stop offset="0%" stopColor="#F472B6" />
+            <stop offset="100%" stopColor="#DB2777" />
           </linearGradient>
 
           {/* Gradient ngôi sao vàng */}
@@ -48,8 +48,8 @@ export default function StudyZenMascot({
         </defs>
 
         {/* 1. CHÂN TRÁI & CHÂN PHẢI (Stubby feet) */}
-        <ellipse cx="78" cy="188" rx="14" ry="11" fill="#1E40AF" />
-        <ellipse cx="122" cy="188" rx="14" ry="11" fill="#1E40AF" />
+        <ellipse cx="78" cy="188" rx="14" ry="11" fill="#BE185D" />
+        <ellipse cx="122" cy="188" rx="14" ry="11" fill="#BE185D" />
 
         {/* 2. CÁNH TAY TRÁI (Waving arm) */}
         {variant === 'talking' || variant === 'cheering' ? (
@@ -84,7 +84,7 @@ export default function StudyZenMascot({
              C28 122, 40 88, 66 56 
              C82 36, 94 20, 100 24 Z" 
           fill="url(#mascotBodyGrad)" 
-          stroke="#1E40AF" 
+          stroke="#BE185D" 
           strokeWidth="3.5"
           strokeLinejoin="round"
         />
