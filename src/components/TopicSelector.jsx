@@ -402,7 +402,7 @@ export default function TopicSelector({
                   <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm whitespace-nowrap">{problems.length} tình huống</div>
+                  <div className="font-black text-slate-900 dark:text-[#e6eef2] text-[13px] sm:text-sm leading-snug">Tình huống đa dạng</div>
                   <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium whitespace-nowrap">
                     Gỡ rối từng bước
                   </p>
