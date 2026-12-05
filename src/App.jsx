@@ -131,7 +131,7 @@ export default function App() {
       <footer className="mt-12 sm:mt-16 border-t border-pink-100/80 dark:border-[#37464f] bg-white/75 dark:bg-[#1c2b33] backdrop-blur-md py-8 text-center text-xs text-slate-500 dark:text-[#8fa5b1] pb-24 sm:pb-8 transition-colors">
         <div className="max-w-6xl mx-auto px-4 space-y-2">
           <p className="font-bold text-slate-700 dark:text-[#e6eef2]">
-            Trợ Lý Gỡ Rối Học Tập - Công cụ hỗ trợ học sinh THPT nhận diện, ứng phó với khó khăn học tập và quản lý căng thẳng nhằm nâng cao năng lực tự giải quyết vấn đề.
+            Trợ lý gỡ rối học tập - Công cụ hỗ trợ học sinh THPT nhận diện, ứng phó với khó khăn học tập và quản lý căng thẳng nhằm nâng cao năng lực tự giải quyết vấn đề.
           </p>
         </div>
       </footer>

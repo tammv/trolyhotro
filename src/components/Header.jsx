@@ -33,7 +33,7 @@ export default function Header({
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
               <span className="font-black text-pink-600 dark:text-[#1cb0f6] text-xs sm:text-base tracking-tight whitespace-nowrap">
-                Trợ Lý Gỡ Rối Học Tập
+                Trợ lý gỡ rối học tập
               </span>
             </div>
             <p className="text-[10px] text-slate-500 dark:text-[#8fa5b1] hidden xl:block font-medium leading-tight whitespace-nowrap">
