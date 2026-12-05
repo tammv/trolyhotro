@@ -149,7 +149,7 @@ export default function TopicSelector({
         hasSpoken = true;
         setIsMascotSpeaking(true);
         mascotVoice.speak(
-          "Chào bạn, hôm nay chúng ta cùng học gì nhé!",
+          "Mình là trợ lý gỡ rối học tập, hôm nay mình và bạn cùng gỡ rối học tập nha!",
           () => setIsMascotSpeaking(false)
         );
       };
@@ -334,11 +334,11 @@ export default function TopicSelector({
             {/* Cột phải: Mascot giọt nước đội mũ cử nhân & Lời chào */}
             <div className="lg:col-span-5 flex flex-col items-center text-center relative">
               {/* Bong bóng hội thoại */}
-              <div className="relative mb-2 bg-white/95 dark:bg-[#243640] px-4 py-2.5 rounded-2xl border border-blue-100 dark:border-[#37464f] shadow-md max-w-[260px]">
+              <div className="relative mb-2 bg-white/95 dark:bg-[#243640] px-4 py-2.5 rounded-2xl border border-pink-100 dark:border-[#37464f] shadow-md max-w-[300px]">
                 <p className="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-[#e6eef2] leading-snug">
-                  “Cùng Trợ lý gỡ rối học tập vượt qua mọi khó khăn nhé!” ✨
+                  “Mình là trợ lý gỡ rối học tập, hôm nay mình và bạn cùng gỡ rối học tập nha” ✨
                 </p>
-                <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-white dark:bg-[#243640] border-r border-b border-blue-100 dark:border-[#37464f] rotate-45"></div>
+                <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-white dark:bg-[#243640] border-r border-b border-pink-100 dark:border-[#37464f] rotate-45"></div>
               </div>
 
               {/* Hình Mascot ngồi bàn học màu hồng */}
@@ -348,7 +348,7 @@ export default function TopicSelector({
                   soundFx.playPop();
                   setIsMascotSpeaking(true);
                   mascotVoice.speak(
-                    "Chào bạn! Mình là Trợ lý gỡ rối học tập. Hôm nay chúng mình cùng tháo gỡ khó khăn trong học tập nhé!",
+                    "Mình là trợ lý gỡ rối học tập, hôm nay mình và bạn cùng gỡ rối học tập nha!",
                     () => setIsMascotSpeaking(false)
                   );
                 }}
@@ -372,7 +372,7 @@ export default function TopicSelector({
                     soundFx.playChime();
                     setIsMascotSpeaking(true);
                     mascotVoice.speak(
-                      "Chào bạn, hôm nay chúng ta cùng học gì nhé!",
+                      "Mình là trợ lý gỡ rối học tập, hôm nay mình và bạn cùng gỡ rối học tập nha!",
                       () => setIsMascotSpeaking(false)
                     );
                   }
