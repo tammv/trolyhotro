@@ -58,10 +58,10 @@ export default function LiveChatWidget() {
       
       {/* Cửa sổ Chat 3D StudyZen */}
       {isOpen && (
-        <div className={`mb-3 bg-white dark:bg-[#1c2b33] rounded-3xl border-2 border-blue-200 dark:border-[#37464f] shadow-[0_12px_35px_rgba(37,99,235,0.28)] overflow-hidden animate-in slide-in-from-bottom-4 fade-in duration-200 flex flex-col transition-all ${containerSizeClass}`}>
+        <div className={`mb-3 bg-white dark:bg-[#1c2b33] rounded-3xl border-2 border-pink-200 dark:border-[#37464f] shadow-[0_12px_35px_rgba(236,72,153,0.25)] overflow-hidden animate-in slide-in-from-bottom-4 fade-in duration-200 flex flex-col transition-all ${containerSizeClass}`}>
           
           {/* Header khung chat */}
-          <div className="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 p-3.5 sm:p-4 text-white flex items-center justify-between shrink-0">
+          <div className="bg-gradient-to-r from-pink-500 via-rose-500 to-pink-600 p-3.5 sm:p-4 text-white flex items-center justify-between shrink-0">
             <div className="flex items-center gap-2.5">
               {activeMode === 'crisp' ? (
                 <button
@@ -84,7 +84,7 @@ export default function LiveChatWidget() {
                 <h4 className="font-black text-sm sm:text-base leading-tight">
                   {activeMode === 'crisp' ? `Chat với ${CHAT_CONFIG.teacherName}` : 'Nhắn trực tiếp với thầy cô'}
                 </h4>
-                <div className="flex items-center gap-1.5 text-xs text-blue-100 font-semibold mt-0.5">
+                <div className="flex items-center gap-1.5 text-xs text-pink-100 font-semibold mt-0.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                   <span>Ẩn danh hoàn toàn · Mã: {anonId}</span>
                 </div>
@@ -134,7 +134,7 @@ export default function LiveChatWidget() {
               {/* Nút 1: Chat trực tiếp trên web (Crisp Embed) */}
               <button
                 onClick={handleOpenWebChat}
-                className="w-full p-3.5 sm:p-4 rounded-2xl bg-blue-600 hover:brightness-105 active:translate-y-0.5 text-white shadow-[0_4px_0_#1d4ed8] transition-all flex items-center justify-between gap-2 cursor-pointer text-left btn-3d"
+                className="w-full p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-pink-500 to-rose-500 hover:brightness-105 active:translate-y-0.5 text-white shadow-[0_4px_0_#be185d] transition-all flex items-center justify-between gap-2 cursor-pointer text-left btn-3d"
               >
                 <div className="flex items-center gap-2.5">
                   <div className="p-2 rounded-xl bg-white/15">
@@ -153,10 +153,10 @@ export default function LiveChatWidget() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => soundFx.playChime()}
-                className="w-full p-3.5 sm:p-4 rounded-2xl bg-slate-50 hover:bg-blue-50 dark:bg-[#243640] dark:hover:bg-[#2c404c] border-2 border-slate-200 dark:border-[#37464f] shadow-[0_3px_0_#e2e8f0] dark:shadow-none transition-all flex items-center justify-between gap-2 text-left btn-3d"
+                className="w-full p-3.5 sm:p-4 rounded-2xl bg-pink-50/40 hover:bg-pink-50 dark:bg-[#243640] dark:hover:bg-[#2c404c] border-2 border-pink-100 dark:border-[#37464f] shadow-[0_3px_0_#fbcfe8] dark:shadow-none transition-all flex items-center justify-between gap-2 text-left btn-3d"
               >
                 <div className="flex items-center gap-2.5">
-                  <div className="p-2 rounded-xl bg-blue-100 dark:bg-[#12384a] text-blue-600 dark:text-[#1cb0f6]">
+                  <div className="p-2 rounded-xl bg-pink-100 dark:bg-[#12384a] text-pink-600 dark:text-[#1cb0f6]">
                     <PhoneCall className="w-4 h-4" />
                   </div>
                   <div>
