@@ -421,7 +421,7 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
             ) : (
               (currentScreen.buttons || ['Tiếp tục']).map((btnLabel, bIdx) => {
                 const isChat = btnLabel.toLowerCase().includes('nhắn riêng') || btnLabel.toLowerCase().includes('khung chat');
-                const isFinish = btnLabel.toLowerCase().includes('kết thúc');
+                const isFinish = btnLabel.toLowerCase().includes('kết thúc') || btnLabel.toLowerCase().includes('hoàn tất');
                 // Ẩn nút "Xem cách em..." nếu đã reveal rồi và có các nút Kết thúc / Nhắn riêng bên dưới
                 if (
                   currentScreen.revealBlocks?.length > 0 &&

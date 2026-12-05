@@ -102,6 +102,26 @@ const PROBLEM_ICONS = {
   '1.49': { icon: Layers, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Bài tập nhiều bước' },
   '1.50': { icon: Edit3, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Viết bài so sánh' },
   '1.51': { icon: BrainCircuit, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Hai nguồn khác nhau' },
+  '1.52': { icon: FileSearch, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Chọn dữ kiện bài tập' },
+  '1.53': { icon: Compass, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Chọn hướng giải quyết' },
+  '1.54': { icon: Layers, color: 'text-cyan-600 bg-cyan-100 border-cyan-300 shadow-[0_3px_0_#67e8f9]', tag: 'Đề bài dài nhiều phần' },
+  '1.55': { icon: Puzzle, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Nhận diện kiến thức' },
+  '1.56': { icon: Edit3, color: 'text-teal-600 bg-teal-100 border-teal-300 shadow-[0_3px_0_#5eead4]', tag: 'Sắp xếp ý bài làm' },
+  '1.57': { icon: CalendarRange, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Chia việc nộp cuối tuần' },
+  '1.58': { icon: Brain, color: 'text-rose-600 bg-rose-100 border-rose-300 shadow-[0_3px_0_#fda4af]', tag: 'Quên kiến thức khi làm' },
+  '1.59': { icon: BrainCircuit, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Giải thích hiện tượng' },
+  '1.60': { icon: Target, color: 'text-emerald-600 bg-emerald-100 border-emerald-300 shadow-[0_3px_0_#86efac]', tag: 'Chọn ngành lớp 12' },
+  '1.61': { icon: Hourglass, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Làm bài quá thời gian' },
+  '1.62': { icon: RefreshCw, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Đề đổi dạng bài' },
+  '1.63': { icon: HelpCircle, color: 'text-sky-600 bg-sky-100 border-sky-300 shadow-[0_3px_0_#7dd3fc]', tag: 'Gặp nội dung khó' },
+  '1.64': { icon: Heart, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Kỳ vọng gia đình' },
+  '1.65': { icon: Wind, color: 'text-teal-600 bg-teal-100 border-teal-300 shadow-[0_3px_0_#5eead4]', tag: 'Tiếng ồn khi tự học' },
+  '1.66': { icon: Clock, color: 'text-red-600 bg-red-100 border-red-300 shadow-[0_3px_0_#fca5a5]', tag: 'Sát hạn nộp bài' },
+  '1.67': { icon: FileQuestion, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Hỏi thầy cô sau giờ' },
+  '1.68': { icon: HeartPulse, color: 'text-rose-600 bg-rose-100 border-rose-300 shadow-[0_3px_0_#fda4af]', tag: 'Mệt mỏi thiếu ngủ' },
+  '1.69': { icon: AlertTriangle, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Chưa hiểu khái niệm' },
+  '1.70': { icon: CheckCircle2, color: 'text-emerald-600 bg-emerald-100 border-emerald-300 shadow-[0_3px_0_#86efac]', tag: 'Chọn điều cải thiện' },
+  '1.71': { icon: Flame, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Việc nhà khi đang học' },
 };
 
 const ITEMS_PER_PAGE = 6;
@@ -358,7 +378,7 @@ export default function TopicSelector({
                 <CheckCircle2 className="w-5 h-5" />
               </div>
               <div>
-                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">54 tình huống</div>
+                <div className="font-black text-slate-900 dark:text-[#e6eef2] text-sm">{problems.length} tình huống</div>
                 <p className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium mt-0.5 leading-relaxed">
                   Gỡ từng bước từ bài tập, thi cử đến tâm lý.
                 </p>
