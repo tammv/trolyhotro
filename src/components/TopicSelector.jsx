@@ -341,9 +341,9 @@ export default function TopicSelector({
                 <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-white dark:bg-[#243640] border-r border-b border-blue-100 dark:border-[#37464f] rotate-45"></div>
               </div>
 
-              {/* Hình Mascot đội mũ cử nhân */}
+              {/* Hình Mascot ngồi bàn học màu hồng */}
               <div
-                className="cursor-pointer transition-transform hover:scale-105 active:scale-95"
+                className="cursor-pointer transition-transform hover:scale-103 active:scale-97 rounded-3xl overflow-hidden bg-white/85 dark:bg-white/95 p-2 border border-pink-100/90 dark:border-[#37464f] shadow-[0_10px_28px_-8px_rgba(236,72,153,0.18)]"
                 onClick={() => {
                   soundFx.playPop();
                   setIsMascotSpeaking(true);
@@ -355,9 +355,9 @@ export default function TopicSelector({
                 title="Bấm vào Trợ lý gỡ rối học tập để nghe lời chào!"
               >
                 <img
-                  src="/assets/mascot-grad.jpg"
-                  alt="Trợ lý gỡ rối học tập đội mũ cử nhân"
-                  className="w-56 h-56 sm:w-64 sm:h-64 object-contain mix-blend-multiply dark:mix-blend-normal dark:bg-white/95 dark:p-2 dark:rounded-3xl [mask-image:radial-gradient(circle,black_64%,transparent_78%)] dark:[mask-image:none]"
+                  src="/assets/mascot-desk-pink.jpg"
+                  alt="Trợ lý gỡ rối học tập ngồi bàn học màu hồng"
+                  className="w-64 sm:w-80 h-auto object-contain rounded-2xl"
                 />
               </div>
 
