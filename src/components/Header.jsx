@@ -21,18 +21,18 @@ export default function Header({
 
   return (
     <div className="sticky top-0 z-30 pt-2.5 sm:pt-3.5 px-2.5 sm:px-6 pointer-events-none">
-      <header className="pointer-events-auto max-w-6xl mx-auto rounded-2xl sm:rounded-full bg-white/90 dark:bg-[#1c2b33]/92 backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_30px_-8px_rgba(37,99,235,0.14)] px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-2 transition-colors">
+      <header className="pointer-events-auto max-w-6xl mx-auto rounded-2xl sm:rounded-full bg-white/90 dark:bg-[#1c2b33]/92 backdrop-blur-md border border-pink-100/90 dark:border-[#37464f] shadow-[0_8px_30px_-8px_rgba(236,72,153,0.14)] px-3 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-2 transition-colors">
         {/* Brand / Logo StudyZen */}
         <div
           onClick={onGoHome}
           className="flex items-center gap-2 sm:gap-2.5 cursor-pointer group select-none min-w-0 shrink-0"
         >
-          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-blue-50 dark:bg-[#12384a] border border-blue-200 dark:border-[#1c7aa6] flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-pink-50 dark:bg-[#12384a] border border-pink-200 dark:border-[#1c7aa6] flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden shrink-0">
             <img src="/assets/mascot-logo.jpg" alt="StudyZen" className="w-full h-full object-cover" />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <span className="font-black text-blue-700 dark:text-[#1cb0f6] text-xs sm:text-base tracking-tight whitespace-nowrap">
+              <span className="font-black text-pink-600 dark:text-[#1cb0f6] text-xs sm:text-base tracking-tight whitespace-nowrap">
                 Trợ Lý Gỡ Rối Học Tập
               </span>
             </div>
@@ -43,14 +43,14 @@ export default function Header({
         </div>
 
         {/* Center Navigation Pills (Desktop) */}
-        <nav className="hidden lg:flex items-center gap-1 bg-slate-50/80 dark:bg-[#131f24]/70 p-1 rounded-full border border-slate-200/70 dark:border-[#37464f]">
+        <nav className="hidden lg:flex items-center gap-1 bg-pink-50/50 dark:bg-[#131f24]/70 p-1 rounded-full border border-pink-100/80 dark:border-[#37464f]">
           <button
             type="button"
             onClick={onGoHome}
             className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
               activeTab === 'home'
-                ? 'bg-blue-100/90 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] shadow-2xs'
-                : 'text-slate-600 dark:text-[#8fa5b1] hover:text-blue-600 hover:bg-white/70 dark:hover:bg-[#243640]'
+                ? 'bg-pink-100/90 dark:bg-[#12384a] text-pink-700 dark:text-[#1cb0f6] shadow-2xs'
+                : 'text-slate-600 dark:text-[#8fa5b1] hover:text-pink-600 hover:bg-white/70 dark:hover:bg-[#243640]'
             }`}
           >
             <Home className="w-3.5 h-3.5" />
@@ -62,8 +62,8 @@ export default function Header({
             onClick={onExplore}
             className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
               activeTab === 'explore'
-                ? 'bg-blue-100/90 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] shadow-2xs'
-                : 'text-slate-600 dark:text-[#8fa5b1] hover:text-blue-600 hover:bg-white/70 dark:hover:bg-[#243640]'
+                ? 'bg-pink-100/90 dark:bg-[#12384a] text-pink-700 dark:text-[#1cb0f6] shadow-2xs'
+                : 'text-slate-600 dark:text-[#8fa5b1] hover:text-pink-600 hover:bg-white/70 dark:hover:bg-[#243640]'
             }`}
           >
             <BookOpen className="w-3.5 h-3.5" />
@@ -73,7 +73,7 @@ export default function Header({
           <button
             type="button"
             onClick={onOpenDashboard}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-[#8fa5b1] hover:text-blue-600 hover:bg-white/70 dark:hover:bg-[#243640] transition-all cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-[#8fa5b1] hover:text-pink-600 hover:bg-white/70 dark:hover:bg-[#243640] transition-all cursor-pointer"
           >
             <BarChart3 className="w-3.5 h-3.5" />
             <span>Thống kê</span>
@@ -82,7 +82,7 @@ export default function Header({
           <button
             type="button"
             onClick={handleOpenHelpChat}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-[#8fa5b1] hover:text-blue-600 hover:bg-white/70 dark:hover:bg-[#243640] transition-all cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-[#8fa5b1] hover:text-pink-600 hover:bg-white/70 dark:hover:bg-[#243640] transition-all cursor-pointer"
           >
             <HelpCircle className="w-3.5 h-3.5" />
             <span>Trợ giúp</span>
@@ -105,9 +105,9 @@ export default function Header({
           {/* Visitor Counter Pill */}
           <div
             title="Tổng số lượt truy cập đã hỗ trợ học sinh"
-            className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-blue-50/90 dark:bg-[#12384a] text-blue-700 dark:text-[#1cb0f6] text-xs font-bold border border-blue-200/80 dark:border-[#1c7aa6] shrink-0"
+            className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-pink-50/90 dark:bg-[#12384a] text-pink-700 dark:text-[#1cb0f6] text-xs font-bold border border-pink-200/80 dark:border-[#1c7aa6] shrink-0"
           >
-            <Zap className="w-3.5 h-3.5 text-blue-600 dark:text-[#1cb0f6] fill-blue-500/20 shrink-0" />
+            <Zap className="w-3.5 h-3.5 text-pink-500 dark:text-[#1cb0f6] fill-pink-500/20 shrink-0" />
             <span>{visitCount.toLocaleString('vi-VN')}</span>
             <span className="hidden md:inline">lượt xem</span>
           </div>

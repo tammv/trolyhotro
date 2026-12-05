@@ -280,14 +280,14 @@ export default function TopicSelector({
             
             {/* Cột trái: Thông điệp đồng cảm */}
             <div className="lg:col-span-7 space-y-4 sm:space-y-5 text-left">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 dark:bg-[#12384a] backdrop-blur-sm text-blue-700 dark:text-[#1cb0f6] text-xs font-extrabold border border-blue-200/80 dark:border-[#1c7aa6] shadow-2xs">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/85 dark:bg-[#12384a] backdrop-blur-sm text-pink-700 dark:text-[#1cb0f6] text-xs font-extrabold border border-pink-200/80 dark:border-[#1c7aa6] shadow-2xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
                 <span>Góc nhỏ bình tâm · Không chấm điểm · Không phán xét</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-slate-900 dark:text-[#e6eef2] tracking-tight leading-[1.18]">
                 Chào bạn, hôm nay{' '}
-                <span className="relative inline-block text-blue-600 dark:text-[#1cb0f6]">
+                <span className="relative inline-block text-pink-600 dark:text-[#1cb0f6]">
                   việc học
                   <svg
                     className="absolute -bottom-1.5 left-0 w-full h-2.5 text-amber-400"
@@ -300,7 +300,7 @@ export default function TopicSelector({
                 của bạn thế nào?
               </h1>
 
-              <div className="rounded-2xl bg-white/75 dark:bg-[#1c2b33]/90 backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] p-4 sm:p-5 shadow-[0_6px_20px_-6px_rgba(37,99,235,0.1)]">
+              <div className="rounded-2xl bg-white/75 dark:bg-[#1c2b33]/90 backdrop-blur-md border border-pink-100/90 dark:border-[#37464f] p-4 sm:p-5 shadow-[0_6px_20px_-6px_rgba(236,72,153,0.1)]">
                 <p className="text-sm sm:text-base font-bold text-slate-700 dark:text-[#d1e1ea] leading-relaxed italic">
                   “Bạn không cần phải giỏi ngay từ đầu. Bạn chỉ cần có một nơi giúp mình hiểu rõ hơn và tiến bộ từng ngày.”
                 </p>
@@ -314,7 +314,7 @@ export default function TopicSelector({
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
                 <button
                   onClick={handleStart}
-                  className="px-6 py-3.5 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 hover:brightness-105 active:translate-y-0.5 text-white text-sm sm:text-base font-black shadow-[0_8px_20px_-4px_rgba(37,99,235,0.45)] transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
+                  className="px-6 py-3.5 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 hover:brightness-105 active:translate-y-0.5 text-white text-sm sm:text-base font-black shadow-[0_8px_20px_-4px_rgba(236,72,153,0.45)] transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
                 >
                   <Sparkles className="w-4 h-4 text-yellow-200 shrink-0" />
                   <span>Bắt đầu gỡ rối nhé!</span>
@@ -323,9 +323,9 @@ export default function TopicSelector({
 
                 <button
                   onClick={handleResumeRecent}
-                  className="px-5 py-3.5 rounded-full bg-white/90 dark:bg-[#243640] hover:bg-white dark:hover:bg-[#2e424e] text-slate-700 dark:text-[#e6eef2] border border-blue-200/80 dark:border-[#37464f] shadow-sm font-extrabold text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
+                  className="px-5 py-3.5 rounded-full bg-white/90 dark:bg-[#243640] hover:bg-white dark:hover:bg-[#2e424e] text-slate-700 dark:text-[#e6eef2] border border-pink-200/80 dark:border-[#37464f] shadow-sm font-extrabold text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
                 >
-                  <Clock className="w-4 h-4 text-blue-600 dark:text-[#1cb0f6] shrink-0" />
+                  <Clock className="w-4 h-4 text-pink-600 dark:text-[#1cb0f6] shrink-0" />
                   <span>Học lại gần đây</span>
                 </button>
               </div>
@@ -509,7 +509,7 @@ export default function TopicSelector({
             <div className="text-center max-w-2xl mx-auto relative">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-[#e6eef2] tracking-tight">
                 Chọn vấn đề bạn đang cần{' '}
-                <span className="relative inline-block text-blue-600 dark:text-[#1cb0f6]">
+                <span className="relative inline-block text-pink-600 dark:text-[#1cb0f6]">
                   tháo gỡ
                   <svg
                     className="absolute -bottom-1 left-0 w-full h-2 text-amber-400"
@@ -524,9 +524,9 @@ export default function TopicSelector({
                 Hãy chọn tình huống gần nhất với hoàn cảnh hiện tại của bạn. Trợ lý gỡ rối học tập luôn sẵn sàng đồng hành.
               </p>
 
-              {/* Ô tìm kiếm thông minh dạng pill với nút tròn xanh bên phải */}
+              {/* Ô tìm kiếm thông minh dạng pill với nút tròn hồng bên phải */}
               <div className="mt-5 relative max-w-xl mx-auto">
-                <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-blue-500">
+                <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-pink-500">
                   <Search className="w-5 h-5" />
                 </div>
                 <input
@@ -534,7 +534,7 @@ export default function TopicSelector({
                   placeholder="Bạn đang gặp khó khăn gì? Hãy chia sẻ với Trợ lý gỡ rối học tập..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-11 pr-20 py-3.5 rounded-full bg-white/95 dark:bg-[#1c2b33] backdrop-blur-md border border-blue-100/90 dark:border-[#37464f] shadow-[0_8px_24px_-6px_rgba(37,99,235,0.12)] dark:shadow-none text-slate-900 dark:text-[#e6eef2] focus:outline-hidden focus:border-blue-400 text-sm font-semibold transition-all"
+                  className="w-full pl-11 pr-20 py-3.5 rounded-full bg-white/95 dark:bg-[#1c2b33] backdrop-blur-md border border-pink-100/90 dark:border-[#37464f] shadow-[0_8px_24px_-6px_rgba(236,72,153,0.14)] dark:shadow-none text-slate-900 dark:text-[#e6eef2] focus:outline-hidden focus:border-pink-400 text-sm font-semibold transition-all"
                 />
                 {searchQuery && (
                   <button
@@ -546,7 +546,7 @@ export default function TopicSelector({
                     <X className="w-4 h-4" />
                   </button>
                 )}
-                <span className="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-blue-100/90 dark:bg-[#12384a] text-blue-600 dark:text-[#1cb0f6] flex items-center justify-center pointer-events-none">
+                <span className="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-pink-100/90 dark:bg-[#12384a] text-pink-600 dark:text-[#1cb0f6] flex items-center justify-center pointer-events-none">
                   <ArrowRight className="w-4 h-4" />
                 </span>
               </div>
@@ -586,8 +586,8 @@ export default function TopicSelector({
                   }}
                   className={`px-3.5 py-2 sm:px-4 rounded-full text-xs font-extrabold transition-all cursor-pointer ${
                     activeCategory === cat.id
-                      ? 'bg-blue-600 text-white shadow-[0_4px_12px_rgba(37,99,235,0.35)] border border-blue-600'
-                      : 'bg-white/90 dark:bg-[#1c2b33] backdrop-blur-sm text-slate-600 dark:text-[#8fa5b1] border border-blue-100/90 dark:border-[#37464f] hover:bg-white dark:hover:bg-[#243640]'
+                      ? 'bg-pink-600 text-white shadow-[0_4px_12px_rgba(236,72,153,0.35)] border border-pink-600'
+                      : 'bg-white/90 dark:bg-[#1c2b33] backdrop-blur-sm text-slate-600 dark:text-[#8fa5b1] border border-pink-100/90 dark:border-[#37464f] hover:bg-white dark:hover:bg-[#243640]'
                   }`}
                 >
                   {cat.label}
@@ -660,7 +660,7 @@ export default function TopicSelector({
                       </span>
                       <button
                         onClick={() => onSelectProblem(prob)}
-                        className="w-full sm:w-auto sm:ml-auto px-5 py-2.5 rounded-full bg-blue-600 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#1d4ed8] border-2 border-blue-600 transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d"
+                        className="w-full sm:w-auto sm:ml-auto px-5 py-2.5 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#be185d] border-2 border-pink-500 transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d"
                       >
                         <span>Bắt đầu gỡ rối ngay</span>
                         <ArrowRight className="w-4 h-4" />

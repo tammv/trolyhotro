@@ -206,7 +206,7 @@ export default function LiveChatWidget() {
           soundFx.playPop();
           setIsOpen(!isOpen);
         }}
-        className="group flex items-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#1e3a8a,0_8px_20px_rgba(37,99,235,0.35)] border-2 border-white/20 transition-all active:translate-y-0.5 cursor-pointer btn-3d"
+        className="group flex items-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 hover:brightness-105 text-white font-black text-xs sm:text-sm shadow-[0_4px_0_#be185d,0_8px_20px_rgba(236,72,153,0.35)] border-2 border-white/20 transition-all active:translate-y-0.5 cursor-pointer btn-3d"
         title="Nhắn tin trực tiếp với thầy cô"
       >
         <div className="relative">
