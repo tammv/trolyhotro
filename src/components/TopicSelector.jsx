@@ -122,6 +122,15 @@ const PROBLEM_ICONS = {
   '1.69': { icon: AlertTriangle, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Chưa hiểu khái niệm' },
   '1.70': { icon: CheckCircle2, color: 'text-emerald-600 bg-emerald-100 border-emerald-300 shadow-[0_3px_0_#86efac]', tag: 'Chọn điều cải thiện' },
   '1.71': { icon: Flame, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Việc nhà khi đang học' },
+  '1.72': { icon: Heart, color: 'text-pink-600 bg-pink-100 border-pink-300 shadow-[0_3px_0_#f9a8d4]', tag: 'Chọn ngành & Gia đình' },
+  '1.73': { icon: Compass, color: 'text-indigo-600 bg-indigo-100 border-indigo-300 shadow-[0_3px_0_#a5b4fc]', tag: 'Chọn hướng học' },
+  '1.74': { icon: AlertTriangle, color: 'text-amber-600 bg-amber-100 border-amber-300 shadow-[0_3px_0_#fcd34d]', tag: 'Lo chọn sai tổ hợp' },
+  '1.75': { icon: Layers, color: 'text-blue-600 bg-blue-100 border-blue-300 shadow-[0_3px_0_#93c5fd]', tag: 'Cách học từng môn lớp 10' },
+  '1.76': { icon: HeartPulse, color: 'text-rose-600 bg-rose-100 border-rose-300 shadow-[0_3px_0_#fda4af]', tag: 'Ngại tham gia nhóm' },
+  '1.77': { icon: Compass, color: 'text-teal-600 bg-teal-100 border-teal-300 shadow-[0_3px_0_#5eead4]', tag: 'Làm quen cách học THPT' },
+  '1.78': { icon: CalendarRange, color: 'text-purple-600 bg-purple-100 border-purple-300 shadow-[0_3px_0_#d8b4fe]', tag: 'Theo dõi lịch học & bài' },
+  '1.79': { icon: HelpCircle, color: 'text-sky-600 bg-sky-100 border-sky-300 shadow-[0_3px_0_#7dd3fc]', tag: 'Chưa biết hỏi ai' },
+  '1.80': { icon: Clock, color: 'text-orange-600 bg-orange-100 border-orange-300 shadow-[0_3px_0_#fdba74]', tag: 'Áp lực lịch học thêm' },
 };
 
 const ITEMS_PER_PAGE = 6;
