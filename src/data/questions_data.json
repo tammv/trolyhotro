@@ -1088,1471 +1088,1486 @@
     ]
   },
   {
-    "Id": "p_1_2a",
-    "Code": "1.2a",
+    "Id": "p_1_2",
+    "Code": "1.2",
     "ImageCode": "1.2",
     "Category": "homework",
     "FileName": "Tình huống 1.docx",
-    "Title": "Chưa hiểu yêu cầu bài tập: Em chưa xác định được những việc đề yêu cầu",
+    "Title": "Chưa hiểu yêu cầu bài tập",
     "Intro": "Em hiểu đề đang nói về chuyện gì, nhưng khi định làm, em lại phân vân: “Mình chỉ cần chọn một ý hay còn phải giải thích? Có phần nào mình đọc sót không?” Em muốn làm cho đúng, vậy mà đọc lại mấy lần vẫn chưa biết nên bắt đầu từ đâu.\n\nCô hiểu lúc ấy em dễ thấy sốt ruột. Có những đề giao nhiều việc trong cùng một câu. Đọc đến cuối, em có thể nhớ ý đầu mà bỏ sót phần sau. Nếu đang thấy rối, em cứ đặt bút xuống một lát. Khi sẵn sàng, em quay lại một câu trong đề. Cô sẽ hướng dẫn em tìm từng việc, chọn một bước để làm và kiểm tra xem bài đã đủ yêu cầu chưa.",
-    "Mode": "guided10",
-    "Screens": [
+    "Mode": "guided_group",
+    "SubProblems": [
       {
-        "screenNumber": 1,
-        "title": "Em đã đọc đề mà vẫn chưa biết mình cần làm những gì",
-        "blocks": [
+        "Id": "p_1_2a",
+        "Code": "1.2a",
+        "ImageCode": "1.2",
+        "Category": "homework",
+        "FileName": "Tình huống 1.docx",
+        "Title": "Chưa hiểu yêu cầu bài tập: Em chưa xác định được những việc đề yêu cầu",
+        "Intro": "Em hiểu đề đang nói về chuyện gì, nhưng khi định làm, em lại phân vân: “Mình chỉ cần chọn một ý hay còn phải giải thích? Có phần nào mình đọc sót không?” Em muốn làm cho đúng, vậy mà đọc lại mấy lần vẫn chưa biết nên bắt đầu từ đâu.\n\nCô hiểu lúc ấy em dễ thấy sốt ruột. Có những đề giao nhiều việc trong cùng một câu. Đọc đến cuối, em có thể nhớ ý đầu mà bỏ sót phần sau. Nếu đang thấy rối, em cứ đặt bút xuống một lát. Khi sẵn sàng, em quay lại một câu trong đề. Cô sẽ hướng dẫn em tìm từng việc, chọn một bước để làm và kiểm tra xem bài đã đủ yêu cầu chưa.",
+        "Mode": "guided10",
+        "Screens": [
           {
-            "content": "Em hiểu đề đang nói về chuyện gì, nhưng khi định làm, em lại phân vân: “Mình chỉ cần chọn một ý hay còn phải giải thích? Có phần nào mình đọc sót không?” Em muốn làm cho đúng, vậy mà đọc lại mấy lần vẫn chưa biết nên bắt đầu từ đâu.",
-            "type": "text"
+            "screenNumber": 1,
+            "title": "Em đã đọc đề mà vẫn chưa biết mình cần làm những gì",
+            "blocks": [
+              {
+                "content": "Em hiểu đề đang nói về chuyện gì, nhưng khi định làm, em lại phân vân: “Mình chỉ cần chọn một ý hay còn phải giải thích? Có phần nào mình đọc sót không?” Em muốn làm cho đúng, vậy mà đọc lại mấy lần vẫn chưa biết nên bắt đầu từ đâu.",
+                "type": "text"
+              },
+              {
+                "content": "Cô hiểu lúc ấy em dễ thấy sốt ruột. Có những đề giao nhiều việc trong cùng một câu. Đọc đến cuối, em có thể nhớ ý đầu mà bỏ sót phần sau. Nếu đang thấy rối, em cứ đặt bút xuống một lát. Khi sẵn sàng, em quay lại một câu trong đề. Cô sẽ hướng dẫn em tìm từng việc, chọn một bước để làm và kiểm tra xem bài đã đủ yêu cầu chưa.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Tìm từng việc đề giao"
+            ],
+            "revealBlocks": []
           },
           {
-            "content": "Cô hiểu lúc ấy em dễ thấy sốt ruột. Có những đề giao nhiều việc trong cùng một câu. Đọc đến cuối, em có thể nhớ ý đầu mà bỏ sót phần sau. Nếu đang thấy rối, em cứ đặt bút xuống một lát. Khi sẵn sàng, em quay lại một câu trong đề. Cô sẽ hướng dẫn em tìm từng việc, chọn một bước để làm và kiểm tra xem bài đã đủ yêu cầu chưa.",
-            "type": "text"
+            "screenNumber": 2,
+            "title": "Tìm đúng chỗ em chưa rõ",
+            "blocks": [
+              {
+                "content": "Em mở đề hoặc lời giao bài của thầy cô để đọc cùng hướng dẫn này. Nếu em chỉ nhớ một phần, em có thể xem lại vở ghi, phiếu học tập hoặc nơi thầy cô thông báo bài. Nếu vẫn chưa tìm thấy, em có thể hỏi: “Thưa cô, em chưa tìm được phần yêu cầu của bài. Cô cho em biết em có thể xem lại ở đâu được không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Khi đã có đề trước mặt, em thử nhớ xem trước đây gạch dưới, đánh số hay nói lại bằng lời của em đã giúp em dễ hiểu đề hơn. Em có thể dùng lại cách quen thuộc ấy. Lần này, hãy đánh dấu cả cụm nói rõ em phải làm gì, như trong ví dụ sau:",
+                "type": "text"
+              },
+              {
+                "content": "Chọn một cách làm và giải thích vì sao cách đó phù hợp với tình huống.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Chọn một cách làm",
+                    "Ghi rõ cách em chọn."
+                  ],
+                  [
+                    "Giải thích vì sao cách đó phù hợp với tình huống",
+                    "Nêu lý do gắn với tình huống trong đề."
+                  ]
+                ],
+                "headers": [
+                  "Cụm từ trong đề",
+                  "Việc em cần làm"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Khi gặp những từ như “và”, “sau đó”, “kèm theo”, em đọc chậm lại để xem đề có giao thêm việc gì. Nếu em còn phân vân “Đề có yêu cầu giải thích không?”, em đọc lại cụm giao việc. Nếu em đã biết đề yêu cầu giải thích nhưng chưa nghĩ ra lý do, em đã hiểu việc cần làm. Lúc đó, em có thể bắt đầu bằng cách tìm một chi tiết trong tình huống để suy nghĩ tiếp.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xác định bài làm cần có những gì"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 3,
+            "title": "Biết mỗi việc cần làm đến đâu",
+            "blocks": [
+              {
+                "content": "Mục tiêu của em là nói được từng việc đề giao, chỉ ra cụm từ làm căn cứ và chọn được việc cần làm trước. Để làm được điều đó, sau khi tách đề, em đọc lại xem có lời dặn nào đi kèm từng việc không.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Cần bao nhiêu?",
+                    "Nêu hai lý do.",
+                    "Viết hai lý do khác nhau."
+                  ],
+                  [
+                    "Cần dựa vào đâu?",
+                    "Dựa vào thông báo của nhóm.",
+                    "Dùng thông tin trong thông báo để trả lời."
+                  ],
+                  [
+                    "Cần trình bày thế nào?",
+                    "Ghi phần so sánh trong bảng.",
+                    "Đặt các ý so sánh vào bảng."
+                  ]
+                ],
+                "headers": [
+                  "Điều cần xem",
+                  "Ví dụ trong đề",
+                  "Cách em ghi lại"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em ghi đúng những điều đề nêu. Nếu chưa rõ một chi tiết có ảnh hưởng đến bài làm, em đánh dấu “Cần hỏi” bên cạnh cụm đó.",
+                "type": "text"
+              },
+              {
+                "content": "Cuối cùng, em xem việc nào cần làm trước để có căn cứ làm việc sau. Ví dụ, nếu đề yêu cầu đọc hai ý kiến rồi chọn một ý kiến, em đọc cả hai trước khi chọn. Khi đã biết nên mở phần nào và làm gì với phần đó, em có thể bắt đầu.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem cô đọc đề và làm từ bước đầu tiên"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 4,
+            "title": "Xem cô phát hiện yêu cầu bị sót và viết câu đầu",
+            "blocks": [
+              {
+                "content": "Nhóm phải nộp bài vào tối thứ Sáu. Cách A là mỗi bạn gửi phần của mình vào tối thứ Năm để nhóm có thời gian ghép bài. Cách B là cả nhóm cùng làm vào tối thứ Sáu. Em hãy chọn một cách, nêu hai lý do cho lựa chọn và đưa một ví dụ minh họa cho một trong hai lý do. Trình bày thành một đoạn ngắn.",
+                "type": "text"
+              },
+              {
+                "content": "Cô đọc qua và nhớ ngay hai việc là chọn một cách và nêu lý do. Khi nhìn lại đề, cô thấy mình đã bỏ sót chữ “hai”, phần “đưa một ví dụ” và câu cuối dặn “trình bày thành một đoạn ngắn”. Cô ghi lại để lúc làm có thể kiểm tra từng phần.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Chọn cách làm.",
+                    "Chọn một trong hai cách.",
+                    "Đọc cả hai cách rồi chọn cách A."
+                  ],
+                  [
+                    "Nêu lý do.",
+                    "Cần hai lý do khác nhau.",
+                    "Ghi hai ý: nhóm có thời gian sửa bài và mỗi bạn có thể chủ động giờ làm phần của mình trước mốc gửi."
+                  ],
+                  [
+                    "Đưa ví dụ.",
+                    "Một ví dụ làm rõ một trong hai lý do.",
+                    "Minh họa lý do thứ nhất bằng việc nhóm phát hiện thiếu hình và còn thời gian bổ sung."
+                  ],
+                  [
+                    "Trình bày bài.",
+                    "Viết thành một đoạn ngắn.",
+                    "Nối lựa chọn, hai lý do và ví dụ thành một đoạn."
+                  ]
+                ],
+                "headers": [
+                  "Đề giao việc gì?",
+                  "Đề dặn thêm điều gì?",
+                  "Cô làm gì?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Lúc đầu, cô viết “Em chọn cách A vì tốt hơn”. Đọc lại, cô tự hỏi: “Tốt hơn ở điểm nào?”. Cô nhìn vào mốc gửi phần việc và mốc nộp bài, rồi sửa câu như sau:",
+                "type": "text"
+              },
+              {
+                "content": "Em chọn cách A vì gửi từng phần từ tối thứ Năm giúp nhóm có thời gian ghép và sửa bài trước hạn nộp tối thứ Sáu. Mỗi bạn cũng có thể chủ động chọn giờ làm phần của mình trước mốc gửi. Chẳng hạn, nếu lúc ghép bài tối thứ Năm nhóm phát hiện thiếu hình minh họa, bạn phụ trách vẫn còn thời gian bổ sung trước hạn.",
+                "type": "text"
+              },
+              {
+                "content": "Giờ em thử rời mắt khỏi bảng. Nếu gặp một đề dài khác, em sẽ tìm việc đề giao, tìm lời dặn và chọn bước bắt đầu như thế nào? Em thử nhẩm bằng lời của mình. Nếu quên một phần, em có thể nhìn lại rồi tự nhẩm thêm lần nữa.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Thử đọc một câu giao bài mới"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 5,
+            "title": "Kiểm tra xem em đã hiểu cách tách đề chưa",
+            "blocks": [
+              {
+                "content": "Dựa vào thông báo của nhóm, nêu hai việc cần chuẩn bị và chọn một trong hai việc đó để làm trước buổi họp.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử nói lại câu này bằng lời của em. Đề giao những việc nào? Em cần dựa vào đâu? Em có thể tự nhẩm hoặc ghi trên giấy rồi bấm xem.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Kiểm tra cách em vừa tách đề",
+              "Tập tách đề và viết câu đầu tiên"
+            ],
+            "revealBlocks": [
+              {
+                "content": "Em cần dựa vào thông báo của nhóm để nêu hai việc cần chuẩn bị, rồi chọn một trong hai việc đó để làm trước buổi họp. Nếu em mới tìm được việc đầu, hãy đọc lại cụm “và chọn”. Nếu đã tìm đủ hai việc, em kiểm tra xem mình có giữ đúng số lượng và nguồn thông tin đề đã cho không. Sau đó, em thử nói lại cả yêu cầu một lần.",
+                "type": "text"
+              },
+              {
+                "content": "Với bài thật, có lúc em đọc kỹ rồi mà vẫn còn một cụm chưa rõ. Chẳng hạn, đề ghi “Nêu hai lý do và minh họa bằng ví dụ”, nhưng chưa nói cần bao nhiêu ví dụ. Em xem lại lời dặn kèm bài. Nếu vẫn phân vân, em có thể hỏi giáo viên giao bài:",
+                "type": "text"
+              },
+              {
+                "content": "“Thưa cô, em hiểu bài cần hai lý do. Em chưa rõ mỗi lý do cần một ví dụ hay chỉ cần một ví dụ cho một trong hai lý do. Cô giúp em xác nhận chỗ này được không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Nếu ngại hỏi, em có thể mở đầu bằng “Thưa cô, em đang phân vân ở cụm này ạ” rồi chỉ đúng cụm đó. Trong lúc chờ, em có thể ghi hai lý do trước. Khi được giải thích, em nói lại yêu cầu bằng lời của em rồi bổ sung phần ví dụ. Nếu đã gần đến hạn mà vẫn chưa có câu trả lời, em báo phần đã làm và hỏi thầy cô cách tiếp tục.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "screenNumber": 6,
+            "title": "Tập đọc đề rồi tự viết câu đầu",
+            "blocks": [
+              {
+                "content": "Nhóm chỉ có một buổi để thống nhất nội dung bài. Cách A là mỗi bạn đọc tài liệu trước và mang câu hỏi đến buổi họp. Cách B là cả nhóm cùng đọc tài liệu khi bắt đầu buổi họp. Em hãy chọn một cách, nêu hai lý do cho lựa chọn và đưa một ví dụ cho thấy nhóm có thể áp dụng cách đó. Trình bày thành một đoạn ngắn.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử làm trên giấy hoặc trong ghi chú riêng:",
+                "type": "text"
+              },
+              {
+                "content": "Tách đề. Ghi mỗi việc vào một dòng. Ghi kèm số lượng và cách trình bày nếu đề có dặn.",
+                "type": "text"
+              },
+              {
+                "content": "Chọn một cách. Đọc cả hai cách, rồi chọn một chi tiết trong tình huống để giải thích lựa chọn.",
+                "type": "text"
+              },
+              {
+                "content": "Viết câu đầu. Nếu chưa biết mở lời, em có thể bắt đầu bằng “Em chọn cách … vì …”. Sau đó, ghi thêm ý cho lý do thứ hai và phác một ví dụ.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu thấy câu dài làm em rối, em đọc từng cụm và tự hỏi “Cụm này giao thêm việc gì?”. Em thử làm theo cách của em trước nhé. Em có thể sửa từng chỗ sau khi đối chiếu.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem em đã tìm đủ việc và bắt đầu được chưa"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 7,
+            "title": "Tìm chỗ còn thiếu, sửa rồi thử lại",
+            "blocks": [
+              {
+                "content": "Đề vừa rồi yêu cầu chọn một cách, nêu hai lý do, đưa một ví dụ về cách áp dụng và viết thành một đoạn ngắn. Em chọn cách A hay cách B đều được, miễn là em giải thích được vì sao lựa chọn ấy phù hợp với tình huống.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu chọn cách A, em có thể viết:",
+                "type": "text"
+              },
+              {
+                "content": "Em chọn cách A vì nhóm chỉ có một buổi để thống nhất nội dung. Đọc trước giúp nhóm dành buổi họp để trao đổi những phần còn vướng. Mỗi bạn cũng có thời gian đọc theo tốc độ của mình. Chẳng hạn, trước buổi họp, mỗi bạn ghi một câu hỏi về phần chưa hiểu để cả nhóm cùng trao đổi khi gặp nhau.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Em đã chọn một cách nhưng lý do còn chung chung.",
+                    "Chọn một chi tiết trong đề, chẳng hạn nhóm chỉ có một buổi, rồi nói rõ cách em chọn giúp nhóm làm được gì."
+                  ],
+                  [
+                    "Hai lý do cùng nói về một ích lợi.",
+                    "Giữ lý do rõ hơn và tìm thêm một ích lợi khác."
+                  ],
+                  [
+                    "Ví dụ chưa cho thấy nhóm sẽ áp dụng thế nào.",
+                    "Ghi rõ ai làm gì và vào lúc nào."
+                  ],
+                  [
+                    "Em đã ghi đủ ý vào từng dòng.",
+                    "Nối các ý thành một đoạn ngắn và đọc lại để xem phần nào còn thiếu."
+                  ]
+                ],
+                "headers": [
+                  "Khi xem lại, em nhận thấy…",
+                  "Em có thể sửa như sau"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em chọn một chỗ cần sửa, viết lại rồi đọc cả câu. Nếu đã đủ, em thử tự nói vì sao bài của mình đáp ứng đề. Tự phát hiện được một chỗ bỏ sót và sửa đúng chỗ ấy là việc em có thể mang sang bài tiếp theo.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Dùng cách vừa tập với bài của em"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 8,
+            "title": "Mở đề thật và làm một việc em đã hiểu",
+            "blocks": [
+              {
+                "content": "Em mở bài tập đang làm em phân vân. Nếu vừa nhìn đề em đã thấy sốt ruột, em có thể dừng một lát. Khi sẵn sàng, em quay lại một câu và khoanh một việc em hiểu rõ. Chẳng hạn, nếu đề yêu cầu giải thích một lựa chọn, em có thể ghi một lý do bằng vài từ trước, rồi mới viết thành câu.",
+                "type": "text"
+              },
+              {
+                "content": "Em có thể kẻ bảng trên giấy hoặc trong ghi chú riêng. Mỗi việc đề giao ghi vào một dòng.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Nêu lý do cho lựa chọn.",
+                    "Cần hai lý do.",
+                    "Ghi hai ý khác nhau rồi viết ý thứ nhất thành câu."
+                  ],
+                  [
+                    "Đưa ví dụ minh họa.",
+                    "Cần xác nhận số ví dụ.",
+                    "Xem lời dặn kèm bài. Nếu vẫn chưa rõ, hỏi giáo viên giao bài."
+                  ],
+                  [
+                    "Việc trong đề của em",
+                    "Ghi lời dặn đi kèm nếu có.",
+                    "Ghi việc em có thể làm hoặc điều em cần hỏi."
+                  ]
+                ],
+                "headers": [
+                  "Đề giao việc gì?",
+                  "Đề dặn thêm điều gì?",
+                  "Em sẽ làm gì trước?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em nhìn lại thứ tự các việc. Nếu một việc cần làm trước để có thông tin cho việc sau, em bắt đầu ở đó. Ví dụ, đọc hai phương án trước khi so sánh. Với dòng còn phân vân, em khoanh đúng cụm cần hỏi. Sau đó, em làm thật một bước trên bài của em. Chỉ cần một dòng đã viết hoặc một chi tiết đã tìm được, em đã có chỗ để quay lại làm tiếp.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Kiểm tra việc em vừa làm"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 9,
+            "title": "Xem em đã làm được gì và sửa đúng chỗ còn vướng",
+            "blocks": [
+              {
+                "content": "Em đã bắt đầu được việc nào? Nếu đã làm, em chỉ vào phần vừa làm. Nếu vẫn chưa bắt đầu được, em chọn lại bước nhỏ hơn. Chẳng hạn, từ “viết lời giải thích” thành “tìm một chi tiết có thể dùng để giải thích”. Nếu điều cản em là chưa hiểu đề, em khoanh đúng cụm đó và hỏi bằng câu đã tập.",
+                "type": "text"
+              },
+              {
+                "content": "So với lúc mới mở đề, em thấy bớt rối, vẫn như trước hay rối hơn? Em có thể đã viết được một dòng mà vẫn còn lo. Nếu em thấy rối hơn, em có thể tạm dừng. Khi sẵn sàng quay lại, em mở đúng câu đã đánh dấu. Nếu muốn có người cùng xem đề, em có thể nhờ giáo viên giao bài hoặc cô phụ trách hỗ trợ học sinh.",
+                "type": "text"
+              },
+              {
+                "content": "Trước khi nộp, em đặt đề cạnh bài làm. Đọc từng yêu cầu rồi chỉ ra chỗ em đã đáp ứng trong bài. Nếu đề cần hai lý do, em tìm từng lý do. Nếu đề cần ví dụ minh họa, em xem ví dụ đó làm rõ lý do nào. Khi phát hiện thiếu, em bổ sung phần đó rồi dò lại. Nếu vẫn chờ thầy cô xác nhận một yêu cầu, em giữ dấu ở chỗ đó và cập nhật bài sau khi được giải thích.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Tự thử với một đề mới"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 10,
+            "title": "Em tự đọc, bắt đầu và sửa bài trong một tình huống mới",
+            "blocks": [
+              {
+                "content": "Lượt 1. Em tự làm",
+                "type": "text"
+              },
+              {
+                "content": "Sau buổi sinh hoạt, nhóm cần góp ý cho bản trình bày chung. Cách A là mỗi bạn ghi nhận xét vào tài liệu chung trước buổi họp. Cách B là mỗi bạn nói nhận xét trong buổi họp để một bạn ghi lại. Em hãy nêu một điểm giống nhau và một điểm khác nhau giữa hai cách. Chọn cách em thấy phù hợp hơn và nêu một lý do. Trình bày phần so sánh trong bảng, rồi viết lựa chọn và lý do bên dưới bảng.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử tự xác định bài nộp cần có những gì. Sau đó, em chọn và thực hiện một bước đầu trên giấy hoặc trong ghi chú riêng. Khi đã thử, em bấm tiếp nhé.",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 2. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "content": "Một bạn làm bài như sau:",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Cả hai cách đều giúp nhóm nhận góp ý cho bản trình bày chung.",
+                    "Cách A ghi nhận xét vào tài liệu trước buổi họp. Cách B trao đổi trong buổi họp và có một bạn ghi lại."
+                  ]
+                ],
+                "headers": [
+                  "Điểm giống nhau",
+                  "Điểm khác nhau"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em chọn cách A.",
+                "type": "text"
+              },
+              {
+                "content": "Em đặt bài này cạnh đề. Bạn đã làm được gì và còn thiếu gì? Em thử bổ sung phần còn thiếu trước khi xem cách đối chiếu.",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 3. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "content": "Kiểm tra yêu cầu em đã tìm được. Trong bảng cần có một điểm giống nhau và một điểm khác nhau. Bên dưới bảng cần có cách em chọn và một lý do.",
+                "type": "text"
+              },
+              {
+                "content": "Kiểm tra bước em đã thực hiện. Em nhìn lại phần mình đã làm ở lượt đầu. Nếu mới dự định một bước, em thử thực hiện ngay bước đó. Chẳng hạn, nếu đã chọn làm phần so sánh, em tự viết một điểm giống nhau.",
+                "type": "text"
+              },
+              {
+                "content": "Kiểm tra phần em sửa trong bài mẫu. Bạn đã có bảng so sánh và đã ghi cách mình chọn. Bạn còn thiếu lý do. Chẳng hạn, có thể bổ sung: “Em chọn cách A vì mọi người có thể đọc trước các góp ý và dành buổi họp để bàn những điểm còn khác nhau.”",
+                "type": "text"
+              },
+              {
+                "content": "Nếu còn sót một yêu cầu, em đọc lại đúng câu giao việc đó, bổ sung rồi tự kiểm tra lần nữa. Với hai bài tập tiếp theo, em thử tách đề ngay khi nhận bài và đối chiếu trước khi nộp. Sau mỗi bài, em xem mình đã tự bắt đầu được chưa, phát hiện được chỗ nào còn thiếu và lần sau nên đọc kỹ điều gì hơn.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu em vẫn chưa hiểu một yêu cầu cụ thể, em có thể hỏi giáo viên giao bài để được xác nhận. Nếu em muốn có người cùng đọc đề, em có thể mở khung chat trực tiếp trên trang web này để gửi câu hỏi cho cô phụ trách:",
+                "type": "text"
+              },
+              {
+                "content": "“Thưa cô, em đã đọc đề và biết mình cần làm phần … Em còn phân vân ở cụm … Cô có thể cùng em xem chỗ đó để em biết cách làm tiếp không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Em chỉ cần chia sẻ câu trong đề khiến em phân vân. Nếu lúc này em muốn nghỉ, em có thể dừng và quay lại chỗ đã đánh dấu khi sẵn sàng. Biết mình đã hiểu gì, còn vướng ở đâu và cần làm gì tiếp là cách em tự gỡ rối cho mình.",
+                "type": "text"
+              },
+              {
+                "content": "Nút bấm cuối · Quay lại bài tập của em",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem bài để thử sửa",
+              "Xem phần đối chiếu"
+            ],
+            "revealBlocks": []
           }
         ],
-        "buttons": [
-          "Tìm từng việc đề giao"
-        ],
-        "revealBlocks": []
+        "ShortLabel": "Chưa xác định được những việc đề yêu cầu"
       },
       {
-        "screenNumber": 2,
-        "title": "Tìm đúng chỗ em chưa rõ",
-        "blocks": [
+        "Id": "p_1_2b",
+        "Code": "1.2b",
+        "ImageCode": "1.2",
+        "Category": "homework",
+        "FileName": "Tình huống 2.docx",
+        "Title": "Chưa hiểu yêu cầu bài tập: Em chưa rõ mình cần nộp sản phẩm gì và trình bày ra sao",
+        "Intro": "Em đã nghĩ được vài ý để làm bài. Nhưng khi chuẩn bị bắt tay vào làm, em lại phân vân: “Mình cần nộp bài viết, làm bảng hay chuẩn bị tệp trình chiếu? Nếu làm bài viết thì cần chia thành những phần nào?”. Em muốn bắt đầu sớm mà cũng sợ làm một lúc lâu rồi mới biết phải sửa lại.\n\nCô hiểu vì sao em thấy ngần ngại. Những ý em đã nghĩ ra vẫn có ích. Nếu đang rối, em có thể đặt bút xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tìm một điều em biết chắc. Từ điều đó, em sẽ tìm được phần có thể làm ngay và điều cần hỏi trước khi chọn cách trình bày.",
+        "Mode": "guided10",
+        "Screens": [
           {
-            "content": "Em mở đề hoặc lời giao bài của thầy cô để đọc cùng hướng dẫn này. Nếu em chỉ nhớ một phần, em có thể xem lại vở ghi, phiếu học tập hoặc nơi thầy cô thông báo bài. Nếu vẫn chưa tìm thấy, em có thể hỏi: “Thưa cô, em chưa tìm được phần yêu cầu của bài. Cô cho em biết em có thể xem lại ở đâu được không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Khi đã có đề trước mặt, em thử nhớ xem trước đây gạch dưới, đánh số hay nói lại bằng lời của em đã giúp em dễ hiểu đề hơn. Em có thể dùng lại cách quen thuộc ấy. Lần này, hãy đánh dấu cả cụm nói rõ em phải làm gì, như trong ví dụ sau:",
-            "type": "text"
-          },
-          {
-            "content": "Chọn một cách làm và giải thích vì sao cách đó phù hợp với tình huống.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Chọn một cách làm",
-                "Ghi rõ cách em chọn."
-              ],
-              [
-                "Giải thích vì sao cách đó phù hợp với tình huống",
-                "Nêu lý do gắn với tình huống trong đề."
-              ]
+            "screenNumber": 1,
+            "title": "Em đã có ý làm bài nhưng chưa biết bài nộp cần trông thế nào",
+            "blocks": [
+              {
+                "content": "Em đã nghĩ được vài ý để làm bài. Nhưng khi chuẩn bị bắt tay vào làm, em lại phân vân: “Mình cần nộp bài viết, làm bảng hay chuẩn bị tệp trình chiếu? Nếu làm bài viết thì cần chia thành những phần nào?”. Em muốn bắt đầu sớm mà cũng sợ làm một lúc lâu rồi mới biết phải sửa lại.",
+                "type": "text"
+              },
+              {
+                "content": "Cô hiểu vì sao em thấy ngần ngại. Những ý em đã nghĩ ra vẫn có ích. Nếu đang rối, em có thể đặt bút xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tìm một điều em biết chắc. Từ điều đó, em sẽ tìm được phần có thể làm ngay và điều cần hỏi trước khi chọn cách trình bày.",
+                "type": "text"
+              }
             ],
-            "headers": [
-              "Cụm từ trong đề",
-              "Việc em cần làm"
+            "buttons": [
+              "Tìm điều em đã biết chắc"
             ],
-            "type": "table"
+            "revealBlocks": []
           },
           {
-            "content": "Khi gặp những từ như “và”, “sau đó”, “kèm theo”, em đọc chậm lại để xem đề có giao thêm việc gì. Nếu em còn phân vân “Đề có yêu cầu giải thích không?”, em đọc lại cụm giao việc. Nếu em đã biết đề yêu cầu giải thích nhưng chưa nghĩ ra lý do, em đã hiểu việc cần làm. Lúc đó, em có thể bắt đầu bằng cách tìm một chi tiết trong tình huống để suy nghĩ tiếp.",
-            "type": "text"
+            "screenNumber": 2,
+            "title": "Tìm đúng điều em chưa rõ",
+            "blocks": [
+              {
+                "content": "Em mở đề bài, lời dặn hoặc mẫu giáo viên gửi kèm. Nếu trước đây em từng gạch dưới yêu cầu hoặc nhìn mẫu để hình dung bài nộp, em có thể dùng lại cách ấy. Lần này, em thử tìm theo thứ tự dưới đây.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Cần nộp sản phẩm gì?",
+                    "Tìm cụm gọi tên thứ cần nộp, như một bài viết, một sơ đồ hoặc một tệp trình chiếu."
+                  ],
+                  [
+                    "Cần đặt nội dung ở đâu?",
+                    "Tìm những lời dặn như chia thành ba mục, đặt kết quả trong bảng hoặc ghi nhận xét ở cuối bài."
+                  ],
+                  [
+                    "Cần làm đến mức nào?",
+                    "Tìm số trang, số mục, số trang chiếu hoặc thời lượng. Để ý các từ như đúng, tối đa và ít nhất."
+                  ],
+                  [
+                    "Nếu nộp trực tuyến, tệp cần đáp ứng điều gì?",
+                    "Tìm quy định về loại tệp, tên tệp, dung lượng hoặc quyền xem nếu gửi bằng đường dẫn."
+                  ],
+                  [
+                    "Có yêu cầu về tài liệu hoặc công cụ được dùng không?",
+                    "Xem lời dặn về nguồn tham khảo, dụng cụ, phần mềm hoặc cách ghi nguồn. Nếu việc dùng một công cụ ảnh hưởng đến bài, em kiểm tra lời dặn trước khi dùng."
+                  ]
+                ],
+                "headers": [
+                  "Em muốn biết điều gì?",
+                  "Em tìm ở đâu và tìm gì?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Ví dụ, đề ghi “Trình bày kết quả trong bảng”. Em đã biết phần kết quả cần đặt trong bảng. Em vẫn cần đọc thêm để biết nộp riêng bảng hay đặt bảng trong một bài viết hoặc tệp trình chiếu. Nếu đề chỉ ghi “Trình bày kết quả tìm hiểu”, em biết nội dung cần trình bày và có thể ghi rõ dạng sản phẩm còn cần xác nhận.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu em chỉ nhớ lời giao bài, hãy xem lại nơi giáo viên đăng bài hoặc hỏi chỗ có thể xem hướng dẫn gốc. Nếu có bài mẫu, em đọc lời dặn đi kèm để biết phần nào cần làm theo và phần nào em được tự chọn.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Ghi điều đã rõ và chọn việc có thể làm ngay"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 3,
+            "title": "Lập bảng để biết việc nào có thể làm, việc nào cần hỏi",
+            "blocks": [
+              {
+                "content": "Giả sử đề ghi: “Trình bày hai kết quả tìm hiểu và nêu một nhận xét.” Em đọc lại lời dặn mà vẫn chưa thấy ghi dạng sản phẩm. Em có thể lập bảng như sau:",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Cần nộp sản phẩm gì?",
+                    "Chưa thấy ghi dạng sản phẩm.",
+                    "Hỏi giáo viên giao bài về dạng cần nộp."
+                  ],
+                  [
+                    "Bài cần có nội dung gì?",
+                    "Đề ghi hai kết quả và một nhận xét.",
+                    "Ghi hai kết quả thành hai dòng, rồi viết thử một câu nhận xét."
+                  ],
+                  [
+                    "Có cần chia mục hoặc dùng bảng không?",
+                    "Chưa thấy lời dặn về cách trình bày.",
+                    "Giữ nội dung ở bản nháp dễ sửa. Khi biết dạng bài, em xem lại cách sắp xếp."
+                  ]
+                ],
+                "headers": [
+                  "Điều cần biết",
+                  "Em tìm thấy gì trong lời giao bài?",
+                  "Em sẽ làm gì tiếp?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Khi dùng bảng cho bài của em, hãy quyết định theo điều em tìm được:",
+                "type": "text"
+              },
+              {
+                "content": "Nếu đề đã nói rõ, em dùng đúng lời dặn để làm một phần.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu giáo viên cho tự chọn, em chọn cách giúp người đọc dễ nhìn ra những ý đề yêu cầu. Ví dụ, khi cần đặt hai kết quả cạnh nhau để dễ so sánh, em có thể dùng bảng.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu chưa đủ thông tin mà chọn sai sẽ phải làm lại nhiều, em hỏi trước khi dựng cả bài. Trong lúc chờ, em chuẩn bị nội dung có thể dùng được dù sau đó nộp theo dạng nào.",
+                "type": "text"
+              },
+              {
+                "content": "Đích của bước này là em có thể nói: “Em biết chắc điều này vì đề ghi ở đây. Điều này em cần hỏi. Còn việc này em có thể làm ngay.” Em chỉ cần bắt đầu từ một dòng đã rõ.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem cô dựng khung từ lời giao bài"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 4,
+            "title": "Xem cô đọc đề, dựng khung và sửa chỗ dễ nhầm",
+            "blocks": [
+              {
+                "content": "Nộp một bài viết dài tối đa một trang. Bài có ba mục theo thứ tự: Câu hỏi tìm hiểu, Kết quả, Nhận xét. Đặt kết quả trong bảng. Nộp dưới dạng tệp PDF.",
+                "type": "text"
+              },
+              {
+                "content": "Cô đọc lượt đầu và nhớ ngay một trang và ba mục. Cô định viết kết quả thành đoạn. Khi đặt đề cạnh bản nháp, cô thấy lời dặn “Đặt kết quả trong bảng”. Cô giữ các ý đã có, rồi chuyển từng ý vào bảng dưới mục Kết quả.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Bài viết dài tối đa một trang.",
+                    "Cô để chỗ cho cả ba mục. Khi xong nội dung, cô kiểm tra số trang."
+                  ],
+                  [
+                    "Ba mục có thứ tự.",
+                    "Cô ghi ba tên mục trước để nhìn thấy ngay phần nào đã có và phần nào còn trống."
+                  ],
+                  [
+                    "Kết quả đặt trong bảng.",
+                    "Cô kẻ bảng dưới mục Kết quả và điền thử một dòng. Cô xem tên cột có giúp người đọc hiểu thông tin trong dòng đó không."
+                  ],
+                  [
+                    "Nộp tệp PDF.",
+                    "Cô hoàn thiện trên bản có thể sửa, sau đó lưu thành PDF và mở chính tệp sẽ nộp để kiểm tra."
+                  ]
+                ],
+                "headers": [
+                  "Cô tìm được gì?",
+                  "Cô làm gì và vì sao?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Cô nhẩm lại: “Bài viết là thứ cô cần làm. Ba mục và bảng là cách sắp xếp nội dung. PDF là loại tệp cần gửi.” Nhờ tách ba việc ấy, cô biết cần làm nội dung trước và kiểm tra tệp sau.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử rời mắt khỏi bảng mẫu. Nếu gặp lời giao bài khác, em sẽ tìm điều gì trước khi bắt đầu? Em tự nhẩm bằng lời của em rồi thử ở màn hình sau nhé.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Thử đọc một lời giao bài khác"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 5,
+            "title": "Tự kiểm tra cách hiểu và tập hỏi đúng chỗ",
+            "blocks": [
+              {
+                "content": "Nộp một bài viết dài tối đa một trang. Ghi hai kết quả trong bảng và viết một nhận xét dưới bảng.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử nói lại lời giao bài bằng lời của em. Cần nộp gì? Mỗi phần đặt ở đâu? Đề đã cho biết loại tệp cần gửi chưa? Em nhẩm hoặc ghi riêng rồi bấm xem.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Đối chiếu cách em vừa đọc yêu cầu",
+              "Tập dựng khung và điền thử một phần"
+            ],
+            "revealBlocks": [
+              {
+                "content": "Em cần nộp một bài viết dài tối đa một trang. Hai kết quả nằm trong bảng. Một nhận xét nằm dưới bảng. Câu giao bài này chưa nêu loại tệp. Nếu em định lưu ngay thành PDF, hãy xem lời dặn kèm theo để biết bài có cần nộp trực tuyến và có yêu cầu về loại tệp hay không.",
+                "type": "text"
+              },
+              {
+                "content": "Với bài thật, em có thể dùng cách hỏi gồm hai ý: nói phần đã hiểu, rồi hỏi đúng điều cần xác nhận.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Dạng sản phẩm",
+                    "“Thưa cô, em hiểu bài cần trình bày kết quả tìm hiểu. Em cần nộp bài viết, tệp trình chiếu hay sản phẩm theo dạng khác ạ?”"
+                  ],
+                  [
+                    "Vị trí một phần trong bài",
+                    "“Thưa cô, em thấy đề yêu cầu có kết quả và nhận xét. Phần nhận xét cần viết ngay dưới bảng hay để thành một mục riêng ạ?”"
+                  ],
+                  [
+                    "Loại tệp khi nộp trực tuyến",
+                    "“Thưa cô, em đã làm bài viết. Khi nộp trên kênh của lớp, em cần gửi tệp PDF hay dùng loại tệp khác ạ?”"
+                  ]
+                ],
+                "headers": [
+                  "Nếu em còn phân vân về…",
+                  "Em có thể hỏi…"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Nếu em ngại hỏi, em có thể bắt đầu bằng “Thưa cô, em đã hiểu phần này. Em còn phân vân ở chỗ…” rồi chỉ đúng lời giao bài. Trong lúc chờ, em làm phần đã rõ. Khi nhận được câu trả lời, em ghi lại điều vừa được xác nhận và sửa đúng dòng trong bảng kế hoạch.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "screenNumber": 6,
+            "title": "Tập làm một bản nháp có thể dùng được",
+            "blocks": [
+              {
+                "content": "Nộp một bài viết dài tối đa một trang. Bài gồm hai mục theo thứ tự: Kết quả và Nhận xét. Đặt kết quả trong bảng. Có 8 bạn chọn ôn bài bằng cách tự trả lời câu hỏi, 5 bạn chọn đọc lại ghi chú. Viết một nhận xét dựa vào bảng.",
+                "type": "text"
+              },
+              {
+                "content": "Em lấy giấy hoặc mở ghi chú riêng rồi thử làm ba việc:",
+                "type": "text"
+              },
+              {
+                "content": "Dựng khung. Ghi tên hai mục theo thứ tự. Để chỗ cho bảng và câu nhận xét.",
+                "type": "text"
+              },
+              {
+                "content": "Điền nội dung. Đặt tên hai cột sao cho người đọc biết mỗi cột chứa thông tin gì. Điền hai cách ôn và số bạn tương ứng.",
+                "type": "text"
+              },
+              {
+                "content": "Viết một câu nhận xét. Nhìn vào số liệu em đã điền và viết điều em nhận ra.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu thấy rối, em chỉ cần ghi Kết quả và Nhận xét trước. Sau đó, em quay lại đúng câu giao việc đặt bảng. Em cứ thử làm bằng cách của em rồi mới xem mẫu. Bản nháp là chỗ để em thử và sửa.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem mẫu và sửa bản nháp của em"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 7,
+            "title": "Tự tìm lỗi, sửa đúng chỗ và kiểm tra lại",
+            "blocks": [
+              {
+                "content": "Kết quả",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Tự trả lời câu hỏi",
+                    "8"
+                  ],
+                  [
+                    "Đọc lại ghi chú",
+                    "5"
+                  ]
+                ],
+                "headers": [
+                  "Cách ôn bài",
+                  "Số bạn chọn"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Nhận xét",
+                "type": "text"
+              },
+              {
+                "content": "Trong nhóm được hỏi, cách tự trả lời câu hỏi được nhiều bạn chọn hơn cách đọc lại ghi chú, với 8 bạn so với 5 bạn.",
+                "type": "text"
+              },
+              {
+                "content": "Em đặt bản nháp của mình cạnh lời giao bài và xem mình cần sửa ở đâu.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Em ghi cả hai số nhưng chưa rõ số nào đi với cách ôn nào.",
+                    "Đặt mỗi cách ôn và số bạn tương ứng trên cùng một dòng. Đọc ngang từng dòng để kiểm tra."
+                  ],
+                  [
+                    "Em đã có bảng nhưng quên mục Nhận xét.",
+                    "Thêm tên mục dưới bảng. Nhìn lại hai số, viết một câu cho biết cách nào được nhiều bạn chọn hơn."
+                  ],
+                  [
+                    "Em viết “Tự trả lời câu hỏi là cách ôn hiệu quả hơn”.",
+                    "Quay lại dữ liệu. Bảng chỉ cho biết số bạn chọn, nên em sửa thành nhận xét về lựa chọn của các bạn."
+                  ],
+                  [
+                    "Bài vượt quá số trang.",
+                    "Giữ hai mục và nội dung đề yêu cầu. Rút câu lặp rồi kiểm tra lại độ dài."
+                  ]
+                ],
+                "headers": [
+                  "Em nhận thấy gì?",
+                  "Em sửa thế nào?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em thử sửa một chỗ và kiểm tra lại ngay trên bản nháp. Nếu bài đã đủ, em chỉ ra câu nào trong đề giúp em quyết định vị trí bảng và nội dung nhận xét. Em đang tập cách tự kiểm tra bằng căn cứ của mình.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Dùng cách vừa tập với bài của em"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 8,
+            "title": "Áp dụng vào bài thật và làm một bước vừa sức",
+            "blocks": [
+              {
+                "content": "Em mở bài đang khiến mình phân vân. Nếu nhìn cả đề mà thấy sốt ruột, em có thể dừng một lát. Khi sẵn sàng, em dùng ngón tay hoặc đầu bút chỉ vào một lời dặn em hiểu rõ. Từ lời dặn đó, em chọn một việc có thể làm ngay.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu đã biết dạng bài và cách trình bày, em dựng khung rồi điền thử một phần. Ví dụ, nếu cần nộp tệp trình chiếu, em tạo số trang theo yêu cầu, đặt tên từng trang và điền nội dung đầu tiên.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu đã biết dạng bài nhưng còn phân vân về cách sắp xếp, em ghi tên các phần chắc chắn phải có. Ở phần chưa rõ, em để một dấu để hỏi. Nếu đề yêu cầu dùng bảng mà chưa dặn cách chia cột, em thử điền một dòng rồi đọc lại xem người đọc có hiểu từng cột ghi gì không.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu chưa biết cần nộp sản phẩm gì, em chuẩn bị nội dung có thể dùng chung, như hai kết quả và một câu nhận xét. Em gửi câu hỏi cho giáo viên giao bài trước khi dành công sức dựng cả sản phẩm. Khi được xác nhận, em chuyển phần đã chuẩn bị vào dạng bài cần nộp.",
+                "type": "text"
+              },
+              {
+                "content": "Sau khi làm, em nhìn vào một dấu hiệu có thật: một khung đã dựng, một dòng đã điền hoặc một câu hỏi đã chuẩn bị đúng chỗ. Nếu việc đầu tiên vẫn khiến em thấy nặng, em thu nhỏ thêm. Chẳng hạn, từ “hoàn thành bảng” thành “đặt tên hai cột và điền một dòng”.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Kiểm tra bước vừa làm và bản sẽ nộp"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 9,
+            "title": "Kiểm tra kết quả, sửa từng chỗ và thử lại",
+            "blocks": [
+              {
+                "content": "Em đã làm được bước nào? Em chỉ vào phần vừa làm. Nếu em chưa bắt đầu được, hãy xem điều gì đang cản mình. Nếu bước đã chọn quá lớn, em thu nhỏ. Nếu đang thiếu thông tin, em đánh dấu câu cần xác nhận rồi làm phần đã rõ.",
+                "type": "text"
+              },
+              {
+                "content": "So với lúc mới mở đề, em thấy bớt rối, vẫn như trước hay rối hơn? Nếu em thấy dễ bắt đầu hơn, hãy nhớ xem việc gì đã giúp em. Nếu thấy rối hơn, em có thể dừng và để dấu ở chỗ sẽ quay lại. Khi cần người cùng xem, em chỉ cần đưa ra câu trong đề khiến mình phân vân.",
+                "type": "text"
+              },
+              {
+                "content": "Trước khi nộp, em đặt lời giao bài cạnh chính bản sẽ gửi rồi kiểm tra:",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Đúng sản phẩm",
+                    "Đọc lại tên sản phẩm trong đề và đối chiếu với bản em đang có."
+                  ],
+                  [
+                    "Đủ phần, đúng chỗ",
+                    "Chỉ ra vị trí từng mục. Đọc thử bảng hoặc trang chiếu để xem thông tin có rõ và có phần nào bị cắt không."
+                  ],
+                  [
+                    "Đúng giới hạn",
+                    "Xem số trang, đếm số mục hoặc tập trình bày để kiểm tra thời lượng nếu đề có dặn."
+                  ],
+                  [
+                    "Đúng yêu cầu nộp trực tuyến",
+                    "Mở chính tệp sẽ gửi. Kiểm tra loại tệp, tên và dung lượng theo lời dặn. Nếu nộp bằng đường dẫn, kiểm tra người nhận đã được cấp quyền phù hợp với hướng dẫn của lớp."
+                  ]
+                ],
+                "headers": [
+                  "Em kiểm tra",
+                  "Cách kiểm tra trên bài"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Nếu có chỗ chưa đạt, sửa chỗ đó rồi mở lại để kiểm tra lần nữa. Ví dụ, nếu bảng bị tràn sang trang sau khi lưu PDF, em quay về bản có thể sửa, điều chỉnh bảng, lưu lại rồi mở tệp mới để xem. Nếu vẫn chờ thầy cô xác nhận và đã gần hạn, em báo phần mình đã chuẩn bị và hỏi cách nộp.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Tự chuẩn bị một sản phẩm mới"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 10,
+            "title": "Em tự xác định, dựng khung và sửa bài với một lời giao mới",
+            "blocks": [
+              {
+                "content": "Lượt 1. Em tự làm",
+                "type": "text"
+              },
+              {
+                "content": "Nhóm em cần nộp một tệp trình chiếu gồm đúng hai trang chiếu. Trang 1 ghi tên chủ đề và trình bày hai kết quả tìm hiểu trong một bảng. Trang 2 nêu một đề xuất của nhóm và một lý do cho đề xuất đó.",
+                "type": "text"
+              },
+              {
+                "content": "Em tự đọc lời giao rồi phác bản nộp trên giấy hoặc trong ghi chú riêng. Em làm theo cách của em trước khi bấm tiếp nhé.",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 2. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Trang 1",
+                    "Tên chủ đề và hai kết quả được viết thành hai dòng."
+                  ],
+                  [
+                    "Trang 2",
+                    "Một đề xuất của nhóm."
+                  ]
+                ],
+                "headers": [
+                  "Trang chiếu",
+                  "Nội dung trong bản nháp của một bạn"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em đối chiếu với lời giao bài và thử sửa bản nháp. Sau khi sửa, em tự hỏi: “Mình dựa vào câu nào trong đề để sửa như vậy?”",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 3. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "content": "Bản nháp đã có đúng hai trang chiếu, đã ghi tên chủ đề, hai kết quả và một đề xuất. Có hai chỗ cần sửa:",
+                "type": "text"
+              },
+              {
+                "content": "Trang 1: Giữ hai kết quả và chuyển vào một bảng, vì đề ghi “trình bày hai kết quả tìm hiểu trong một bảng”.",
+                "type": "text"
+              },
+              {
+                "content": "Trang 2: Thêm một lý do ngay cạnh hoặc dưới đề xuất, vì đề yêu cầu “một đề xuất của nhóm và một lý do cho đề xuất đó”.",
+                "type": "text"
+              },
+              {
+                "content": "Em quay lại bản mình tự phác ở lượt đầu. Em xem mình đã xác định đúng sản phẩm, dựng đúng vị trí từng phần và tự nhận ra chỗ cần sửa chưa. Nếu còn sót một điều, em quay lại đúng câu trong đề, sửa rồi kiểm tra thêm một lần.",
+                "type": "text"
+              },
+              {
+                "content": "Với hai bài tập tiếp theo, em thử tự làm theo cách này ngay khi nhận bài. Sau mỗi bài, em nhìn lại: Em đã bắt đầu từ điều gì? Em phát hiện và sửa được gì trước khi nộp? Lần sau, em cần đọc kỹ chỗ nào hơn? Nếu em từng hay quên lời dặn ở câu cuối, lần sau em đọc lại câu ấy trước khi mở tệp làm bài. Nếu em thường phân vân về loại tệp, em kiểm tra hướng dẫn nộp ngay từ đầu.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu vẫn chưa rõ yêu cầu của một bài cụ thể, em có thể hỏi giáo viên giao bài. Nếu muốn có người cùng đọc đề và giúp em chuẩn bị câu hỏi, em có thể mở khung chat trực tiếp trên trang web này và nhắn cho cô phụ trách:",
+                "type": "text"
+              },
+              {
+                "content": "“Thưa cô, em đã biết bài cần có phần … và đã chuẩn bị được … Em còn phân vân ở lời dặn … Cô có thể cùng em xem chỗ đó để em biết nên làm tiếp thế nào không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Em chỉ cần chia sẻ phần đề đang làm em phân vân. Lần sau, khi gặp một bài chưa rõ cách nộp, em đã có đường để đi tiếp: tìm lời dặn, làm phần đã rõ, hỏi điều còn thiếu và kiểm tra lại sản phẩm trước khi gửi.",
+                "type": "text"
+              },
+              {
+                "content": "Nút bấm cuối · Quay lại làm bài của em",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem một bản nháp để thử sửa",
+              "Xem phần đối chiếu"
+            ],
+            "revealBlocks": []
           }
         ],
-        "buttons": [
-          "Xác định bài làm cần có những gì"
-        ],
-        "revealBlocks": []
+        "ShortLabel": "Chưa rõ cần nộp sản phẩm gì và trình bày ra sao"
       },
       {
-        "screenNumber": 3,
-        "title": "Biết mỗi việc cần làm đến đâu",
-        "blocks": [
+        "Id": "p_1_2c",
+        "Code": "1.2c",
+        "ImageCode": "1.2",
+        "Category": "homework",
+        "FileName": "Tình huống 3.docx",
+        "Title": "Chưa hiểu yêu cầu bài tập: Em chưa rõ phần việc của mình trong bài tập nhóm và chưa biết hỏi ai, hỏi thế nào",
+        "Intro": "Nhóm đã trao đổi về bài tập chung. Một bạn nhắn em phụ trách phần nhận xét, nhưng em chưa biết dùng bảng kết quả nào, cần viết đến đâu và gửi cho ai. Em muốn hỏi lại mà hơi ngại. Em sợ các bạn nghĩ mình chưa đọc tin nhắn. Càng gần lúc ghép bài, em càng lo vì vẫn chưa biết nên bắt đầu ở đâu.\n\nCô hiểu vì sao em thấy khó mở lời. Em muốn làm tốt phần của mình, và để làm được, em cần biết rõ nhóm đang đợi em gửi gì. Nếu đang rối vì có nhiều tin nhắn, em có thể đặt điện thoại xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tin nhắn phân công gần nhất. Mình sẽ bắt đầu từ một điều em đã biết chắc, rồi tìm đúng người để hỏi phần còn thiếu nhé.",
+        "Mode": "guided10",
+        "Screens": [
           {
-            "content": "Mục tiêu của em là nói được từng việc đề giao, chỉ ra cụm từ làm căn cứ và chọn được việc cần làm trước. Để làm được điều đó, sau khi tách đề, em đọc lại xem có lời dặn nào đi kèm từng việc không.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Cần bao nhiêu?",
-                "Nêu hai lý do.",
-                "Viết hai lý do khác nhau."
-              ],
-              [
-                "Cần dựa vào đâu?",
-                "Dựa vào thông báo của nhóm.",
-                "Dùng thông tin trong thông báo để trả lời."
-              ],
-              [
-                "Cần trình bày thế nào?",
-                "Ghi phần so sánh trong bảng.",
-                "Đặt các ý so sánh vào bảng."
-              ]
+            "screenNumber": 1,
+            "title": "Em muốn góp sức nhưng chưa biết mình cần làm phần nào",
+            "blocks": [
+              {
+                "content": "Nhóm đã trao đổi về bài tập chung. Một bạn nhắn em phụ trách phần nhận xét, nhưng em chưa biết dùng bảng kết quả nào, cần viết đến đâu và gửi cho ai. Em muốn hỏi lại mà hơi ngại. Em sợ các bạn nghĩ mình chưa đọc tin nhắn. Càng gần lúc ghép bài, em càng lo vì vẫn chưa biết nên bắt đầu ở đâu.",
+                "type": "text"
+              },
+              {
+                "content": "Cô hiểu vì sao em thấy khó mở lời. Em muốn làm tốt phần của mình, và để làm được, em cần biết rõ nhóm đang đợi em gửi gì. Nếu đang rối vì có nhiều tin nhắn, em có thể đặt điện thoại xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tin nhắn phân công gần nhất. Mình sẽ bắt đầu từ một điều em đã biết chắc, rồi tìm đúng người để hỏi phần còn thiếu nhé.",
+                "type": "text"
+              }
             ],
-            "headers": [
-              "Điều cần xem",
-              "Ví dụ trong đề",
-              "Cách em ghi lại"
+            "buttons": [
+              "Tìm điều em cần hỏi"
             ],
-            "type": "table"
+            "revealBlocks": []
           },
           {
-            "content": "Em ghi đúng những điều đề nêu. Nếu chưa rõ một chi tiết có ảnh hưởng đến bài làm, em đánh dấu “Cần hỏi” bên cạnh cụm đó.",
-            "type": "text"
+            "screenNumber": 2,
+            "title": "Xem việc nào cần hỏi nhóm, việc nào cần hỏi thầy cô",
+            "blocks": [
+              {
+                "content": "Em đặt lời giao bài cạnh nội dung nhóm đã trao đổi. Nếu trước đây em từng ghim tin nhắn phân công hoặc ghi lại phần mình nhận, em có thể dùng lại cách đó. Lần này, em tìm xem thông tin nào đã được xác nhận và ai có thể làm rõ phần còn thiếu.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Cả nhóm phải nộp gì? Bài có những phần bắt buộc nào?",
+                    "Xem đề và lời dặn. Nếu các bạn vẫn hiểu khác nhau, nhóm có thể cử một bạn hỏi giáo viên giao bài rồi báo lại cho cả nhóm."
+                  ],
+                  [
+                    "Em phụ trách mục nào? Cần viết bao nhiêu ý hoặc làm ra thứ gì?",
+                    "Xem tin nhắn phân công. Nếu còn thiếu, hỏi bạn điều phối hoặc hỏi trong nhóm chung để các bạn cùng xác nhận."
+                  ],
+                  [
+                    "Em phải dùng tài liệu hay số liệu nào?",
+                    "Hỏi bạn phụ trách phần thông tin đó hoặc bạn điều phối để biết bản nào nhóm đã chốt."
+                  ],
+                  [
+                    "Em gửi cho ai, ở đâu và lúc nào?",
+                    "Hỏi bạn ghép bài hoặc bạn điều phối. Mốc gửi cho nhóm có thể sớm hơn hạn nộp cho thầy cô."
+                  ]
+                ],
+                "headers": [
+                  "Điều em chưa rõ",
+                  "Em xem lại ở đâu và hỏi ai?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Ví dụ, tin nhắn “Bạn viết nhận xét nhé” đã cho em biết tên phần việc. Em còn cần biết dùng bảng nào, viết mấy ý và gửi bản nháp lúc nào. Em thử nói một câu về chỗ mình đang vướng: “Em biết mình làm phần nhận xét. Em chưa biết nhóm dùng bảng nào để viết.”",
+                "type": "text"
+              },
+              {
+                "content": "Khi gọi đúng tên điều còn thiếu, em sẽ dễ hỏi hơn. Em có thể bắt đầu bằng câu hỏi giúp mình làm tiếp ngay.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Ghi phần đã rõ và chọn việc cần làm trước"
+            ],
+            "revealBlocks": []
           },
           {
-            "content": "Cuối cùng, em xem việc nào cần làm trước để có căn cứ làm việc sau. Ví dụ, nếu đề yêu cầu đọc hai ý kiến rồi chọn một ý kiến, em đọc cả hai trước khi chọn. Khi đã biết nên mở phần nào và làm gì với phần đó, em có thể bắt đầu.",
-            "type": "text"
+            "screenNumber": 3,
+            "title": "Lập bảng để biết em có thể bắt đầu từ đâu",
+            "blocks": [
+              {
+                "content": "Em có thể ghi bốn dòng dưới đây trên giấy hoặc trong ghi chú riêng. Ở mỗi dòng, em ghi điều đã được nhóm thống nhất. Chỗ nào còn thiếu, em ghi “Cần hỏi”.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Em phụ trách phần nào?",
+                    "Phần nhận xét kết quả."
+                  ],
+                  [
+                    "Em cần làm ra thứ gì và dựa vào đâu?",
+                    "Viết hai ý nhận xét. Cần hỏi nhóm dùng bảng nào."
+                  ],
+                  [
+                    "Em gửi cho ai và gửi ở đâu?",
+                    "Điền vào mục Nhận xét trong tài liệu chung. Cần hỏi ai sẽ đọc và ghép bài."
+                  ],
+                  [
+                    "Em gửi trước lúc nào?",
+                    "Nhóm nói “trước buổi ghép bài”. Cần hỏi ngày và giờ cụ thể."
+                  ]
+                ],
+                "headers": [
+                  "Điều cần làm rõ",
+                  "Ví dụ về thông tin em đang có"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Sau đó, em chia việc trước mắt thành hai phần:",
+                "type": "text"
+              },
+              {
+                "content": "Việc em có thể làm ngay. Chẳng hạn, mở tài liệu chung, tìm mục Nhận xét và đọc lại yêu cầu.",
+                "type": "text"
+              },
+              {
+                "content": "Việc cần thông tin rồi mới làm được. Chẳng hạn, muốn viết nhận xét về số liệu, em cần biết bảng nào nhóm đã chọn.",
+                "type": "text"
+              },
+              {
+                "content": "Trước khi nhận một mốc gửi, em xem mình có tài liệu để làm, biết cách làm và có khoảng thời gian phù hợp chưa. Nếu còn vướng, em có thể nói ngay với nhóm để cùng thu xếp. Mục tiêu của em là nói rõ phần mình nhận, biết bước đầu cần làm và thống nhất cách bàn giao.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem cô mở lời, lắng nghe và xác nhận"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 4,
+            "title": "Tập nói một câu rõ, nghe câu trả lời rồi nhắc lại",
+            "blocks": [
+              {
+                "content": "Giả sử cô đang ở vị trí của em. Cô đã biết mình viết nhận xét, nhưng tài liệu chung có hai bảng. Lúc đầu, cô định hỏi: “Giờ mình làm sao đây?”. Nhìn lại, cô nhận ra điều mình cần biết trước tiên là bảng nào đã được nhóm chốt. Cô đợi bạn nói xong rồi mở lời:",
+                "type": "text"
+              },
+              {
+                "content": "“Bạn ơi, cho mình hỏi về phần nhận xét một chút nhé. Mình đã nhận phần này rồi. Nhóm mình dùng bảng nào để viết vậy bạn?”",
+                "type": "text"
+              },
+              {
+                "content": "Bạn nói: “Dùng bảng mới nhé.” Vì cả hai bảng đều vừa được cập nhật, cô hỏi tiếp:",
+                "type": "text"
+              },
+              {
+                "content": "“Ý bạn là bảng ở đầu tài liệu hay bảng ở cuối tài liệu vậy?”",
+                "type": "text"
+              },
+              {
+                "content": "Khi bạn chỉ rõ bảng ở đầu tài liệu, cô hỏi tiếp về số ý và mốc gửi. Sau khi nghe xong, cô nhắc lại:",
+                "type": "text"
+              },
+              {
+                "content": "“Vậy mình dùng bảng ở đầu tài liệu, viết hai ý vào mục Nhận xét và gửi cho bạn trước 19 giờ thứ Tư. Mình hiểu đúng chưa bạn?”",
+                "type": "text"
+              },
+              {
+                "content": "Nếu bạn sửa lại giờ gửi, cô nhắc lại đúng giờ mới. Sau đó, cô mở bảng đã chốt và thử viết ý đầu tiên. Nhờ làm thử, cô biết mình đã có đủ thông tin để bắt đầu.",
+                "type": "text"
+              },
+              {
+                "content": "Em tập nói nhỏ một lượt nhé. Em mở lời, hỏi một điều và dừng lại để hình dung bạn trả lời. Rồi em nói câu xác nhận bằng cách của em. Nếu câu dài quá, em tách thành hai câu. Em chỉ cần nói đủ rõ để người nghe biết em đang hỏi gì.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Tự chọn người cần hỏi và viết lời nhắn"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 5,
+            "title": "Tập viết tin nhắn để người nhận biết cần trả lời gì",
+            "blocks": [
+              {
+                "content": "Đề ghi “Trình bày kết quả tìm hiểu”. Nhóm đã giao em chọn hai kết quả chính. Các bạn chưa biết thầy cô yêu cầu nộp bài viết hay tệp trình chiếu. Em cũng chưa biết ai sẽ nhận hai kết quả để ghép bài.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử tự trả lời: Ai có thể xác nhận dạng bài cần nộp? Ai có thể xác nhận người nhận phần em làm? Em viết mỗi người một lời nhắn ngắn trên giấy hoặc trong ghi chú riêng rồi bấm xem.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Đối chiếu người cần hỏi và lời nhắn",
+              "Tập trao đổi khi phần việc chưa vừa sức"
+            ],
+            "revealBlocks": [
+              {
+                "rows": [
+                  [
+                    "Dạng bài cần nộp. Hỏi giáo viên giao bài.",
+                    "“Thưa cô, nhóm em hiểu bài cần trình bày kết quả tìm hiểu. Cô cho nhóm em hỏi bài này cần nộp dưới dạng nào ạ?”"
+                  ],
+                  [
+                    "Người nhận và mốc gửi. Hỏi nhóm.",
+                    "“Mọi người ơi, mình đã nhận chọn hai kết quả chính. Bạn nào sẽ nhận phần này để ghép bài? Mình cần gửi ở đâu và trước lúc nào nhé?”"
+                  ]
+                ],
+                "headers": [
+                  "Em cần xác nhận",
+                  "Em có thể viết"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em đọc lại tin nhắn như thể em là người nhận. Em xem tin đã có tên bài hoặc phần việc, điều người gửi đã biết và câu hỏi cần trả lời chưa. Nếu em viết “Bạn gửi sớm giúp mình”, hãy ghi rõ cần gửi thứ gì và cần biết mốc nào.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu ngại hỏi trước đông người, em có thể xin hỏi riêng khi thầy cô thuận tiện hoặc dùng kênh liên hệ lớp đã thống nhất. Nếu câu trả lời vẫn chưa rõ, em có thể nói: “Dạ, em hiểu là nhóm cần … Em hiểu như vậy đã đúng chưa ạ?”",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "screenNumber": 6,
+            "title": "Tập đề nghị một cách thu xếp khi em cần thêm hỗ trợ",
+            "blocks": [
+              {
+                "content": "Nhóm nhắn: “Bạn làm phần kết quả, có cả biểu đồ thì tốt, rồi gửi sớm nhé.” Em có thể viết hai ý từ bảng số liệu. Bảng mới nhất đang ở một bạn khác và em chưa biết dựng biểu đồ. Một bạn muốn em nhận cả hai việc để tiện ghép bài.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử xử lý tình huống này theo ba lượt:",
+                "type": "text"
+              },
+              {
+                "content": "Tập nói. Em cho bạn biết mình đã hiểu nhóm cần gì. Sau đó, em nói rõ phần mình làm được và chỗ mình cần giúp.",
+                "type": "text"
+              },
+              {
+                "content": "Tập viết. Em viết một lời nhắn hỏi nhóm biểu đồ có cần làm ngay không, hỏi bạn phụ trách số liệu lúc nào có thể gửi bảng, rồi đề nghị một cách thu xếp.",
+                "type": "text"
+              },
+              {
+                "content": "Tập xử lý khi bạn chưa đồng ý. Nếu bạn nói: “Phần đó của bạn thì bạn làm hết đi”, em thử trả lời sao cho bạn hiểu điều kiện để em hoàn thành phần việc và cả nhóm có thể quyết định bước tiếp theo.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu nghe câu đó mà thấy chạnh lòng, em có thể dừng một lát trước khi đáp. Khi đã sẵn sàng, em quay về câu hỏi: “Nhóm đang cần gì trước để kịp ghép bài?” Em thử nói và viết theo cách của em rồi mới xem phần tiếp theo nhé.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem cách lắng nghe, đề nghị và chốt việc"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 7,
+            "title": "Giữ lời trao đổi bình tĩnh và chốt việc em có thể thực hiện",
+            "blocks": [
+              {
+                "content": "Em có thể nói với bạn:",
+                "type": "text"
+              },
+              {
+                "content": "“Mình hiểu bạn muốn có đủ hai ý và biểu đồ để ghép bài. Mình viết được hai ý khi có bảng đã chốt. Phần biểu đồ mình chưa biết dựng. Bạn có thể chỉ mình làm thử từ một dòng số liệu không? Nếu nhóm cần ghép sớm, mình có thể gửi hai ý trước, rồi nhóm mình thống nhất ai làm biểu đồ nhé?”",
+                "type": "text"
+              },
+              {
+                "content": "Em nghe bạn trả lời rồi xác nhận điều hai bên đã thống nhất. Nếu bạn có thể hướng dẫn, em hẹn lúc xem cùng và chỉ nhận mốc gửi mà em có thể giữ. Nếu nhóm chia lại việc, em nhắn ngắn để mọi người cùng nắm:",
+                "type": "text"
+              },
+              {
+                "content": "“Mình nhận viết hai ý từ bảng đã chốt và sẽ điền vào mục Kết quả trước mốc nhóm vừa thống nhất. Phần biểu đồ, nhờ bạn điều phối xác nhận ai phụ trách để nhóm tiện theo dõi nhé.”",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "“Mình không làm được.”",
+                    "Nói rõ phần em làm được và phần cần hỗ trợ: “Mình viết được hai ý. Mình cần bạn chỉ cách dựng biểu đồ từ bảng.”"
+                  ],
+                  [
+                    "“Bạn chưa gửi nên mình chưa làm.”",
+                    "Nêu việc đang chờ và ảnh hưởng: “Mình đang chờ bảng đã chốt. Nếu có bảng sau mốc ghép, phần nhận xét sẽ chưa kịp hoàn thành.”"
+                  ],
+                  [
+                    "“Vậy mình làm nhé.”",
+                    "Nhắc lại làm gì, dựa vào tài liệu nào, gửi ở đâu, cho ai và lúc nào."
+                  ],
+                  [
+                    "Hai bên vẫn chưa đồng ý.",
+                    "Nêu yêu cầu của bài, thời gian còn lại và phần mỗi người có thể làm. Nhờ bạn điều phối giúp nhóm chốt cách chia việc."
+                  ]
+                ],
+                "headers": [
+                  "Nếu lời của em còn chung chung",
+                  "Em có thể sửa như sau"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em chọn một câu để sửa, nói lại rồi viết thành tin nhắn ngắn. Khi đọc lại, em xem người nhận có hiểu em làm được gì, đang vướng gì và em đề nghị điều gì chưa. Nói rõ phần mình có thể nhận là một cách có trách nhiệm với nhóm.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Dùng cách vừa tập với bài nhóm của em"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 8,
+            "title": "Hỏi thật, bắt đầu thật và gửi phần việc rõ ràng",
+            "blocks": [
+              {
+                "content": "Em mở đề và tin nhắn của nhóm. Nếu thấy rối vì nhiều người nói cùng lúc, em có thể tạm dừng rồi quay lại đúng một điều đang cản em bắt đầu. Sau đó, em làm lần lượt:",
+                "type": "text"
+              },
+              {
+                "content": "Ghi điều đã rõ. Ví dụ: “Mình phụ trách nhận xét. Nhóm chưa xác nhận bảng dùng để viết.”",
+                "type": "text"
+              },
+              {
+                "content": "Hỏi đúng người. Chọn nói trực tiếp hoặc nhắn qua kênh nhóm. Nếu cả nhóm chưa hiểu lời giao bài, thống nhất để một bạn hỏi giáo viên rồi báo lại.",
+                "type": "text"
+              },
+              {
+                "content": "Làm việc có thể làm trong lúc chờ. Mở tài liệu, tạo mục, đọc lời dặn hoặc phác ý từ thông tin đã được xác nhận. Nếu bảng số liệu chưa chốt, em để dấu ở chỗ cần bổ sung.",
+                "type": "text"
+              },
+              {
+                "content": "Xác nhận và làm thử. Khi có câu trả lời, em nói lại phần việc và mốc gửi. Sau đó, em viết thử một ý, chẳng hạn một nhận xét dựa vào đúng bảng đã chốt.",
+                "type": "text"
+              },
+              {
+                "content": "Gửi và kiểm tra người nhận. Khi làm xong, em nhắn: “Mình đã điền hai ý vào mục Nhận xét trong tài liệu chung. Bạn ghép bài xem giúp mình có mở được và phần nào cần sửa trước khi ghép nhé.”",
+                "type": "text"
+              },
+              {
+                "content": "Nếu bạn góp ý, em hỏi rõ chỗ cần sửa, chẳng hạn “Bạn muốn mình bổ sung số liệu vào ý thứ nhất hay làm rõ cả hai ý?”. Em sửa phần đã thống nhất rồi báo lại để nhóm dùng đúng bản. Mỗi lần em hỏi rõ, làm thử và kiểm tra lại, em sẽ dễ phối hợp hơn ở lần sau.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem tiến độ và xử lý khi kế hoạch thay đổi"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 9,
+            "title": "Xử lý khi chậm thông tin, chưa thống nhất hoặc gần đến hạn",
+            "blocks": [
+              {
+                "content": "Em nhìn vào phần việc thật để kiểm tra. Nhóm đã xác nhận việc em nhận chưa? Em đã làm được phần nào? Nếu đã gửi, người ghép bài có mở được và biết đâu là bản mới nhất chưa? Nếu còn chờ câu trả lời, em ghi đúng việc đang chờ để biết bước kế tiếp.",
+                "type": "text"
+              },
+              {
+                "rows": [
+                  [
+                    "Bạn trả lời nhưng em vẫn chưa rõ.",
+                    "Nhắc lại phần đã hiểu rồi hỏi đúng chỗ còn thiếu: “Mình hiểu là cần hai ý. Hai ý dùng bảng ở đầu hay cuối tài liệu vậy bạn?”"
+                  ],
+                  [
+                    "Bạn báo sẽ gửi bảng sau mốc em phải gửi nhận xét.",
+                    "Nói rõ ảnh hưởng, rồi đề nghị một cách thu xếp: “Nếu có bảng sau mốc ghép, mình chưa viết được nhận xét có số liệu. Bạn có thể gửi trước phần đã chốt không? Nếu chưa thể, nhóm mình thống nhất lại mốc gửi nhận xét nhé.”"
+                  ],
+                  [
+                    "Bạn chưa phản hồi và buổi ghép bài đang đến gần.",
+                    "Kiểm tra đã hỏi đúng người, đúng nơi chưa. Nhắc lại lịch sự một lần, nêu điều em đang chờ và phần em đã chuẩn bị. Nếu vẫn chưa có câu trả lời, báo bạn điều phối để nhóm sớm chốt lại hoặc chia việc."
+                  ],
+                  [
+                    "Nhóm vẫn bế tắc hoặc có nguy cơ trễ hạn.",
+                    "Báo giáo viên sớm bằng ba ý: em đã làm gì, còn chờ điều gì và cần được hướng dẫn ra sao. Nếu có lời xúc phạm hoặc em thấy không an toàn, em có thể dừng cuộc trao đổi và tìm giáo viên để được hỗ trợ riêng."
+                  ]
+                ],
+                "headers": [
+                  "Điều đang xảy ra",
+                  "Em có thể làm gì tiếp?"
+                ],
+                "type": "table"
+              },
+              {
+                "content": "Em có thể nói với giáo viên:",
+                "type": "text"
+              },
+              {
+                "content": "“Thưa cô, em phụ trách phần nhận xét. Em đã làm khung và hỏi nhóm về bảng kết quả, nhưng nhóm chưa xác nhận dùng bảng nào. Buổi ghép bài đang đến gần. Cô có thể hướng dẫn nhóm em cách thu xếp phần còn vướng được không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Em tự hỏi thêm: “So với trước khi trao đổi, em thấy bớt rối, vẫn như trước hay rối hơn?” Nếu em vẫn lo, em có thể nghỉ một lát, rồi quay lại với một bước rõ ràng. Có thể là hỏi lại mốc gửi, làm phần đã có căn cứ hoặc nhờ người cùng xem lời giao bài. Em có thể chịu trách nhiệm với phần mình nhận và nhờ hỗ trợ khi việc chung cần cả nhóm cùng giải quyết.",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Tự xử lý một tình huống nhóm mới"
+            ],
+            "revealBlocks": []
+          },
+          {
+            "screenNumber": 10,
+            "title": "Em tự nói, tự viết và xử lý một tình huống mới",
+            "blocks": [
+              {
+                "content": "Lượt 1. Em tự làm",
+                "type": "text"
+              },
+              {
+                "content": "Cô giao nhóm nộp một bản tổng hợp có phần kết quả và phần nhận xét. Một bạn nhắn: “Bạn lo phần kết quả và gửi trước buổi ghép bài nhé.” Tài liệu chung có hai bảng số liệu khác nhau. Các bạn chưa nói dùng bảng nào, buổi ghép bắt đầu lúc nào và ai sẽ nhận phần của em. Em cũng chưa biết cô có yêu cầu cả nhóm nộp tệp theo một dạng cụ thể hay không.",
+                "type": "text"
+              },
+              {
+                "content": "Em thử tự xử lý theo cách của em. Nói nhỏ lời em sẽ dùng nếu hỏi trực tiếp. Viết một tin nhắn trên giấy hoặc trong ghi chú riêng. Sau đó, nghĩ xem em sẽ làm gì nếu vẫn chưa có câu trả lời mà buổi ghép bài sắp đến. Khi đã thử, em bấm tiếp nhé.",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 2. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "content": "Một bạn định nhắn: “Mình làm phần kết quả nhé. Xong mình gửi.”",
+                "type": "text"
+              },
+              {
+                "content": "Em thử sửa lời nhắn để người nhận biết cần xác nhận điều gì. Sau đó, em chọn một việc có thể làm ngay trong lúc chờ. Em thử viết lại rồi mới xem phần đối chiếu.",
+                "type": "text"
+              },
+              {
+                "content": "Lượt 3. Nội dung hiện sau khi bấm",
+                "type": "text"
+              },
+              {
+                "content": "Em đã biết mình phụ trách phần kết quả. Em cần hỏi nhóm về bảng đã chốt, cách bàn giao, người nhận và mốc gửi. Nếu đã xem lời dặn mà cả nhóm vẫn chưa rõ dạng tệp cô yêu cầu, nhóm có thể cử một bạn hỏi giáo viên giao bài.",
+                "type": "text"
+              },
+              {
+                "content": "Một lời nhắn có thể là:",
+                "type": "text"
+              },
+              {
+                "content": "“Mọi người ơi, mình đã nhận phần kết quả. Trong tài liệu đang có hai bảng. Nhóm cho mình biết bảng nào đã chốt để mình làm nhé. Mình gửi phần này cho bạn nào, ở đâu và trước lúc nào để kịp ghép bài?”",
+                "type": "text"
+              },
+              {
+                "content": "Trong lúc chờ, em có thể tạo mục Kết quả và ghi lại yêu cầu đã rõ. Nếu chưa có phản hồi mà mốc ghép đang đến gần, em báo bạn điều phối phần đã chuẩn bị, thông tin đang chờ và việc cần nhóm quyết định. Khi có câu trả lời, em nhắc lại điều đã thống nhất, mở đúng bảng và làm thử một phần.",
+                "type": "text"
+              },
+              {
+                "content": "Em xem lại phần mình vừa thực hành:",
+                "type": "text"
+              },
+              {
+                "content": "Lời nói: Em mở lời dễ nghe, hỏi đúng chỗ và biết nhắc lại điều vừa nghe để xác nhận.",
+                "type": "text"
+              },
+              {
+                "content": "Tin nhắn: Người nhận biết em đang phụ trách việc gì và cần trả lời những câu nào.",
+                "type": "text"
+              },
+              {
+                "content": "Cách xử lý: Em chọn đúng người để hỏi, có việc để làm trong lúc chờ và biết báo sớm nếu có nguy cơ chậm.",
+                "type": "text"
+              },
+              {
+                "content": "Kết quả: Sau khi được xác nhận, em biết bắt đầu từ đâu và biết cách kiểm tra phần mình gửi đã đến đúng người.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu còn thiếu một điều, em sửa điều đó rồi thử nói hoặc viết lại. Với hai bài nhóm tiếp theo, em thử xác nhận phần việc sớm sau khi phân công. Sau mỗi bài, em nhìn lại xem mình có bắt đầu dễ hơn, gửi đúng mốc và biết xử lý khi kế hoạch thay đổi không. Em giữ lại cách đã giúp mình và chọn một điều để làm rõ sớm hơn ở bài sau.",
+                "type": "text"
+              },
+              {
+                "content": "Nếu em vẫn chưa biết hỏi ai hoặc nhiều lần trao đổi mà phần việc vẫn chưa rõ, em có thể gửi câu hỏi qua khung chat trực tiếp trên trang web này cho cô phụ trách:",
+                "type": "text"
+              },
+              {
+                "content": "“Thưa cô, nhóm em đang làm bài … Em nhận phần … và đã hỏi nhóm về … Hiện em vẫn chưa rõ … Cô có thể giúp em xác định nên hỏi ai và mở lời thế nào để em làm tiếp được không ạ?”",
+                "type": "text"
+              },
+              {
+                "content": "Em chỉ cần chia sẻ phần đang vướng. Biết nói rõ điều mình cần, nghe và xác nhận, rồi làm được phần đã thống nhất là cách em vừa tự gỡ rối cho mình, vừa giúp nhóm làm việc cùng nhau dễ hơn.",
+                "type": "text"
+              },
+              {
+                "content": "Nút bấm cuối · Quay lại phần việc của em",
+                "type": "text"
+              }
+            ],
+            "buttons": [
+              "Xem một lời nhắn để thử sửa",
+              "Xem phần đối chiếu"
+            ],
+            "revealBlocks": []
           }
         ],
-        "buttons": [
-          "Xem cô đọc đề và làm từ bước đầu tiên"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 4,
-        "title": "Xem cô phát hiện yêu cầu bị sót và viết câu đầu",
-        "blocks": [
-          {
-            "content": "Nhóm phải nộp bài vào tối thứ Sáu. Cách A là mỗi bạn gửi phần của mình vào tối thứ Năm để nhóm có thời gian ghép bài. Cách B là cả nhóm cùng làm vào tối thứ Sáu. Em hãy chọn một cách, nêu hai lý do cho lựa chọn và đưa một ví dụ minh họa cho một trong hai lý do. Trình bày thành một đoạn ngắn.",
-            "type": "text"
-          },
-          {
-            "content": "Cô đọc qua và nhớ ngay hai việc là chọn một cách và nêu lý do. Khi nhìn lại đề, cô thấy mình đã bỏ sót chữ “hai”, phần “đưa một ví dụ” và câu cuối dặn “trình bày thành một đoạn ngắn”. Cô ghi lại để lúc làm có thể kiểm tra từng phần.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Chọn cách làm.",
-                "Chọn một trong hai cách.",
-                "Đọc cả hai cách rồi chọn cách A."
-              ],
-              [
-                "Nêu lý do.",
-                "Cần hai lý do khác nhau.",
-                "Ghi hai ý: nhóm có thời gian sửa bài và mỗi bạn có thể chủ động giờ làm phần của mình trước mốc gửi."
-              ],
-              [
-                "Đưa ví dụ.",
-                "Một ví dụ làm rõ một trong hai lý do.",
-                "Minh họa lý do thứ nhất bằng việc nhóm phát hiện thiếu hình và còn thời gian bổ sung."
-              ],
-              [
-                "Trình bày bài.",
-                "Viết thành một đoạn ngắn.",
-                "Nối lựa chọn, hai lý do và ví dụ thành một đoạn."
-              ]
-            ],
-            "headers": [
-              "Đề giao việc gì?",
-              "Đề dặn thêm điều gì?",
-              "Cô làm gì?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Lúc đầu, cô viết “Em chọn cách A vì tốt hơn”. Đọc lại, cô tự hỏi: “Tốt hơn ở điểm nào?”. Cô nhìn vào mốc gửi phần việc và mốc nộp bài, rồi sửa câu như sau:",
-            "type": "text"
-          },
-          {
-            "content": "Em chọn cách A vì gửi từng phần từ tối thứ Năm giúp nhóm có thời gian ghép và sửa bài trước hạn nộp tối thứ Sáu. Mỗi bạn cũng có thể chủ động chọn giờ làm phần của mình trước mốc gửi. Chẳng hạn, nếu lúc ghép bài tối thứ Năm nhóm phát hiện thiếu hình minh họa, bạn phụ trách vẫn còn thời gian bổ sung trước hạn.",
-            "type": "text"
-          },
-          {
-            "content": "Giờ em thử rời mắt khỏi bảng. Nếu gặp một đề dài khác, em sẽ tìm việc đề giao, tìm lời dặn và chọn bước bắt đầu như thế nào? Em thử nhẩm bằng lời của mình. Nếu quên một phần, em có thể nhìn lại rồi tự nhẩm thêm lần nữa.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Thử đọc một câu giao bài mới"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 5,
-        "title": "Kiểm tra xem em đã hiểu cách tách đề chưa",
-        "blocks": [
-          {
-            "content": "Dựa vào thông báo của nhóm, nêu hai việc cần chuẩn bị và chọn một trong hai việc đó để làm trước buổi họp.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử nói lại câu này bằng lời của em. Đề giao những việc nào? Em cần dựa vào đâu? Em có thể tự nhẩm hoặc ghi trên giấy rồi bấm xem.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Kiểm tra cách em vừa tách đề",
-          "Tập tách đề và viết câu đầu tiên"
-        ],
-        "revealBlocks": [
-          {
-            "content": "Em cần dựa vào thông báo của nhóm để nêu hai việc cần chuẩn bị, rồi chọn một trong hai việc đó để làm trước buổi họp. Nếu em mới tìm được việc đầu, hãy đọc lại cụm “và chọn”. Nếu đã tìm đủ hai việc, em kiểm tra xem mình có giữ đúng số lượng và nguồn thông tin đề đã cho không. Sau đó, em thử nói lại cả yêu cầu một lần.",
-            "type": "text"
-          },
-          {
-            "content": "Với bài thật, có lúc em đọc kỹ rồi mà vẫn còn một cụm chưa rõ. Chẳng hạn, đề ghi “Nêu hai lý do và minh họa bằng ví dụ”, nhưng chưa nói cần bao nhiêu ví dụ. Em xem lại lời dặn kèm bài. Nếu vẫn phân vân, em có thể hỏi giáo viên giao bài:",
-            "type": "text"
-          },
-          {
-            "content": "“Thưa cô, em hiểu bài cần hai lý do. Em chưa rõ mỗi lý do cần một ví dụ hay chỉ cần một ví dụ cho một trong hai lý do. Cô giúp em xác nhận chỗ này được không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Nếu ngại hỏi, em có thể mở đầu bằng “Thưa cô, em đang phân vân ở cụm này ạ” rồi chỉ đúng cụm đó. Trong lúc chờ, em có thể ghi hai lý do trước. Khi được giải thích, em nói lại yêu cầu bằng lời của em rồi bổ sung phần ví dụ. Nếu đã gần đến hạn mà vẫn chưa có câu trả lời, em báo phần đã làm và hỏi thầy cô cách tiếp tục.",
-            "type": "text"
-          }
-        ]
-      },
-      {
-        "screenNumber": 6,
-        "title": "Tập đọc đề rồi tự viết câu đầu",
-        "blocks": [
-          {
-            "content": "Nhóm chỉ có một buổi để thống nhất nội dung bài. Cách A là mỗi bạn đọc tài liệu trước và mang câu hỏi đến buổi họp. Cách B là cả nhóm cùng đọc tài liệu khi bắt đầu buổi họp. Em hãy chọn một cách, nêu hai lý do cho lựa chọn và đưa một ví dụ cho thấy nhóm có thể áp dụng cách đó. Trình bày thành một đoạn ngắn.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử làm trên giấy hoặc trong ghi chú riêng:",
-            "type": "text"
-          },
-          {
-            "content": "Tách đề. Ghi mỗi việc vào một dòng. Ghi kèm số lượng và cách trình bày nếu đề có dặn.",
-            "type": "text"
-          },
-          {
-            "content": "Chọn một cách. Đọc cả hai cách, rồi chọn một chi tiết trong tình huống để giải thích lựa chọn.",
-            "type": "text"
-          },
-          {
-            "content": "Viết câu đầu. Nếu chưa biết mở lời, em có thể bắt đầu bằng “Em chọn cách … vì …”. Sau đó, ghi thêm ý cho lý do thứ hai và phác một ví dụ.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu thấy câu dài làm em rối, em đọc từng cụm và tự hỏi “Cụm này giao thêm việc gì?”. Em thử làm theo cách của em trước nhé. Em có thể sửa từng chỗ sau khi đối chiếu.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem em đã tìm đủ việc và bắt đầu được chưa"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 7,
-        "title": "Tìm chỗ còn thiếu, sửa rồi thử lại",
-        "blocks": [
-          {
-            "content": "Đề vừa rồi yêu cầu chọn một cách, nêu hai lý do, đưa một ví dụ về cách áp dụng và viết thành một đoạn ngắn. Em chọn cách A hay cách B đều được, miễn là em giải thích được vì sao lựa chọn ấy phù hợp với tình huống.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu chọn cách A, em có thể viết:",
-            "type": "text"
-          },
-          {
-            "content": "Em chọn cách A vì nhóm chỉ có một buổi để thống nhất nội dung. Đọc trước giúp nhóm dành buổi họp để trao đổi những phần còn vướng. Mỗi bạn cũng có thời gian đọc theo tốc độ của mình. Chẳng hạn, trước buổi họp, mỗi bạn ghi một câu hỏi về phần chưa hiểu để cả nhóm cùng trao đổi khi gặp nhau.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Em đã chọn một cách nhưng lý do còn chung chung.",
-                "Chọn một chi tiết trong đề, chẳng hạn nhóm chỉ có một buổi, rồi nói rõ cách em chọn giúp nhóm làm được gì."
-              ],
-              [
-                "Hai lý do cùng nói về một ích lợi.",
-                "Giữ lý do rõ hơn và tìm thêm một ích lợi khác."
-              ],
-              [
-                "Ví dụ chưa cho thấy nhóm sẽ áp dụng thế nào.",
-                "Ghi rõ ai làm gì và vào lúc nào."
-              ],
-              [
-                "Em đã ghi đủ ý vào từng dòng.",
-                "Nối các ý thành một đoạn ngắn và đọc lại để xem phần nào còn thiếu."
-              ]
-            ],
-            "headers": [
-              "Khi xem lại, em nhận thấy…",
-              "Em có thể sửa như sau"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em chọn một chỗ cần sửa, viết lại rồi đọc cả câu. Nếu đã đủ, em thử tự nói vì sao bài của mình đáp ứng đề. Tự phát hiện được một chỗ bỏ sót và sửa đúng chỗ ấy là việc em có thể mang sang bài tiếp theo.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Dùng cách vừa tập với bài của em"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 8,
-        "title": "Mở đề thật và làm một việc em đã hiểu",
-        "blocks": [
-          {
-            "content": "Em mở bài tập đang làm em phân vân. Nếu vừa nhìn đề em đã thấy sốt ruột, em có thể dừng một lát. Khi sẵn sàng, em quay lại một câu và khoanh một việc em hiểu rõ. Chẳng hạn, nếu đề yêu cầu giải thích một lựa chọn, em có thể ghi một lý do bằng vài từ trước, rồi mới viết thành câu.",
-            "type": "text"
-          },
-          {
-            "content": "Em có thể kẻ bảng trên giấy hoặc trong ghi chú riêng. Mỗi việc đề giao ghi vào một dòng.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Nêu lý do cho lựa chọn.",
-                "Cần hai lý do.",
-                "Ghi hai ý khác nhau rồi viết ý thứ nhất thành câu."
-              ],
-              [
-                "Đưa ví dụ minh họa.",
-                "Cần xác nhận số ví dụ.",
-                "Xem lời dặn kèm bài. Nếu vẫn chưa rõ, hỏi giáo viên giao bài."
-              ],
-              [
-                "Việc trong đề của em",
-                "Ghi lời dặn đi kèm nếu có.",
-                "Ghi việc em có thể làm hoặc điều em cần hỏi."
-              ]
-            ],
-            "headers": [
-              "Đề giao việc gì?",
-              "Đề dặn thêm điều gì?",
-              "Em sẽ làm gì trước?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em nhìn lại thứ tự các việc. Nếu một việc cần làm trước để có thông tin cho việc sau, em bắt đầu ở đó. Ví dụ, đọc hai phương án trước khi so sánh. Với dòng còn phân vân, em khoanh đúng cụm cần hỏi. Sau đó, em làm thật một bước trên bài của em. Chỉ cần một dòng đã viết hoặc một chi tiết đã tìm được, em đã có chỗ để quay lại làm tiếp.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Kiểm tra việc em vừa làm"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 9,
-        "title": "Xem em đã làm được gì và sửa đúng chỗ còn vướng",
-        "blocks": [
-          {
-            "content": "Em đã bắt đầu được việc nào? Nếu đã làm, em chỉ vào phần vừa làm. Nếu vẫn chưa bắt đầu được, em chọn lại bước nhỏ hơn. Chẳng hạn, từ “viết lời giải thích” thành “tìm một chi tiết có thể dùng để giải thích”. Nếu điều cản em là chưa hiểu đề, em khoanh đúng cụm đó và hỏi bằng câu đã tập.",
-            "type": "text"
-          },
-          {
-            "content": "So với lúc mới mở đề, em thấy bớt rối, vẫn như trước hay rối hơn? Em có thể đã viết được một dòng mà vẫn còn lo. Nếu em thấy rối hơn, em có thể tạm dừng. Khi sẵn sàng quay lại, em mở đúng câu đã đánh dấu. Nếu muốn có người cùng xem đề, em có thể nhờ giáo viên giao bài hoặc cô phụ trách hỗ trợ học sinh.",
-            "type": "text"
-          },
-          {
-            "content": "Trước khi nộp, em đặt đề cạnh bài làm. Đọc từng yêu cầu rồi chỉ ra chỗ em đã đáp ứng trong bài. Nếu đề cần hai lý do, em tìm từng lý do. Nếu đề cần ví dụ minh họa, em xem ví dụ đó làm rõ lý do nào. Khi phát hiện thiếu, em bổ sung phần đó rồi dò lại. Nếu vẫn chờ thầy cô xác nhận một yêu cầu, em giữ dấu ở chỗ đó và cập nhật bài sau khi được giải thích.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tự thử với một đề mới"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 10,
-        "title": "Em tự đọc, bắt đầu và sửa bài trong một tình huống mới",
-        "blocks": [
-          {
-            "content": "Lượt 1. Em tự làm",
-            "type": "text"
-          },
-          {
-            "content": "Sau buổi sinh hoạt, nhóm cần góp ý cho bản trình bày chung. Cách A là mỗi bạn ghi nhận xét vào tài liệu chung trước buổi họp. Cách B là mỗi bạn nói nhận xét trong buổi họp để một bạn ghi lại. Em hãy nêu một điểm giống nhau và một điểm khác nhau giữa hai cách. Chọn cách em thấy phù hợp hơn và nêu một lý do. Trình bày phần so sánh trong bảng, rồi viết lựa chọn và lý do bên dưới bảng.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử tự xác định bài nộp cần có những gì. Sau đó, em chọn và thực hiện một bước đầu trên giấy hoặc trong ghi chú riêng. Khi đã thử, em bấm tiếp nhé.",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 2. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "content": "Một bạn làm bài như sau:",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Cả hai cách đều giúp nhóm nhận góp ý cho bản trình bày chung.",
-                "Cách A ghi nhận xét vào tài liệu trước buổi họp. Cách B trao đổi trong buổi họp và có một bạn ghi lại."
-              ]
-            ],
-            "headers": [
-              "Điểm giống nhau",
-              "Điểm khác nhau"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em chọn cách A.",
-            "type": "text"
-          },
-          {
-            "content": "Em đặt bài này cạnh đề. Bạn đã làm được gì và còn thiếu gì? Em thử bổ sung phần còn thiếu trước khi xem cách đối chiếu.",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 3. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "content": "Kiểm tra yêu cầu em đã tìm được. Trong bảng cần có một điểm giống nhau và một điểm khác nhau. Bên dưới bảng cần có cách em chọn và một lý do.",
-            "type": "text"
-          },
-          {
-            "content": "Kiểm tra bước em đã thực hiện. Em nhìn lại phần mình đã làm ở lượt đầu. Nếu mới dự định một bước, em thử thực hiện ngay bước đó. Chẳng hạn, nếu đã chọn làm phần so sánh, em tự viết một điểm giống nhau.",
-            "type": "text"
-          },
-          {
-            "content": "Kiểm tra phần em sửa trong bài mẫu. Bạn đã có bảng so sánh và đã ghi cách mình chọn. Bạn còn thiếu lý do. Chẳng hạn, có thể bổ sung: “Em chọn cách A vì mọi người có thể đọc trước các góp ý và dành buổi họp để bàn những điểm còn khác nhau.”",
-            "type": "text"
-          },
-          {
-            "content": "Nếu còn sót một yêu cầu, em đọc lại đúng câu giao việc đó, bổ sung rồi tự kiểm tra lần nữa. Với hai bài tập tiếp theo, em thử tách đề ngay khi nhận bài và đối chiếu trước khi nộp. Sau mỗi bài, em xem mình đã tự bắt đầu được chưa, phát hiện được chỗ nào còn thiếu và lần sau nên đọc kỹ điều gì hơn.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu em vẫn chưa hiểu một yêu cầu cụ thể, em có thể hỏi giáo viên giao bài để được xác nhận. Nếu em muốn có người cùng đọc đề, em có thể mở khung chat trực tiếp trên trang web này để gửi câu hỏi cho cô phụ trách:",
-            "type": "text"
-          },
-          {
-            "content": "“Thưa cô, em đã đọc đề và biết mình cần làm phần … Em còn phân vân ở cụm … Cô có thể cùng em xem chỗ đó để em biết cách làm tiếp không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Em chỉ cần chia sẻ câu trong đề khiến em phân vân. Nếu lúc này em muốn nghỉ, em có thể dừng và quay lại chỗ đã đánh dấu khi sẵn sàng. Biết mình đã hiểu gì, còn vướng ở đâu và cần làm gì tiếp là cách em tự gỡ rối cho mình.",
-            "type": "text"
-          },
-          {
-            "content": "Nút bấm cuối · Quay lại bài tập của em",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem bài để thử sửa",
-          "Xem phần đối chiếu"
-        ],
-        "revealBlocks": []
-      }
-    ]
-  },
-  {
-    "Id": "p_1_2b",
-    "Code": "1.2b",
-    "ImageCode": "1.2",
-    "Category": "homework",
-    "FileName": "Tình huống 2.docx",
-    "Title": "Chưa hiểu yêu cầu bài tập: Em chưa rõ mình cần nộp sản phẩm gì và trình bày ra sao",
-    "Intro": "Em đã nghĩ được vài ý để làm bài. Nhưng khi chuẩn bị bắt tay vào làm, em lại phân vân: “Mình cần nộp bài viết, làm bảng hay chuẩn bị tệp trình chiếu? Nếu làm bài viết thì cần chia thành những phần nào?”. Em muốn bắt đầu sớm mà cũng sợ làm một lúc lâu rồi mới biết phải sửa lại.\n\nCô hiểu vì sao em thấy ngần ngại. Những ý em đã nghĩ ra vẫn có ích. Nếu đang rối, em có thể đặt bút xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tìm một điều em biết chắc. Từ điều đó, em sẽ tìm được phần có thể làm ngay và điều cần hỏi trước khi chọn cách trình bày.",
-    "Mode": "guided10",
-    "Screens": [
-      {
-        "screenNumber": 1,
-        "title": "Em đã có ý làm bài nhưng chưa biết bài nộp cần trông thế nào",
-        "blocks": [
-          {
-            "content": "Em đã nghĩ được vài ý để làm bài. Nhưng khi chuẩn bị bắt tay vào làm, em lại phân vân: “Mình cần nộp bài viết, làm bảng hay chuẩn bị tệp trình chiếu? Nếu làm bài viết thì cần chia thành những phần nào?”. Em muốn bắt đầu sớm mà cũng sợ làm một lúc lâu rồi mới biết phải sửa lại.",
-            "type": "text"
-          },
-          {
-            "content": "Cô hiểu vì sao em thấy ngần ngại. Những ý em đã nghĩ ra vẫn có ích. Nếu đang rối, em có thể đặt bút xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tìm một điều em biết chắc. Từ điều đó, em sẽ tìm được phần có thể làm ngay và điều cần hỏi trước khi chọn cách trình bày.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tìm điều em đã biết chắc"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 2,
-        "title": "Tìm đúng điều em chưa rõ",
-        "blocks": [
-          {
-            "content": "Em mở đề bài, lời dặn hoặc mẫu giáo viên gửi kèm. Nếu trước đây em từng gạch dưới yêu cầu hoặc nhìn mẫu để hình dung bài nộp, em có thể dùng lại cách ấy. Lần này, em thử tìm theo thứ tự dưới đây.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Cần nộp sản phẩm gì?",
-                "Tìm cụm gọi tên thứ cần nộp, như một bài viết, một sơ đồ hoặc một tệp trình chiếu."
-              ],
-              [
-                "Cần đặt nội dung ở đâu?",
-                "Tìm những lời dặn như chia thành ba mục, đặt kết quả trong bảng hoặc ghi nhận xét ở cuối bài."
-              ],
-              [
-                "Cần làm đến mức nào?",
-                "Tìm số trang, số mục, số trang chiếu hoặc thời lượng. Để ý các từ như đúng, tối đa và ít nhất."
-              ],
-              [
-                "Nếu nộp trực tuyến, tệp cần đáp ứng điều gì?",
-                "Tìm quy định về loại tệp, tên tệp, dung lượng hoặc quyền xem nếu gửi bằng đường dẫn."
-              ],
-              [
-                "Có yêu cầu về tài liệu hoặc công cụ được dùng không?",
-                "Xem lời dặn về nguồn tham khảo, dụng cụ, phần mềm hoặc cách ghi nguồn. Nếu việc dùng một công cụ ảnh hưởng đến bài, em kiểm tra lời dặn trước khi dùng."
-              ]
-            ],
-            "headers": [
-              "Em muốn biết điều gì?",
-              "Em tìm ở đâu và tìm gì?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Ví dụ, đề ghi “Trình bày kết quả trong bảng”. Em đã biết phần kết quả cần đặt trong bảng. Em vẫn cần đọc thêm để biết nộp riêng bảng hay đặt bảng trong một bài viết hoặc tệp trình chiếu. Nếu đề chỉ ghi “Trình bày kết quả tìm hiểu”, em biết nội dung cần trình bày và có thể ghi rõ dạng sản phẩm còn cần xác nhận.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu em chỉ nhớ lời giao bài, hãy xem lại nơi giáo viên đăng bài hoặc hỏi chỗ có thể xem hướng dẫn gốc. Nếu có bài mẫu, em đọc lời dặn đi kèm để biết phần nào cần làm theo và phần nào em được tự chọn.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Ghi điều đã rõ và chọn việc có thể làm ngay"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 3,
-        "title": "Lập bảng để biết việc nào có thể làm, việc nào cần hỏi",
-        "blocks": [
-          {
-            "content": "Giả sử đề ghi: “Trình bày hai kết quả tìm hiểu và nêu một nhận xét.” Em đọc lại lời dặn mà vẫn chưa thấy ghi dạng sản phẩm. Em có thể lập bảng như sau:",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Cần nộp sản phẩm gì?",
-                "Chưa thấy ghi dạng sản phẩm.",
-                "Hỏi giáo viên giao bài về dạng cần nộp."
-              ],
-              [
-                "Bài cần có nội dung gì?",
-                "Đề ghi hai kết quả và một nhận xét.",
-                "Ghi hai kết quả thành hai dòng, rồi viết thử một câu nhận xét."
-              ],
-              [
-                "Có cần chia mục hoặc dùng bảng không?",
-                "Chưa thấy lời dặn về cách trình bày.",
-                "Giữ nội dung ở bản nháp dễ sửa. Khi biết dạng bài, em xem lại cách sắp xếp."
-              ]
-            ],
-            "headers": [
-              "Điều cần biết",
-              "Em tìm thấy gì trong lời giao bài?",
-              "Em sẽ làm gì tiếp?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Khi dùng bảng cho bài của em, hãy quyết định theo điều em tìm được:",
-            "type": "text"
-          },
-          {
-            "content": "Nếu đề đã nói rõ, em dùng đúng lời dặn để làm một phần.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu giáo viên cho tự chọn, em chọn cách giúp người đọc dễ nhìn ra những ý đề yêu cầu. Ví dụ, khi cần đặt hai kết quả cạnh nhau để dễ so sánh, em có thể dùng bảng.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu chưa đủ thông tin mà chọn sai sẽ phải làm lại nhiều, em hỏi trước khi dựng cả bài. Trong lúc chờ, em chuẩn bị nội dung có thể dùng được dù sau đó nộp theo dạng nào.",
-            "type": "text"
-          },
-          {
-            "content": "Đích của bước này là em có thể nói: “Em biết chắc điều này vì đề ghi ở đây. Điều này em cần hỏi. Còn việc này em có thể làm ngay.” Em chỉ cần bắt đầu từ một dòng đã rõ.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem cô dựng khung từ lời giao bài"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 4,
-        "title": "Xem cô đọc đề, dựng khung và sửa chỗ dễ nhầm",
-        "blocks": [
-          {
-            "content": "Nộp một bài viết dài tối đa một trang. Bài có ba mục theo thứ tự: Câu hỏi tìm hiểu, Kết quả, Nhận xét. Đặt kết quả trong bảng. Nộp dưới dạng tệp PDF.",
-            "type": "text"
-          },
-          {
-            "content": "Cô đọc lượt đầu và nhớ ngay một trang và ba mục. Cô định viết kết quả thành đoạn. Khi đặt đề cạnh bản nháp, cô thấy lời dặn “Đặt kết quả trong bảng”. Cô giữ các ý đã có, rồi chuyển từng ý vào bảng dưới mục Kết quả.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Bài viết dài tối đa một trang.",
-                "Cô để chỗ cho cả ba mục. Khi xong nội dung, cô kiểm tra số trang."
-              ],
-              [
-                "Ba mục có thứ tự.",
-                "Cô ghi ba tên mục trước để nhìn thấy ngay phần nào đã có và phần nào còn trống."
-              ],
-              [
-                "Kết quả đặt trong bảng.",
-                "Cô kẻ bảng dưới mục Kết quả và điền thử một dòng. Cô xem tên cột có giúp người đọc hiểu thông tin trong dòng đó không."
-              ],
-              [
-                "Nộp tệp PDF.",
-                "Cô hoàn thiện trên bản có thể sửa, sau đó lưu thành PDF và mở chính tệp sẽ nộp để kiểm tra."
-              ]
-            ],
-            "headers": [
-              "Cô tìm được gì?",
-              "Cô làm gì và vì sao?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Cô nhẩm lại: “Bài viết là thứ cô cần làm. Ba mục và bảng là cách sắp xếp nội dung. PDF là loại tệp cần gửi.” Nhờ tách ba việc ấy, cô biết cần làm nội dung trước và kiểm tra tệp sau.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử rời mắt khỏi bảng mẫu. Nếu gặp lời giao bài khác, em sẽ tìm điều gì trước khi bắt đầu? Em tự nhẩm bằng lời của em rồi thử ở màn hình sau nhé.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Thử đọc một lời giao bài khác"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 5,
-        "title": "Tự kiểm tra cách hiểu và tập hỏi đúng chỗ",
-        "blocks": [
-          {
-            "content": "Nộp một bài viết dài tối đa một trang. Ghi hai kết quả trong bảng và viết một nhận xét dưới bảng.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử nói lại lời giao bài bằng lời của em. Cần nộp gì? Mỗi phần đặt ở đâu? Đề đã cho biết loại tệp cần gửi chưa? Em nhẩm hoặc ghi riêng rồi bấm xem.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Đối chiếu cách em vừa đọc yêu cầu",
-          "Tập dựng khung và điền thử một phần"
-        ],
-        "revealBlocks": [
-          {
-            "content": "Em cần nộp một bài viết dài tối đa một trang. Hai kết quả nằm trong bảng. Một nhận xét nằm dưới bảng. Câu giao bài này chưa nêu loại tệp. Nếu em định lưu ngay thành PDF, hãy xem lời dặn kèm theo để biết bài có cần nộp trực tuyến và có yêu cầu về loại tệp hay không.",
-            "type": "text"
-          },
-          {
-            "content": "Với bài thật, em có thể dùng cách hỏi gồm hai ý: nói phần đã hiểu, rồi hỏi đúng điều cần xác nhận.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Dạng sản phẩm",
-                "“Thưa cô, em hiểu bài cần trình bày kết quả tìm hiểu. Em cần nộp bài viết, tệp trình chiếu hay sản phẩm theo dạng khác ạ?”"
-              ],
-              [
-                "Vị trí một phần trong bài",
-                "“Thưa cô, em thấy đề yêu cầu có kết quả và nhận xét. Phần nhận xét cần viết ngay dưới bảng hay để thành một mục riêng ạ?”"
-              ],
-              [
-                "Loại tệp khi nộp trực tuyến",
-                "“Thưa cô, em đã làm bài viết. Khi nộp trên kênh của lớp, em cần gửi tệp PDF hay dùng loại tệp khác ạ?”"
-              ]
-            ],
-            "headers": [
-              "Nếu em còn phân vân về…",
-              "Em có thể hỏi…"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Nếu em ngại hỏi, em có thể bắt đầu bằng “Thưa cô, em đã hiểu phần này. Em còn phân vân ở chỗ…” rồi chỉ đúng lời giao bài. Trong lúc chờ, em làm phần đã rõ. Khi nhận được câu trả lời, em ghi lại điều vừa được xác nhận và sửa đúng dòng trong bảng kế hoạch.",
-            "type": "text"
-          }
-        ]
-      },
-      {
-        "screenNumber": 6,
-        "title": "Tập làm một bản nháp có thể dùng được",
-        "blocks": [
-          {
-            "content": "Nộp một bài viết dài tối đa một trang. Bài gồm hai mục theo thứ tự: Kết quả và Nhận xét. Đặt kết quả trong bảng. Có 8 bạn chọn ôn bài bằng cách tự trả lời câu hỏi, 5 bạn chọn đọc lại ghi chú. Viết một nhận xét dựa vào bảng.",
-            "type": "text"
-          },
-          {
-            "content": "Em lấy giấy hoặc mở ghi chú riêng rồi thử làm ba việc:",
-            "type": "text"
-          },
-          {
-            "content": "Dựng khung. Ghi tên hai mục theo thứ tự. Để chỗ cho bảng và câu nhận xét.",
-            "type": "text"
-          },
-          {
-            "content": "Điền nội dung. Đặt tên hai cột sao cho người đọc biết mỗi cột chứa thông tin gì. Điền hai cách ôn và số bạn tương ứng.",
-            "type": "text"
-          },
-          {
-            "content": "Viết một câu nhận xét. Nhìn vào số liệu em đã điền và viết điều em nhận ra.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu thấy rối, em chỉ cần ghi Kết quả và Nhận xét trước. Sau đó, em quay lại đúng câu giao việc đặt bảng. Em cứ thử làm bằng cách của em rồi mới xem mẫu. Bản nháp là chỗ để em thử và sửa.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem mẫu và sửa bản nháp của em"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 7,
-        "title": "Tự tìm lỗi, sửa đúng chỗ và kiểm tra lại",
-        "blocks": [
-          {
-            "content": "Kết quả",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Tự trả lời câu hỏi",
-                "8"
-              ],
-              [
-                "Đọc lại ghi chú",
-                "5"
-              ]
-            ],
-            "headers": [
-              "Cách ôn bài",
-              "Số bạn chọn"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Nhận xét",
-            "type": "text"
-          },
-          {
-            "content": "Trong nhóm được hỏi, cách tự trả lời câu hỏi được nhiều bạn chọn hơn cách đọc lại ghi chú, với 8 bạn so với 5 bạn.",
-            "type": "text"
-          },
-          {
-            "content": "Em đặt bản nháp của mình cạnh lời giao bài và xem mình cần sửa ở đâu.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Em ghi cả hai số nhưng chưa rõ số nào đi với cách ôn nào.",
-                "Đặt mỗi cách ôn và số bạn tương ứng trên cùng một dòng. Đọc ngang từng dòng để kiểm tra."
-              ],
-              [
-                "Em đã có bảng nhưng quên mục Nhận xét.",
-                "Thêm tên mục dưới bảng. Nhìn lại hai số, viết một câu cho biết cách nào được nhiều bạn chọn hơn."
-              ],
-              [
-                "Em viết “Tự trả lời câu hỏi là cách ôn hiệu quả hơn”.",
-                "Quay lại dữ liệu. Bảng chỉ cho biết số bạn chọn, nên em sửa thành nhận xét về lựa chọn của các bạn."
-              ],
-              [
-                "Bài vượt quá số trang.",
-                "Giữ hai mục và nội dung đề yêu cầu. Rút câu lặp rồi kiểm tra lại độ dài."
-              ]
-            ],
-            "headers": [
-              "Em nhận thấy gì?",
-              "Em sửa thế nào?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em thử sửa một chỗ và kiểm tra lại ngay trên bản nháp. Nếu bài đã đủ, em chỉ ra câu nào trong đề giúp em quyết định vị trí bảng và nội dung nhận xét. Em đang tập cách tự kiểm tra bằng căn cứ của mình.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Dùng cách vừa tập với bài của em"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 8,
-        "title": "Áp dụng vào bài thật và làm một bước vừa sức",
-        "blocks": [
-          {
-            "content": "Em mở bài đang khiến mình phân vân. Nếu nhìn cả đề mà thấy sốt ruột, em có thể dừng một lát. Khi sẵn sàng, em dùng ngón tay hoặc đầu bút chỉ vào một lời dặn em hiểu rõ. Từ lời dặn đó, em chọn một việc có thể làm ngay.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu đã biết dạng bài và cách trình bày, em dựng khung rồi điền thử một phần. Ví dụ, nếu cần nộp tệp trình chiếu, em tạo số trang theo yêu cầu, đặt tên từng trang và điền nội dung đầu tiên.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu đã biết dạng bài nhưng còn phân vân về cách sắp xếp, em ghi tên các phần chắc chắn phải có. Ở phần chưa rõ, em để một dấu để hỏi. Nếu đề yêu cầu dùng bảng mà chưa dặn cách chia cột, em thử điền một dòng rồi đọc lại xem người đọc có hiểu từng cột ghi gì không.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu chưa biết cần nộp sản phẩm gì, em chuẩn bị nội dung có thể dùng chung, như hai kết quả và một câu nhận xét. Em gửi câu hỏi cho giáo viên giao bài trước khi dành công sức dựng cả sản phẩm. Khi được xác nhận, em chuyển phần đã chuẩn bị vào dạng bài cần nộp.",
-            "type": "text"
-          },
-          {
-            "content": "Sau khi làm, em nhìn vào một dấu hiệu có thật: một khung đã dựng, một dòng đã điền hoặc một câu hỏi đã chuẩn bị đúng chỗ. Nếu việc đầu tiên vẫn khiến em thấy nặng, em thu nhỏ thêm. Chẳng hạn, từ “hoàn thành bảng” thành “đặt tên hai cột và điền một dòng”.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Kiểm tra bước vừa làm và bản sẽ nộp"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 9,
-        "title": "Kiểm tra kết quả, sửa từng chỗ và thử lại",
-        "blocks": [
-          {
-            "content": "Em đã làm được bước nào? Em chỉ vào phần vừa làm. Nếu em chưa bắt đầu được, hãy xem điều gì đang cản mình. Nếu bước đã chọn quá lớn, em thu nhỏ. Nếu đang thiếu thông tin, em đánh dấu câu cần xác nhận rồi làm phần đã rõ.",
-            "type": "text"
-          },
-          {
-            "content": "So với lúc mới mở đề, em thấy bớt rối, vẫn như trước hay rối hơn? Nếu em thấy dễ bắt đầu hơn, hãy nhớ xem việc gì đã giúp em. Nếu thấy rối hơn, em có thể dừng và để dấu ở chỗ sẽ quay lại. Khi cần người cùng xem, em chỉ cần đưa ra câu trong đề khiến mình phân vân.",
-            "type": "text"
-          },
-          {
-            "content": "Trước khi nộp, em đặt lời giao bài cạnh chính bản sẽ gửi rồi kiểm tra:",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Đúng sản phẩm",
-                "Đọc lại tên sản phẩm trong đề và đối chiếu với bản em đang có."
-              ],
-              [
-                "Đủ phần, đúng chỗ",
-                "Chỉ ra vị trí từng mục. Đọc thử bảng hoặc trang chiếu để xem thông tin có rõ và có phần nào bị cắt không."
-              ],
-              [
-                "Đúng giới hạn",
-                "Xem số trang, đếm số mục hoặc tập trình bày để kiểm tra thời lượng nếu đề có dặn."
-              ],
-              [
-                "Đúng yêu cầu nộp trực tuyến",
-                "Mở chính tệp sẽ gửi. Kiểm tra loại tệp, tên và dung lượng theo lời dặn. Nếu nộp bằng đường dẫn, kiểm tra người nhận đã được cấp quyền phù hợp với hướng dẫn của lớp."
-              ]
-            ],
-            "headers": [
-              "Em kiểm tra",
-              "Cách kiểm tra trên bài"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Nếu có chỗ chưa đạt, sửa chỗ đó rồi mở lại để kiểm tra lần nữa. Ví dụ, nếu bảng bị tràn sang trang sau khi lưu PDF, em quay về bản có thể sửa, điều chỉnh bảng, lưu lại rồi mở tệp mới để xem. Nếu vẫn chờ thầy cô xác nhận và đã gần hạn, em báo phần mình đã chuẩn bị và hỏi cách nộp.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tự chuẩn bị một sản phẩm mới"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 10,
-        "title": "Em tự xác định, dựng khung và sửa bài với một lời giao mới",
-        "blocks": [
-          {
-            "content": "Lượt 1. Em tự làm",
-            "type": "text"
-          },
-          {
-            "content": "Nhóm em cần nộp một tệp trình chiếu gồm đúng hai trang chiếu. Trang 1 ghi tên chủ đề và trình bày hai kết quả tìm hiểu trong một bảng. Trang 2 nêu một đề xuất của nhóm và một lý do cho đề xuất đó.",
-            "type": "text"
-          },
-          {
-            "content": "Em tự đọc lời giao rồi phác bản nộp trên giấy hoặc trong ghi chú riêng. Em làm theo cách của em trước khi bấm tiếp nhé.",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 2. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Trang 1",
-                "Tên chủ đề và hai kết quả được viết thành hai dòng."
-              ],
-              [
-                "Trang 2",
-                "Một đề xuất của nhóm."
-              ]
-            ],
-            "headers": [
-              "Trang chiếu",
-              "Nội dung trong bản nháp của một bạn"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em đối chiếu với lời giao bài và thử sửa bản nháp. Sau khi sửa, em tự hỏi: “Mình dựa vào câu nào trong đề để sửa như vậy?”",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 3. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "content": "Bản nháp đã có đúng hai trang chiếu, đã ghi tên chủ đề, hai kết quả và một đề xuất. Có hai chỗ cần sửa:",
-            "type": "text"
-          },
-          {
-            "content": "Trang 1: Giữ hai kết quả và chuyển vào một bảng, vì đề ghi “trình bày hai kết quả tìm hiểu trong một bảng”.",
-            "type": "text"
-          },
-          {
-            "content": "Trang 2: Thêm một lý do ngay cạnh hoặc dưới đề xuất, vì đề yêu cầu “một đề xuất của nhóm và một lý do cho đề xuất đó”.",
-            "type": "text"
-          },
-          {
-            "content": "Em quay lại bản mình tự phác ở lượt đầu. Em xem mình đã xác định đúng sản phẩm, dựng đúng vị trí từng phần và tự nhận ra chỗ cần sửa chưa. Nếu còn sót một điều, em quay lại đúng câu trong đề, sửa rồi kiểm tra thêm một lần.",
-            "type": "text"
-          },
-          {
-            "content": "Với hai bài tập tiếp theo, em thử tự làm theo cách này ngay khi nhận bài. Sau mỗi bài, em nhìn lại: Em đã bắt đầu từ điều gì? Em phát hiện và sửa được gì trước khi nộp? Lần sau, em cần đọc kỹ chỗ nào hơn? Nếu em từng hay quên lời dặn ở câu cuối, lần sau em đọc lại câu ấy trước khi mở tệp làm bài. Nếu em thường phân vân về loại tệp, em kiểm tra hướng dẫn nộp ngay từ đầu.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu vẫn chưa rõ yêu cầu của một bài cụ thể, em có thể hỏi giáo viên giao bài. Nếu muốn có người cùng đọc đề và giúp em chuẩn bị câu hỏi, em có thể mở khung chat trực tiếp trên trang web này và nhắn cho cô phụ trách:",
-            "type": "text"
-          },
-          {
-            "content": "“Thưa cô, em đã biết bài cần có phần … và đã chuẩn bị được … Em còn phân vân ở lời dặn … Cô có thể cùng em xem chỗ đó để em biết nên làm tiếp thế nào không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Em chỉ cần chia sẻ phần đề đang làm em phân vân. Lần sau, khi gặp một bài chưa rõ cách nộp, em đã có đường để đi tiếp: tìm lời dặn, làm phần đã rõ, hỏi điều còn thiếu và kiểm tra lại sản phẩm trước khi gửi.",
-            "type": "text"
-          },
-          {
-            "content": "Nút bấm cuối · Quay lại làm bài của em",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem một bản nháp để thử sửa",
-          "Xem phần đối chiếu"
-        ],
-        "revealBlocks": []
-      }
-    ]
-  },
-  {
-    "Id": "p_1_2c",
-    "Code": "1.2c",
-    "ImageCode": "1.2",
-    "Category": "homework",
-    "FileName": "Tình huống 3.docx",
-    "Title": "Chưa hiểu yêu cầu bài tập: Em chưa rõ phần việc của mình trong bài tập nhóm và chưa biết hỏi ai, hỏi thế nào",
-    "Intro": "Nhóm đã trao đổi về bài tập chung. Một bạn nhắn em phụ trách phần nhận xét, nhưng em chưa biết dùng bảng kết quả nào, cần viết đến đâu và gửi cho ai. Em muốn hỏi lại mà hơi ngại. Em sợ các bạn nghĩ mình chưa đọc tin nhắn. Càng gần lúc ghép bài, em càng lo vì vẫn chưa biết nên bắt đầu ở đâu.\n\nCô hiểu vì sao em thấy khó mở lời. Em muốn làm tốt phần của mình, và để làm được, em cần biết rõ nhóm đang đợi em gửi gì. Nếu đang rối vì có nhiều tin nhắn, em có thể đặt điện thoại xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tin nhắn phân công gần nhất. Mình sẽ bắt đầu từ một điều em đã biết chắc, rồi tìm đúng người để hỏi phần còn thiếu nhé.",
-    "Mode": "guided10",
-    "Screens": [
-      {
-        "screenNumber": 1,
-        "title": "Em muốn góp sức nhưng chưa biết mình cần làm phần nào",
-        "blocks": [
-          {
-            "content": "Nhóm đã trao đổi về bài tập chung. Một bạn nhắn em phụ trách phần nhận xét, nhưng em chưa biết dùng bảng kết quả nào, cần viết đến đâu và gửi cho ai. Em muốn hỏi lại mà hơi ngại. Em sợ các bạn nghĩ mình chưa đọc tin nhắn. Càng gần lúc ghép bài, em càng lo vì vẫn chưa biết nên bắt đầu ở đâu.",
-            "type": "text"
-          },
-          {
-            "content": "Cô hiểu vì sao em thấy khó mở lời. Em muốn làm tốt phần của mình, và để làm được, em cần biết rõ nhóm đang đợi em gửi gì. Nếu đang rối vì có nhiều tin nhắn, em có thể đặt điện thoại xuống một lát. Khi sẵn sàng, em mở lại lời giao bài và tin nhắn phân công gần nhất. Mình sẽ bắt đầu từ một điều em đã biết chắc, rồi tìm đúng người để hỏi phần còn thiếu nhé.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tìm điều em cần hỏi"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 2,
-        "title": "Xem việc nào cần hỏi nhóm, việc nào cần hỏi thầy cô",
-        "blocks": [
-          {
-            "content": "Em đặt lời giao bài cạnh nội dung nhóm đã trao đổi. Nếu trước đây em từng ghim tin nhắn phân công hoặc ghi lại phần mình nhận, em có thể dùng lại cách đó. Lần này, em tìm xem thông tin nào đã được xác nhận và ai có thể làm rõ phần còn thiếu.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Cả nhóm phải nộp gì? Bài có những phần bắt buộc nào?",
-                "Xem đề và lời dặn. Nếu các bạn vẫn hiểu khác nhau, nhóm có thể cử một bạn hỏi giáo viên giao bài rồi báo lại cho cả nhóm."
-              ],
-              [
-                "Em phụ trách mục nào? Cần viết bao nhiêu ý hoặc làm ra thứ gì?",
-                "Xem tin nhắn phân công. Nếu còn thiếu, hỏi bạn điều phối hoặc hỏi trong nhóm chung để các bạn cùng xác nhận."
-              ],
-              [
-                "Em phải dùng tài liệu hay số liệu nào?",
-                "Hỏi bạn phụ trách phần thông tin đó hoặc bạn điều phối để biết bản nào nhóm đã chốt."
-              ],
-              [
-                "Em gửi cho ai, ở đâu và lúc nào?",
-                "Hỏi bạn ghép bài hoặc bạn điều phối. Mốc gửi cho nhóm có thể sớm hơn hạn nộp cho thầy cô."
-              ]
-            ],
-            "headers": [
-              "Điều em chưa rõ",
-              "Em xem lại ở đâu và hỏi ai?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Ví dụ, tin nhắn “Bạn viết nhận xét nhé” đã cho em biết tên phần việc. Em còn cần biết dùng bảng nào, viết mấy ý và gửi bản nháp lúc nào. Em thử nói một câu về chỗ mình đang vướng: “Em biết mình làm phần nhận xét. Em chưa biết nhóm dùng bảng nào để viết.”",
-            "type": "text"
-          },
-          {
-            "content": "Khi gọi đúng tên điều còn thiếu, em sẽ dễ hỏi hơn. Em có thể bắt đầu bằng câu hỏi giúp mình làm tiếp ngay.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Ghi phần đã rõ và chọn việc cần làm trước"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 3,
-        "title": "Lập bảng để biết em có thể bắt đầu từ đâu",
-        "blocks": [
-          {
-            "content": "Em có thể ghi bốn dòng dưới đây trên giấy hoặc trong ghi chú riêng. Ở mỗi dòng, em ghi điều đã được nhóm thống nhất. Chỗ nào còn thiếu, em ghi “Cần hỏi”.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Em phụ trách phần nào?",
-                "Phần nhận xét kết quả."
-              ],
-              [
-                "Em cần làm ra thứ gì và dựa vào đâu?",
-                "Viết hai ý nhận xét. Cần hỏi nhóm dùng bảng nào."
-              ],
-              [
-                "Em gửi cho ai và gửi ở đâu?",
-                "Điền vào mục Nhận xét trong tài liệu chung. Cần hỏi ai sẽ đọc và ghép bài."
-              ],
-              [
-                "Em gửi trước lúc nào?",
-                "Nhóm nói “trước buổi ghép bài”. Cần hỏi ngày và giờ cụ thể."
-              ]
-            ],
-            "headers": [
-              "Điều cần làm rõ",
-              "Ví dụ về thông tin em đang có"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Sau đó, em chia việc trước mắt thành hai phần:",
-            "type": "text"
-          },
-          {
-            "content": "Việc em có thể làm ngay. Chẳng hạn, mở tài liệu chung, tìm mục Nhận xét và đọc lại yêu cầu.",
-            "type": "text"
-          },
-          {
-            "content": "Việc cần thông tin rồi mới làm được. Chẳng hạn, muốn viết nhận xét về số liệu, em cần biết bảng nào nhóm đã chọn.",
-            "type": "text"
-          },
-          {
-            "content": "Trước khi nhận một mốc gửi, em xem mình có tài liệu để làm, biết cách làm và có khoảng thời gian phù hợp chưa. Nếu còn vướng, em có thể nói ngay với nhóm để cùng thu xếp. Mục tiêu của em là nói rõ phần mình nhận, biết bước đầu cần làm và thống nhất cách bàn giao.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem cô mở lời, lắng nghe và xác nhận"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 4,
-        "title": "Tập nói một câu rõ, nghe câu trả lời rồi nhắc lại",
-        "blocks": [
-          {
-            "content": "Giả sử cô đang ở vị trí của em. Cô đã biết mình viết nhận xét, nhưng tài liệu chung có hai bảng. Lúc đầu, cô định hỏi: “Giờ mình làm sao đây?”. Nhìn lại, cô nhận ra điều mình cần biết trước tiên là bảng nào đã được nhóm chốt. Cô đợi bạn nói xong rồi mở lời:",
-            "type": "text"
-          },
-          {
-            "content": "“Bạn ơi, cho mình hỏi về phần nhận xét một chút nhé. Mình đã nhận phần này rồi. Nhóm mình dùng bảng nào để viết vậy bạn?”",
-            "type": "text"
-          },
-          {
-            "content": "Bạn nói: “Dùng bảng mới nhé.” Vì cả hai bảng đều vừa được cập nhật, cô hỏi tiếp:",
-            "type": "text"
-          },
-          {
-            "content": "“Ý bạn là bảng ở đầu tài liệu hay bảng ở cuối tài liệu vậy?”",
-            "type": "text"
-          },
-          {
-            "content": "Khi bạn chỉ rõ bảng ở đầu tài liệu, cô hỏi tiếp về số ý và mốc gửi. Sau khi nghe xong, cô nhắc lại:",
-            "type": "text"
-          },
-          {
-            "content": "“Vậy mình dùng bảng ở đầu tài liệu, viết hai ý vào mục Nhận xét và gửi cho bạn trước 19 giờ thứ Tư. Mình hiểu đúng chưa bạn?”",
-            "type": "text"
-          },
-          {
-            "content": "Nếu bạn sửa lại giờ gửi, cô nhắc lại đúng giờ mới. Sau đó, cô mở bảng đã chốt và thử viết ý đầu tiên. Nhờ làm thử, cô biết mình đã có đủ thông tin để bắt đầu.",
-            "type": "text"
-          },
-          {
-            "content": "Em tập nói nhỏ một lượt nhé. Em mở lời, hỏi một điều và dừng lại để hình dung bạn trả lời. Rồi em nói câu xác nhận bằng cách của em. Nếu câu dài quá, em tách thành hai câu. Em chỉ cần nói đủ rõ để người nghe biết em đang hỏi gì.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tự chọn người cần hỏi và viết lời nhắn"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 5,
-        "title": "Tập viết tin nhắn để người nhận biết cần trả lời gì",
-        "blocks": [
-          {
-            "content": "Đề ghi “Trình bày kết quả tìm hiểu”. Nhóm đã giao em chọn hai kết quả chính. Các bạn chưa biết thầy cô yêu cầu nộp bài viết hay tệp trình chiếu. Em cũng chưa biết ai sẽ nhận hai kết quả để ghép bài.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử tự trả lời: Ai có thể xác nhận dạng bài cần nộp? Ai có thể xác nhận người nhận phần em làm? Em viết mỗi người một lời nhắn ngắn trên giấy hoặc trong ghi chú riêng rồi bấm xem.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Đối chiếu người cần hỏi và lời nhắn",
-          "Tập trao đổi khi phần việc chưa vừa sức"
-        ],
-        "revealBlocks": [
-          {
-            "rows": [
-              [
-                "Dạng bài cần nộp. Hỏi giáo viên giao bài.",
-                "“Thưa cô, nhóm em hiểu bài cần trình bày kết quả tìm hiểu. Cô cho nhóm em hỏi bài này cần nộp dưới dạng nào ạ?”"
-              ],
-              [
-                "Người nhận và mốc gửi. Hỏi nhóm.",
-                "“Mọi người ơi, mình đã nhận chọn hai kết quả chính. Bạn nào sẽ nhận phần này để ghép bài? Mình cần gửi ở đâu và trước lúc nào nhé?”"
-              ]
-            ],
-            "headers": [
-              "Em cần xác nhận",
-              "Em có thể viết"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em đọc lại tin nhắn như thể em là người nhận. Em xem tin đã có tên bài hoặc phần việc, điều người gửi đã biết và câu hỏi cần trả lời chưa. Nếu em viết “Bạn gửi sớm giúp mình”, hãy ghi rõ cần gửi thứ gì và cần biết mốc nào.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu ngại hỏi trước đông người, em có thể xin hỏi riêng khi thầy cô thuận tiện hoặc dùng kênh liên hệ lớp đã thống nhất. Nếu câu trả lời vẫn chưa rõ, em có thể nói: “Dạ, em hiểu là nhóm cần … Em hiểu như vậy đã đúng chưa ạ?”",
-            "type": "text"
-          }
-        ]
-      },
-      {
-        "screenNumber": 6,
-        "title": "Tập đề nghị một cách thu xếp khi em cần thêm hỗ trợ",
-        "blocks": [
-          {
-            "content": "Nhóm nhắn: “Bạn làm phần kết quả, có cả biểu đồ thì tốt, rồi gửi sớm nhé.” Em có thể viết hai ý từ bảng số liệu. Bảng mới nhất đang ở một bạn khác và em chưa biết dựng biểu đồ. Một bạn muốn em nhận cả hai việc để tiện ghép bài.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử xử lý tình huống này theo ba lượt:",
-            "type": "text"
-          },
-          {
-            "content": "Tập nói. Em cho bạn biết mình đã hiểu nhóm cần gì. Sau đó, em nói rõ phần mình làm được và chỗ mình cần giúp.",
-            "type": "text"
-          },
-          {
-            "content": "Tập viết. Em viết một lời nhắn hỏi nhóm biểu đồ có cần làm ngay không, hỏi bạn phụ trách số liệu lúc nào có thể gửi bảng, rồi đề nghị một cách thu xếp.",
-            "type": "text"
-          },
-          {
-            "content": "Tập xử lý khi bạn chưa đồng ý. Nếu bạn nói: “Phần đó của bạn thì bạn làm hết đi”, em thử trả lời sao cho bạn hiểu điều kiện để em hoàn thành phần việc và cả nhóm có thể quyết định bước tiếp theo.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu nghe câu đó mà thấy chạnh lòng, em có thể dừng một lát trước khi đáp. Khi đã sẵn sàng, em quay về câu hỏi: “Nhóm đang cần gì trước để kịp ghép bài?” Em thử nói và viết theo cách của em rồi mới xem phần tiếp theo nhé.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem cách lắng nghe, đề nghị và chốt việc"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 7,
-        "title": "Giữ lời trao đổi bình tĩnh và chốt việc em có thể thực hiện",
-        "blocks": [
-          {
-            "content": "Em có thể nói với bạn:",
-            "type": "text"
-          },
-          {
-            "content": "“Mình hiểu bạn muốn có đủ hai ý và biểu đồ để ghép bài. Mình viết được hai ý khi có bảng đã chốt. Phần biểu đồ mình chưa biết dựng. Bạn có thể chỉ mình làm thử từ một dòng số liệu không? Nếu nhóm cần ghép sớm, mình có thể gửi hai ý trước, rồi nhóm mình thống nhất ai làm biểu đồ nhé?”",
-            "type": "text"
-          },
-          {
-            "content": "Em nghe bạn trả lời rồi xác nhận điều hai bên đã thống nhất. Nếu bạn có thể hướng dẫn, em hẹn lúc xem cùng và chỉ nhận mốc gửi mà em có thể giữ. Nếu nhóm chia lại việc, em nhắn ngắn để mọi người cùng nắm:",
-            "type": "text"
-          },
-          {
-            "content": "“Mình nhận viết hai ý từ bảng đã chốt và sẽ điền vào mục Kết quả trước mốc nhóm vừa thống nhất. Phần biểu đồ, nhờ bạn điều phối xác nhận ai phụ trách để nhóm tiện theo dõi nhé.”",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "“Mình không làm được.”",
-                "Nói rõ phần em làm được và phần cần hỗ trợ: “Mình viết được hai ý. Mình cần bạn chỉ cách dựng biểu đồ từ bảng.”"
-              ],
-              [
-                "“Bạn chưa gửi nên mình chưa làm.”",
-                "Nêu việc đang chờ và ảnh hưởng: “Mình đang chờ bảng đã chốt. Nếu có bảng sau mốc ghép, phần nhận xét sẽ chưa kịp hoàn thành.”"
-              ],
-              [
-                "“Vậy mình làm nhé.”",
-                "Nhắc lại làm gì, dựa vào tài liệu nào, gửi ở đâu, cho ai và lúc nào."
-              ],
-              [
-                "Hai bên vẫn chưa đồng ý.",
-                "Nêu yêu cầu của bài, thời gian còn lại và phần mỗi người có thể làm. Nhờ bạn điều phối giúp nhóm chốt cách chia việc."
-              ]
-            ],
-            "headers": [
-              "Nếu lời của em còn chung chung",
-              "Em có thể sửa như sau"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em chọn một câu để sửa, nói lại rồi viết thành tin nhắn ngắn. Khi đọc lại, em xem người nhận có hiểu em làm được gì, đang vướng gì và em đề nghị điều gì chưa. Nói rõ phần mình có thể nhận là một cách có trách nhiệm với nhóm.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Dùng cách vừa tập với bài nhóm của em"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 8,
-        "title": "Hỏi thật, bắt đầu thật và gửi phần việc rõ ràng",
-        "blocks": [
-          {
-            "content": "Em mở đề và tin nhắn của nhóm. Nếu thấy rối vì nhiều người nói cùng lúc, em có thể tạm dừng rồi quay lại đúng một điều đang cản em bắt đầu. Sau đó, em làm lần lượt:",
-            "type": "text"
-          },
-          {
-            "content": "Ghi điều đã rõ. Ví dụ: “Mình phụ trách nhận xét. Nhóm chưa xác nhận bảng dùng để viết.”",
-            "type": "text"
-          },
-          {
-            "content": "Hỏi đúng người. Chọn nói trực tiếp hoặc nhắn qua kênh nhóm. Nếu cả nhóm chưa hiểu lời giao bài, thống nhất để một bạn hỏi giáo viên rồi báo lại.",
-            "type": "text"
-          },
-          {
-            "content": "Làm việc có thể làm trong lúc chờ. Mở tài liệu, tạo mục, đọc lời dặn hoặc phác ý từ thông tin đã được xác nhận. Nếu bảng số liệu chưa chốt, em để dấu ở chỗ cần bổ sung.",
-            "type": "text"
-          },
-          {
-            "content": "Xác nhận và làm thử. Khi có câu trả lời, em nói lại phần việc và mốc gửi. Sau đó, em viết thử một ý, chẳng hạn một nhận xét dựa vào đúng bảng đã chốt.",
-            "type": "text"
-          },
-          {
-            "content": "Gửi và kiểm tra người nhận. Khi làm xong, em nhắn: “Mình đã điền hai ý vào mục Nhận xét trong tài liệu chung. Bạn ghép bài xem giúp mình có mở được và phần nào cần sửa trước khi ghép nhé.”",
-            "type": "text"
-          },
-          {
-            "content": "Nếu bạn góp ý, em hỏi rõ chỗ cần sửa, chẳng hạn “Bạn muốn mình bổ sung số liệu vào ý thứ nhất hay làm rõ cả hai ý?”. Em sửa phần đã thống nhất rồi báo lại để nhóm dùng đúng bản. Mỗi lần em hỏi rõ, làm thử và kiểm tra lại, em sẽ dễ phối hợp hơn ở lần sau.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem tiến độ và xử lý khi kế hoạch thay đổi"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 9,
-        "title": "Xử lý khi chậm thông tin, chưa thống nhất hoặc gần đến hạn",
-        "blocks": [
-          {
-            "content": "Em nhìn vào phần việc thật để kiểm tra. Nhóm đã xác nhận việc em nhận chưa? Em đã làm được phần nào? Nếu đã gửi, người ghép bài có mở được và biết đâu là bản mới nhất chưa? Nếu còn chờ câu trả lời, em ghi đúng việc đang chờ để biết bước kế tiếp.",
-            "type": "text"
-          },
-          {
-            "rows": [
-              [
-                "Bạn trả lời nhưng em vẫn chưa rõ.",
-                "Nhắc lại phần đã hiểu rồi hỏi đúng chỗ còn thiếu: “Mình hiểu là cần hai ý. Hai ý dùng bảng ở đầu hay cuối tài liệu vậy bạn?”"
-              ],
-              [
-                "Bạn báo sẽ gửi bảng sau mốc em phải gửi nhận xét.",
-                "Nói rõ ảnh hưởng, rồi đề nghị một cách thu xếp: “Nếu có bảng sau mốc ghép, mình chưa viết được nhận xét có số liệu. Bạn có thể gửi trước phần đã chốt không? Nếu chưa thể, nhóm mình thống nhất lại mốc gửi nhận xét nhé.”"
-              ],
-              [
-                "Bạn chưa phản hồi và buổi ghép bài đang đến gần.",
-                "Kiểm tra đã hỏi đúng người, đúng nơi chưa. Nhắc lại lịch sự một lần, nêu điều em đang chờ và phần em đã chuẩn bị. Nếu vẫn chưa có câu trả lời, báo bạn điều phối để nhóm sớm chốt lại hoặc chia việc."
-              ],
-              [
-                "Nhóm vẫn bế tắc hoặc có nguy cơ trễ hạn.",
-                "Báo giáo viên sớm bằng ba ý: em đã làm gì, còn chờ điều gì và cần được hướng dẫn ra sao. Nếu có lời xúc phạm hoặc em thấy không an toàn, em có thể dừng cuộc trao đổi và tìm giáo viên để được hỗ trợ riêng."
-              ]
-            ],
-            "headers": [
-              "Điều đang xảy ra",
-              "Em có thể làm gì tiếp?"
-            ],
-            "type": "table"
-          },
-          {
-            "content": "Em có thể nói với giáo viên:",
-            "type": "text"
-          },
-          {
-            "content": "“Thưa cô, em phụ trách phần nhận xét. Em đã làm khung và hỏi nhóm về bảng kết quả, nhưng nhóm chưa xác nhận dùng bảng nào. Buổi ghép bài đang đến gần. Cô có thể hướng dẫn nhóm em cách thu xếp phần còn vướng được không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Em tự hỏi thêm: “So với trước khi trao đổi, em thấy bớt rối, vẫn như trước hay rối hơn?” Nếu em vẫn lo, em có thể nghỉ một lát, rồi quay lại với một bước rõ ràng. Có thể là hỏi lại mốc gửi, làm phần đã có căn cứ hoặc nhờ người cùng xem lời giao bài. Em có thể chịu trách nhiệm với phần mình nhận và nhờ hỗ trợ khi việc chung cần cả nhóm cùng giải quyết.",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Tự xử lý một tình huống nhóm mới"
-        ],
-        "revealBlocks": []
-      },
-      {
-        "screenNumber": 10,
-        "title": "Em tự nói, tự viết và xử lý một tình huống mới",
-        "blocks": [
-          {
-            "content": "Lượt 1. Em tự làm",
-            "type": "text"
-          },
-          {
-            "content": "Cô giao nhóm nộp một bản tổng hợp có phần kết quả và phần nhận xét. Một bạn nhắn: “Bạn lo phần kết quả và gửi trước buổi ghép bài nhé.” Tài liệu chung có hai bảng số liệu khác nhau. Các bạn chưa nói dùng bảng nào, buổi ghép bắt đầu lúc nào và ai sẽ nhận phần của em. Em cũng chưa biết cô có yêu cầu cả nhóm nộp tệp theo một dạng cụ thể hay không.",
-            "type": "text"
-          },
-          {
-            "content": "Em thử tự xử lý theo cách của em. Nói nhỏ lời em sẽ dùng nếu hỏi trực tiếp. Viết một tin nhắn trên giấy hoặc trong ghi chú riêng. Sau đó, nghĩ xem em sẽ làm gì nếu vẫn chưa có câu trả lời mà buổi ghép bài sắp đến. Khi đã thử, em bấm tiếp nhé.",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 2. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "content": "Một bạn định nhắn: “Mình làm phần kết quả nhé. Xong mình gửi.”",
-            "type": "text"
-          },
-          {
-            "content": "Em thử sửa lời nhắn để người nhận biết cần xác nhận điều gì. Sau đó, em chọn một việc có thể làm ngay trong lúc chờ. Em thử viết lại rồi mới xem phần đối chiếu.",
-            "type": "text"
-          },
-          {
-            "content": "Lượt 3. Nội dung hiện sau khi bấm",
-            "type": "text"
-          },
-          {
-            "content": "Em đã biết mình phụ trách phần kết quả. Em cần hỏi nhóm về bảng đã chốt, cách bàn giao, người nhận và mốc gửi. Nếu đã xem lời dặn mà cả nhóm vẫn chưa rõ dạng tệp cô yêu cầu, nhóm có thể cử một bạn hỏi giáo viên giao bài.",
-            "type": "text"
-          },
-          {
-            "content": "Một lời nhắn có thể là:",
-            "type": "text"
-          },
-          {
-            "content": "“Mọi người ơi, mình đã nhận phần kết quả. Trong tài liệu đang có hai bảng. Nhóm cho mình biết bảng nào đã chốt để mình làm nhé. Mình gửi phần này cho bạn nào, ở đâu và trước lúc nào để kịp ghép bài?”",
-            "type": "text"
-          },
-          {
-            "content": "Trong lúc chờ, em có thể tạo mục Kết quả và ghi lại yêu cầu đã rõ. Nếu chưa có phản hồi mà mốc ghép đang đến gần, em báo bạn điều phối phần đã chuẩn bị, thông tin đang chờ và việc cần nhóm quyết định. Khi có câu trả lời, em nhắc lại điều đã thống nhất, mở đúng bảng và làm thử một phần.",
-            "type": "text"
-          },
-          {
-            "content": "Em xem lại phần mình vừa thực hành:",
-            "type": "text"
-          },
-          {
-            "content": "Lời nói: Em mở lời dễ nghe, hỏi đúng chỗ và biết nhắc lại điều vừa nghe để xác nhận.",
-            "type": "text"
-          },
-          {
-            "content": "Tin nhắn: Người nhận biết em đang phụ trách việc gì và cần trả lời những câu nào.",
-            "type": "text"
-          },
-          {
-            "content": "Cách xử lý: Em chọn đúng người để hỏi, có việc để làm trong lúc chờ và biết báo sớm nếu có nguy cơ chậm.",
-            "type": "text"
-          },
-          {
-            "content": "Kết quả: Sau khi được xác nhận, em biết bắt đầu từ đâu và biết cách kiểm tra phần mình gửi đã đến đúng người.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu còn thiếu một điều, em sửa điều đó rồi thử nói hoặc viết lại. Với hai bài nhóm tiếp theo, em thử xác nhận phần việc sớm sau khi phân công. Sau mỗi bài, em nhìn lại xem mình có bắt đầu dễ hơn, gửi đúng mốc và biết xử lý khi kế hoạch thay đổi không. Em giữ lại cách đã giúp mình và chọn một điều để làm rõ sớm hơn ở bài sau.",
-            "type": "text"
-          },
-          {
-            "content": "Nếu em vẫn chưa biết hỏi ai hoặc nhiều lần trao đổi mà phần việc vẫn chưa rõ, em có thể gửi câu hỏi qua khung chat trực tiếp trên trang web này cho cô phụ trách:",
-            "type": "text"
-          },
-          {
-            "content": "“Thưa cô, nhóm em đang làm bài … Em nhận phần … và đã hỏi nhóm về … Hiện em vẫn chưa rõ … Cô có thể giúp em xác định nên hỏi ai và mở lời thế nào để em làm tiếp được không ạ?”",
-            "type": "text"
-          },
-          {
-            "content": "Em chỉ cần chia sẻ phần đang vướng. Biết nói rõ điều mình cần, nghe và xác nhận, rồi làm được phần đã thống nhất là cách em vừa tự gỡ rối cho mình, vừa giúp nhóm làm việc cùng nhau dễ hơn.",
-            "type": "text"
-          },
-          {
-            "content": "Nút bấm cuối · Quay lại phần việc của em",
-            "type": "text"
-          }
-        ],
-        "buttons": [
-          "Xem một lời nhắn để thử sửa",
-          "Xem phần đối chiếu"
-        ],
-        "revealBlocks": []
+        "ShortLabel": "Chưa rõ phần việc trong bài tập nhóm và cách hỏi"
       }
     ]
   },
