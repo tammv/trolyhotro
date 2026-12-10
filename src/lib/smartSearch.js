@@ -128,8 +128,12 @@ export function buildSearchMeta(prob) {
     })
     .join(' ');
 
+  const subText = (prob.SubProblems || [])
+    .map(s => `${s.Title || ''} ${s.ShortLabel || ''}`)
+    .join(' ');
+
   const bodyNorm = normalizeVi(
-    `${prob.Intro || ''} ${prob.RootQuestion || ''} ${optionsText} ${branchText} ${screensText}`
+    `${prob.Intro || ''} ${prob.RootQuestion || ''} ${optionsText} ${branchText} ${screensText} ${subText}`
   );
 
   const combinedWords = new Set(

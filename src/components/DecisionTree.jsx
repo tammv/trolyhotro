@@ -24,10 +24,107 @@ import MascotCheerModal from './MascotCheerModal';
 import Guided10Flow from './Guided10Flow';
 import { convertEmToBan, mascotVoice, formatSentenceCase } from '../lib/ttsVoice';
 
+function GuidedGroupFlow({ problem, onBackToTopics }) {
+  const [selectedSub, setSelectedSub] = useState(null);
+  const subs = problem?.SubProblems || [];
+  const imgCode = problem?.ImageCode || problem?.Code;
+
+  useEffect(() => {
+    setSelectedSub(null);
+  }, [problem?.Id]);
+
+  if (selectedSub) {
+    return (
+      <Guided10Flow
+        problem={selectedSub}
+        onBackToTopics={() => setSelectedSub(null)}
+      />
+    );
+  }
+
+  return (
+    <div className="max-w-3xl mx-auto px-3 sm:px-4 py-4 sm:py-8 animate-fade-in-up">
+      <div className="flex items-center justify-between gap-2 mb-5">
+        <button
+          onClick={() => {
+            soundFx.playBack();
+            onBackToTopics();
+          }}
+          className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-white dark:bg-[#1c2b33] border-2 border-slate-200 dark:border-[#37464f] text-slate-700 dark:text-[#e6eef2] shadow-[0_3px_0_#e2e8f0] dark:shadow-none text-xs sm:text-sm font-bold transition-all cursor-pointer btn-3d"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          <span>Quay lại danh sách</span>
+        </button>
+      </div>
+
+      <div className="bg-white/95 dark:bg-[#1c2b33] rounded-3xl p-5 sm:p-7 border-2 border-pink-100 dark:border-[#37464f] shadow-[0_10px_28px_-8px_rgba(236,72,153,0.14)] dark:shadow-none space-y-5">
+        <div className="flex flex-col md:flex-row md:items-start gap-5">
+          <div className="flex-1 space-y-3">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-50 dark:bg-[#12384a] text-pink-700 dark:text-[#1cb0f6] text-xs font-black border border-pink-200 dark:border-[#1c7aa6]">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>Chọn khía cạnh bạn đang gặp</span>
+            </span>
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-[#e6eef2] leading-snug">
+              {formatSentenceCase(problem.Title)}
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 dark:text-[#d1e1ea] font-medium leading-relaxed whitespace-pre-line">
+              {problem.Intro}
+            </p>
+          </div>
+          {imgCode && (
+            <div className="shrink-0 mx-auto md:mx-0">
+              <img
+                src={`/scenarios/${imgCode}_before.jpg`}
+                alt={formatSentenceCase(problem.Title)}
+                onError={(e) => {
+                  e.currentTarget.parentElement.style.display = 'none';
+                }}
+                className="w-44 sm:w-48 aspect-square object-cover rounded-2xl border-2 border-pink-100 dark:border-[#37464f] shadow-md"
+              />
+            </div>
+          )}
+        </div>
+
+        <div className="pt-4 border-t-2 border-pink-100/70 dark:border-[#2b3c46] space-y-3">
+          <p className="text-xs sm:text-sm font-black uppercase tracking-wider text-pink-600 dark:text-[#1cb0f6]">
+            Bạn muốn gỡ rối theo hướng nào?
+          </p>
+          <div className="grid grid-cols-1 gap-3">
+            {subs.map((sub, idx) => (
+              <button
+                key={sub.Id}
+                type="button"
+                onClick={() => {
+                  soundFx.playChime();
+                  setSelectedSub(sub);
+                }}
+                className="w-full p-4 rounded-2xl bg-pink-50/50 hover:bg-pink-50 dark:bg-[#243640] dark:hover:bg-[#2c404c] border-2 border-pink-200/80 dark:border-[#37464f] hover:border-pink-400 transition-all flex items-center justify-between gap-3 text-left cursor-pointer btn-3d"
+              >
+                <div className="space-y-0.5">
+                  <div className="text-sm sm:text-base font-black text-slate-900 dark:text-[#e6eef2]">
+                    {idx + 1}. {sub.ShortLabel || formatSentenceCase(sub.Title)}
+                  </div>
+                  <div className="text-xs text-slate-500 dark:text-[#8fa5b1] font-medium">
+                    {formatSentenceCase(sub.Title)} · {sub.Screens?.length || 10} màn hình
+                  </div>
+                </div>
+                <ChevronRight className="w-5 h-5 text-pink-500 shrink-0" />
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function DecisionTree({ 
   problem, 
   onBackToTopics 
 }) {
+  if (problem?.Mode === 'guided_group') {
+    return <GuidedGroupFlow problem={problem} onBackToTopics={onBackToTopics} />;
+  }
   if (problem?.Mode === 'guided10') {
     return <Guided10Flow problem={problem} onBackToTopics={onBackToTopics} />;
   }

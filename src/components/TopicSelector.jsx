@@ -626,7 +626,9 @@ export default function TopicSelector({
                         {prob.tag}
                       </span>
                       <span className="text-[11px] font-bold text-slate-400 dark:text-[#6a808c]">
-                        {prob.Mode === 'guided10'
+                        {prob.Mode === 'guided_group'
+                          ? `${prob.SubProblems?.length || 3} hướng · 10 màn hình`
+                          : prob.Mode === 'guided10'
                           ? `${prob.Screens?.length || 10} màn hình`
                           : `${prob.Branches?.length || 0} hướng`}
                       </span>
@@ -641,7 +643,9 @@ export default function TopicSelector({
                           {prob.tag}
                         </span>
                         <span className="text-[11px] font-bold text-slate-400 dark:text-[#6a808c] shrink-0">
-                          {prob.Mode === 'guided10'
+                          {prob.Mode === 'guided_group'
+                            ? `${prob.SubProblems?.length || 3} hướng · 10 màn hình`
+                            : prob.Mode === 'guided10'
                             ? `${prob.Screens?.length || 10} màn hình`
                             : `${prob.Branches?.length || 0} hướng gỡ`}
                         </span>
