@@ -5585,6 +5585,356 @@
     ]
   },
   {
+    "Id": "p_1_9",
+    "Code": "1.9",
+    "ImageCode": "1.9",
+    "Category": "submission",
+    "FileName": "EM GẶP KHÓ KHĂN KHI NỘP BÀI TẬP THEO CÁCH THẦY CÔ HƯỚNG DẪN.docx",
+    "Title": "EM GẶP KHÓ KHĂN KHI NỘP BÀI TẬP THEO CÁCH THẦY CÔ HƯỚNG DẪN",
+    "Intro": "Em mở nơi thầy cô dặn nộp bài. Có lúc em vào được nhưng không thấy chỗ gửi. Có lúc em đã chọn bài, màn hình lại báo lỗi. Cũng có lần em bấm gửi rồi mà chưa biết thầy cô có nhận được đúng bản bài làm không. Em bắt đầu sốt ruột, muốn thử bấm lại nhưng sợ gửi nhầm.\n\nCô hiểu vì sao em lo. Em đã dành công làm bài và muốn bài đến đúng nơi. Em có thể giữ nguyên bản đã làm, nhìn lại bước vừa thực hiện và xem trên màn hình đang hiện điều gì. Nếu bài nộp trực tiếp, em thử xem mình đã chuẩn bị đúng bản và biết cần đưa cho ai chưa.",
+    "Mode": "guided10",
+    "Screens": [
+      {
+        "screenNumber": 1,
+        "title": "Em đã chuẩn bị bài nhưng chưa biết nộp thế nào cho đúng",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em mở nơi thầy cô dặn nộp bài. Có lúc em vào được nhưng không thấy chỗ gửi. Có lúc em đã chọn bài, màn hình lại báo lỗi. Cũng có lần em bấm gửi rồi mà chưa biết thầy cô có nhận được đúng bản bài làm không. Em bắt đầu sốt ruột, muốn thử bấm lại nhưng sợ gửi nhầm."
+          },
+          {
+            "type": "text",
+            "content": "Cô hiểu vì sao em lo. Em đã dành công làm bài và muốn bài đến đúng nơi. Em có thể giữ nguyên bản đã làm, nhìn lại bước vừa thực hiện và xem trên màn hình đang hiện điều gì. Nếu bài nộp trực tiếp, em thử xem mình đã chuẩn bị đúng bản và biết cần đưa cho ai chưa."
+          }
+        ],
+        "buttons": [
+          "Tìm bước em cần được giúp khi nộp bài"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 2,
+        "title": "Tìm bước em cần được giúp khi nộp bài",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em nghĩ đến bài mình đang chuẩn bị nộp. Điều nào giống nhất với chuyện đang xảy ra?"
+          },
+          {
+            "type": "text",
+            "content": "Em chưa rõ cần nộp bản nào. Em chưa biết cần nộp bản giấy, bài viết, bài trình chiếu hay sản phẩm khác."
+          },
+          {
+            "type": "text",
+            "content": "Em đã có bài nhưng chưa biết nộp ở đâu. Em chưa tìm được đúng nơi nhận bài hoặc chưa biết ai nhận bài của lớp hay của nhóm."
+          },
+          {
+            "type": "text",
+            "content": "Em biết nơi nộp nhưng chưa gửi được. Em không mở được nơi nộp, không chọn được tệp, thấy báo lỗi hoặc thiếu thiết bị hay kết nối để thực hiện."
+          },
+          {
+            "type": "text",
+            "content": "Em đã gửi nhưng chưa chắc bài đã được nhận. Em chưa thấy thông báo xác nhận hoặc chưa biết mình đã gửi đúng bản chưa."
+          },
+          {
+            "type": "text",
+            "content": "Em phát hiện mình đã gửi nhầm. Em gửi bản chưa hoàn chỉnh, chọn nhầm tệp hoặc gửi sai nơi."
+          },
+          {
+            "type": "text",
+            "content": "Nếu chưa biết chọn, em ghi một câu “Em đã làm đến bước… Sau đó, em thấy…”. Em có thể ghi lại nguyên lời báo lỗi hoặc tên phần đang mở để sau này hỏi cho rõ."
+          }
+        ],
+        "buttons": [
+          "Chọn một việc em muốn làm được"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 3,
+        "title": "Chọn một việc em muốn làm được",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em chọn mục tiêu phù hợp với bước vừa xác định."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Điều em đang gặp",
+              "Việc em muốn làm được"
+            ],
+            "rows": [
+              [
+                "Em chưa rõ cần nộp bản nào.",
+                "Em muốn xác nhận sản phẩm cần nộp, phần phải có và cách trình bày để chuẩn bị đúng bản."
+              ],
+              [
+                "Em chưa biết nộp ở đâu.",
+                "Em muốn tìm đúng nơi nhận bài và biết mình cần gửi hoặc giao bài bằng cách nào."
+              ],
+              [
+                "Em chưa gửi được.",
+                "Em muốn xác định lỗi và thực hiện lại. Nếu vẫn gặp khó, em muốn biết cách báo rõ tình hình và xin hướng dẫn."
+              ],
+              [
+                "Em chưa chắc bài đã được nhận.",
+                "Em muốn biết bài đã được gửi hay chưa và bản đã gửi có đúng không."
+              ],
+              [
+                "Em đã gửi nhầm.",
+                "Em muốn biết cách sửa hoặc nộp lại theo hướng dẫn và kiểm tra bản nào được dùng để chấm."
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Em viết một câu “Việc em muốn làm rõ trước là…”. Chẳng hạn, “Em muốn biết bản đã sửa có phải là bản thầy cô nhận được không.”"
+          }
+        ],
+        "buttons": [
+          "Chọn cách xử lý cho bước em đang gặp khó"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 4,
+        "title": "Chọn cách xử lý cho bước em đang gặp khó",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Điều em cần làm rõ",
+              "Cách em có thể thử"
+            ],
+            "rows": [
+              [
+                "Cần nộp bản nào",
+                "Đọc lại lời giao bài và mẫu thầy cô đã gửi. Tìm thông tin về loại sản phẩm, các phần phải có và cách trình bày. Nếu chưa rõ, hỏi thầy cô giao nhiệm vụ."
+              ],
+              [
+                "Nộp ở đâu, nộp cho ai",
+                "Kiểm tra tên môn, lớp và tên bài trên hướng dẫn. Với bài nhóm, xác nhận ai được nhóm giao nộp và bản nào là bản chung."
+              ],
+              [
+                "Vì sao chưa gửi được",
+                "Giữ bản gốc. Đọc lời báo lỗi rồi kiểm tra đúng điều được nhắc, chẳng hạn loại tệp, kích thước tệp, tài khoản hoặc kết nối. Nếu thiếu thiết bị hoặc vẫn gặp lỗi, ghi lại bước đã thử để hỏi người có thể hỗ trợ."
+              ],
+              [
+                "Bài đã được nhận chưa",
+                "Xem nơi nộp có hiện trạng thái đã gửi hoặc tên tệp đã nộp không. Nếu nộp trực tiếp, em có thể hỏi người nhận khi chưa rõ bản đó đã được tiếp nhận chưa."
+              ],
+              [
+                "Đã gửi nhầm thì sửa thế nào",
+                "Xem nơi nộp có cho sửa hoặc thay thế bài không. Nếu chưa rõ cách làm, hỏi thầy cô trước khi gửi thêm bản khác."
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Nếu hai hướng dẫn khác nhau, em ghi rõ cả hai cách mình đã nghe rồi hỏi thầy cô giao bài cách nào đang áp dụng. Em có thể nhờ bạn chỉ chỗ xem thông báo để tìm lại lời dặn nhanh hơn."
+          }
+        ],
+        "buttons": [
+          "Chuẩn bị đúng bản bài và thử bước đã chọn"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 5,
+        "title": "Chuẩn bị đúng bản bài và thử bước đã chọn",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em mở bản bài định nộp và đọc lại yêu cầu. Nếu thầy cô có mẫu hoặc quy định về tên tệp, loại tệp hay hình thức trình bày, em kiểm tra theo đúng lời dặn. Với bài nhóm, em xác nhận với các bạn đâu là bản dùng để nộp."
+          },
+          {
+            "type": "text",
+            "content": "Sau đó, em thực hiện một việc theo mục tiêu ở Màn hình 3. Em có thể mở đúng mục nhận bài, kiểm tra điều được nhắc trong lời báo lỗi, hoặc xem tên tệp và trạng thái của bài đã gửi. Nếu cần chỉnh tệp, em có thể giữ lại bản gốc để còn dùng khi cần."
+          },
+          {
+            "type": "text",
+            "content": "Nếu thấy cuống, em có thể rời tay khỏi nút gửi, nhìn lại tên bài và tên tệp rồi mới quyết định thao tác tiếp theo. Em ghi một dòng “Em đã thử… Kết quả là…”. Dòng này giúp em nhớ mình đã làm gì và trình bày rõ hơn khi cần hỏi."
+          }
+        ],
+        "buttons": [
+          "Tập nói và viết lời nhờ giúp"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 6,
+        "title": "Tập nói và viết lời nhờ giúp",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em dùng dòng vừa ghi để nói hoặc viết rõ bài nào, em đã thử gì, kết quả ra sao và em cần được hướng dẫn điều gì. Em có thể tập đọc thành tiếng trước hoặc dùng chính lời đã viết khi nhắn cho thầy cô."
+          },
+          {
+            "type": "text",
+            "content": "Nếu chưa rõ yêu cầu về bài nộp"
+          },
+          {
+            "type": "text",
+            "content": "“Thưa cô, em đã đọc lời giao bài nhưng chưa rõ nhóm cần nộp bản viết, bài trình chiếu hay cả hai ạ. Nếu cần nộp bản viết, cô cho em hỏi nhóm nên trình bày theo mẫu nào ạ?”"
+          },
+          {
+            "type": "text",
+            "content": "Nếu đã thử nhưng chưa gửi được"
+          },
+          {
+            "type": "text",
+            "content": "“Thưa cô, em đã mở đúng mục của bài và chọn tệp, nhưng màn hình báo tệp vượt quá dung lượng cho phép. Cô có thể hướng dẫn em cách xử lý hoặc cho em biết lớp có cách nộp khác được chấp nhận không ạ?”"
+          },
+          {
+            "type": "text",
+            "content": "Nếu đã gửi nhầm bản"
+          },
+          {
+            "type": "text",
+            "content": "“Thưa cô, em vừa kiểm tra và thấy mình gửi nhầm bản nháp. Cô cho em hỏi em có thể thay tệp trong mục nộp bài hay cần làm theo cách khác ạ?”"
+          },
+          {
+            "type": "text",
+            "content": "Khi nhắn tin, em ghi thêm tên, lớp và tên bài nếu thầy cô cần những thông tin đó để tìm bài. Nếu gửi ảnh màn hình để giải thích lỗi, em chỉ chụp phần cần xem và che thông tin cá nhân nếu có."
+          }
+        ],
+        "buttons": [
+          "Xác nhận hướng dẫn và thống nhất cách xử lý"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 7,
+        "title": "Xác nhận hướng dẫn và thống nhất cách xử lý",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Khi được hướng dẫn, em nghe hết câu trả lời rồi nói lại việc mình sẽ làm. Chẳng hạn, “Dạ, em hiểu là em sẽ giảm dung lượng tệp rồi nộp lại trong mục bài tập của lớp. Em hiểu đúng chưa ạ?”"
+          },
+          {
+            "type": "text",
+            "content": "Nếu cách được hướng dẫn vẫn khó thực hiện vì em thiếu thiết bị hoặc kết nối, em nói rõ điều kiện của mình và hỏi về phương án khác."
+          },
+          {
+            "type": "text",
+            "content": "“Dạ, em đã thử lại nhưng thiết bị em đang dùng vẫn chưa tải được bài lên. Cô cho em hỏi có cách nộp nào khác mà cô chấp nhận không ạ?”"
+          },
+          {
+            "type": "text",
+            "content": "Nếu thầy cô chưa đồng ý với cách em đề nghị, em có thể hỏi “Dạ, vậy em nên làm bước nào tiếp theo để nộp đúng yêu cầu ạ?” Nếu chưa nhận được phản hồi, em giữ bản bài, ghi lại lỗi và theo dõi kênh thầy cô dùng để trả lời."
+          },
+          {
+            "type": "text",
+            "content": "Với bài nhóm, em báo ngắn mình đã thử gì và đề nghị cả nhóm xác nhận ai sẽ gửi, gửi bản nào và báo lại thế nào khi đã nộp."
+          }
+        ],
+        "buttons": [
+          "Nộp bài hoặc làm theo hướng dẫn đã xác nhận"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 8,
+        "title": "Nộp bài hoặc làm theo hướng dẫn đã xác nhận",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em quay lại đúng bài và đúng nơi nộp đã xác nhận. Trước khi gửi, em mở bản định nộp để xem đó có phải bản đầy đủ và đúng cách trình bày không. Nếu nộp bài nhóm, em đối chiếu với bản nhóm đã thống nhất."
+          },
+          {
+            "type": "text",
+            "content": "Sau khi gửi, em kiểm tra thông báo hoặc trạng thái nộp nếu nơi đó có hiển thị. Nếu xem được tệp đã gửi, em kiểm tra tên tệp và mở lại để chắc đó là bản mình định nộp. Nếu được hướng dẫn nộp bằng cách khác, em làm theo đúng cách đã xác nhận."
+          },
+          {
+            "type": "text",
+            "content": "Nếu em vẫn chưa thể nộp, em cập nhật lời nhờ giúp bằng kết quả của lần thử mới nhất. Chẳng hạn, “Em đã chỉnh lại tệp theo hướng dẫn. Em mở được tệp nhưng khi tải lên vẫn thấy báo lỗi này ạ.”"
+          }
+        ],
+        "buttons": [
+          "Kiểm tra bài đã nộp đúng chưa"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 9,
+        "title": "Kiểm tra bài đã nộp đúng chưa",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Em đọc lại mục tiêu ở Màn hình 3 và xem mình đã có căn cứ nào để biết bài được nộp đúng."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Kết quả em nhận ra",
+              "Việc em có thể làm tiếp"
+            ],
+            "rows": [
+              [
+                "Em đã nộp đúng bài, đúng nơi và có xác nhận.",
+                "Ghi nhận bài đã nộp. Nếu em là người nộp bài nhóm, báo lại cho các bạn."
+              ],
+              [
+                "Em đã gửi nhưng chưa biết bài có được nhận không.",
+                "Kiểm tra trạng thái trên nơi nộp. Nếu vẫn chưa rõ, hỏi người nhận và nêu tên bài, bản đã gửi."
+              ],
+              [
+                "Em phát hiện bản đã gửi chưa đúng.",
+                "Thực hiện cách sửa hoặc nộp lại đã được hướng dẫn. Sau đó, kiểm tra hoặc hỏi xác nhận bản nào được dùng."
+              ],
+              [
+                "Em vẫn chưa nộp được.",
+                "Cho thầy cô biết bước em đã thử, lời báo lỗi và điều em cần hỗ trợ. Nếu thiếu thiết bị hoặc chưa biết tìm ai, em có thể nhờ giáo viên chủ nhiệm giúp kết nối."
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Em có thể ghi “Em đã xác nhận được… Lần sau em sẽ kiểm tra… trước khi gửi.” Biết mình đang ở bước nào và cần hỏi điều gì sẽ giúp em xử lý rõ ràng hơn khi gặp lại."
+          }
+        ],
+        "buttons": [
+          "Tự xử lý khi lần nộp bài khác gặp lỗi"
+        ],
+        "revealBlocks": []
+      },
+      {
+        "screenNumber": 10,
+        "title": "Tự xử lý khi lần nộp bài khác gặp lỗi",
+        "blocks": [
+          {
+            "type": "text",
+            "content": "Nhóm em đã hoàn thành bản báo cáo. Em phụ trách nộp bài. Khi chọn tệp, nơi nhận bài báo tệp không đúng loại được yêu cầu. Một bạn đề nghị gửi ngay qua nhóm chat, nhưng em chưa biết thầy cô có nhận bài ở đó không."
+          },
+          {
+            "type": "text",
+            "content": "Em sẽ kiểm tra điều gì trước? Em sẽ nói gì với nhóm và hỏi thầy cô thế nào nếu vẫn chưa nộp được? Sau khi gửi, em sẽ dựa vào đâu để biết mình đã nộp đúng bản? Em thử tự nói hoặc viết trước khi đọc gợi ý."
+          }
+        ],
+        "buttons": [
+          "Xem gợi ý để em đối chiếu",
+          "Trao đổi với cô qua khung chat",
+          "Kết thúc lượt hướng dẫn"
+        ],
+        "revealBlocks": [
+          {
+            "type": "text",
+            "content": "Em giữ lại bản gốc, đọc lời giao bài để xác định loại tệp cần nộp và báo cho nhóm biết lỗi đang hiện. Nếu có thể chuẩn bị đúng loại tệp, em mở bản vừa chuẩn bị để kiểm tra nội dung rồi thử nộp vào đúng nơi. Nếu vẫn chưa gửi được, em hỏi thầy cô xem có cách nộp khác được chấp nhận không. Sau khi gửi, em kiểm tra trạng thái và tên bản đã nộp, rồi báo kết quả cho nhóm."
+          },
+          {
+            "type": "text",
+            "content": "Nếu em vẫn chưa rõ bước nào hoặc thấy lo khi phải hỏi, em có thể quay lại khung chat trực tuyến của Trợ lý gỡ rối học tập để trao đổi với giáo viên tư vấn."
+          },
+          {
+            "type": "text",
+            "content": "“Thưa cô, em đã chuẩn bị bài nhưng chưa nộp được. Em đã thử đến bước này và thấy thông báo như sau. Cô có thể cùng em xem em cần kiểm tra gì hoặc nên hỏi ai không ạ?”"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "Id": "p_1_10",
     "Code": "1.10",
     "ImageCode": "1.10",
