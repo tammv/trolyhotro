@@ -237,13 +237,14 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
     if (
       currentScreen.revealBlocks?.length > 0 &&
       !isRevealed &&
-      !lower.includes('kết thúc')
+      !lower.includes('kết thúc') &&
+      !lower.includes('hoàn tất')
     ) {
       soundFx.playChime();
       setIsRevealed(true);
       return;
     }
-    if (lower.includes('kết thúc')) {
+    if (lower.includes('kết thúc') || lower.includes('hoàn tất')) {
       mascotVoice.stop();
       setIsSpeaking(false);
       completeGuidedFlow();
@@ -453,6 +454,21 @@ export default function Guided10Flow({ problem, onBackToTopics }) {
                 );
               })
             )}
+            {screenIndex === totalScreens - 1 &&
+              (!currentScreen.revealBlocks?.length || isRevealed) &&
+              (currentScreen.buttons || []).every((b) => {
+                const l = (b || '').toLowerCase();
+                return l.includes('nhắn riêng') || l.includes('khung chat');
+              }) && (
+                <button
+                  type="button"
+                  onClick={() => handleButtonAction('Hoàn tất hướng dẫn')}
+                  className="px-6 py-3.5 rounded-2xl font-black text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer btn-3d bg-emerald-600 hover:brightness-105 text-white border-2 border-emerald-600 shadow-[0_4px_0_#059669]"
+                >
+                  <span>Hoàn tất hướng dẫn</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              )}
           </div>
         </div>
       ) : (
