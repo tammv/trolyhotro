@@ -386,32 +386,18 @@ export default function AdminDashboard({ isOpen, onClose }) {
                 <div className="space-y-3 max-h-80 overflow-y-auto pr-1">
                   {feedbacks.map((fb, idx) => {
                     const matchedLevel = RATING_LEVELS.find(l => l.score === Number(fb.rating)) || RATING_LEVELS[0];
-                    const dateStr = fb.created_at ? new Date(fb.created_at).toLocaleString('vi-VN', {
-                      hour: '2-digit',
-                      minute: '2-digit',
-                      day: '2-digit',
-                      month: '2-digit',
-                      year: 'numeric'
-                    }) : 'Gần đây';
-
                     return (
                       <div 
                         key={fb.id || idx}
                         className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 dark:bg-[#1c2b33] border border-slate-200 dark:border-[#37464f] space-y-2 transition-all hover:border-blue-300 dark:hover:border-[#1cb0f6]"
                       >
-                        <div className="flex flex-wrap items-center justify-between gap-2">
-                          <div className="flex items-center gap-2">
-                            <span className="px-2.5 py-1 rounded-xl bg-white dark:bg-[#243640] border border-slate-200 dark:border-[#37464f] text-xs font-black text-slate-800 dark:text-[#e6eef2] flex items-center gap-1 shadow-2xs">
-                              <span>{matchedLevel.emoji}</span>
-                              <span>{matchedLevel.label}</span>
-                            </span>
-                            <span className="text-xs font-bold text-slate-500 dark:text-[#8fa5b1] line-clamp-1 max-w-xs sm:max-w-md">
-                              {fb.problem_title || 'Tình huống học tập'}
-                            </span>
-                          </div>
-
-                          <span className="text-[11px] text-slate-400 dark:text-[#6a808c] font-medium">
-                            {dateStr}
+                        <div className="flex items-center gap-2">
+                          <span className="px-2.5 py-1 rounded-xl bg-white dark:bg-[#243640] border border-slate-200 dark:border-[#37464f] text-xs font-black text-slate-800 dark:text-[#e6eef2] flex items-center gap-1 shadow-2xs">
+                            <span>{matchedLevel.emoji}</span>
+                            <span>{matchedLevel.label}</span>
+                          </span>
+                          <span className="text-xs font-bold text-slate-500 dark:text-[#8fa5b1] line-clamp-1 max-w-xs sm:max-w-md">
+                            {fb.problem_title || 'Tình huống học tập'}
                           </span>
                         </div>
 
